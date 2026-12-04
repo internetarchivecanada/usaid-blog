@@ -1,0 +1,71 @@
+{
+ "title": "Changing Tides",
+ "design": "later",
+ "author": "Zack Taylor",
+ "author_slug": "lpa-admin",
+ "date": "2010-07-06",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/07/Changing-Tides.jpg\"><img-here n=\"0\"></a></p>\n<p><a href=\"http://www.usaid.gov/results-data/success-stories/changing-tides\">Ifikhtar Ahmed</a> is the marketing manager of I.A. Khan Enterprises, a home-based business that produces local delicacies like tangy pickles and sohan halwa, a popular dessert, in this central Punjabi city of four million.</p>\n<p>And while Ifikhtar’s position as a manager would be considered normal by even the most traditional in Pakistan, what makes his role unusual is that the company’s managing director is his wife, Amna.</p>\n<p>In this socially conservative country, few women venture into the mainstream workforce and contribute to the country’s economic growth. Most Pakistani husbands will not entertain the idea of ceding authority to make decisions, business or otherwise, to their wives. (Read more <a href=\"http://www.usaid.gov/results-data/success-stories/changing-tides\">here</a>.)</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/07/Changing-Tides-300x207.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Changing-Tides-300x207.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Changing-Tides-1024x706.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/07/Changing-Tides.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "entrepreneurship",
+   "name": "Entrepreneurship"
+  },
+  {
+   "slug": "home-based-business",
+   "name": "home-based business"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  }
+ ],
+ "words": 110,
+ "key": "/2010/07/changing-tides",
+ "year": "2010",
+ "month": "07",
+ "slug": "changing-tides",
+ "original": "https://blog.usaid.gov/2010/07/changing-tides/",
+ "capture": "20230323014315",
+ "listed": true,
+ "first_good": "20100906155109",
+ "captures": 21,
+ "later_status": "200",
+ "later_ts": "20231210003636"
+}

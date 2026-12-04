@@ -1,0 +1,31 @@
+{
+ "title": "Photo of the Week",
+ "design": "later",
+ "author": "Blog",
+ "author_slug": "sgruber",
+ "date": "2012-06-06",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/06/photo-of-the-week-5/accessing-credit-for-food-security/\"><img-here n=\"0\"></a><figcaption>Abebaw Gesesse, the owner of a poultry farm in Mojo, Ethiopia, received a bank loan thanks to a USAID guarantee.  He used his loan to build his own feed processing plant, to buy his own truck, and to build a well and water pump for his farm. Photo credit: Morgana Wingard</figcaption></figure>\n<p>Learn more about Abebaw’s story and view the <a href=\"http://www.flickr.com/photos/usaid_images/sets/72157629141901513/with/6806366983/\">full photoset</a> on Flickr.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/06/Accessing-Credit-for-Food-Security.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [],
+ "tags": [],
+ "words": 63,
+ "key": "/2012/06/photo-of-the-week-5",
+ "year": "2012",
+ "month": "06",
+ "slug": "photo-of-the-week-5",
+ "original": "http://blog.usaid.gov/2012/06/photo-of-the-week-5/",
+ "capture": "20130508065201",
+ "listed": false,
+ "first_good": "20120614024609",
+ "captures": 6,
+ "later_status": "",
+ "later_ts": ""
+}

@@ -1,0 +1,48 @@
+{
+ "title": "Video of the Week",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-06-04",
+ "html": "<video-here kind=\"youtube\" id=\"mf5P8WTW3mQ\"></video-here>\n<p>In just a few days, USAID will host the Frontiers in Development Forum. Check out some of the exciting panelists that will be at the conference.</p>\n\n<ul>\n<li><a href=\"https://usaid.crowdhall.com/panel/development-democracy-global-security\">The presidents of Liberia, Kosovo, and Malawi</a>,</li>\n<li><a href=\"https://usaid.crowdhall.com/panel/development-democracy-global-security\">Helen Clark, UNDP Administrator and former New Zealand Prime Minister</a>,</li>\n<li><a href=\"https://usaid.crowdhall.com/panel/the-future-of-development-assistance\">John Kufuor, former president of Ghana</a></li>\n<li><a href=\"https://usaid.crowdhall.com/panel/pressures-on-the-planet\">Mary Robinson, former President of Ireland</a></li>\n<li><a href=\"https://usaid.crowdhall.com/panel/development-in-conflict-affected-environments\">Admiral James Stavridis, NATO Supreme Allied Commander Europe </a></li>\n<li><a href=\"https://usaid.crowdhall.com/panel/mobile-technology-solutions\">Vikrim Pandit, CEO, Citigroup</a></li>\n<li><a href=\"https://usaid.crowdhall.com/panel/equitable-delivery-of-health-services\">Julio Frenk, Dean, Harvard School of Public Health</a></li>\n<li><a href=\"https://usaid.crowdhall.com/panel/pressures-on-the-planet\">Paul Collier, author of The Bottom Billion</a></li>\n<li><a href=\"https://usaid.crowdhall.com/panel/beyond-the-usual-suspects\">Mandy Moore</a>, Actress and philanthropist</li>\n<li><a href=\"https://usaid.crowdhall.com/panel/the-power-of-story-telling\">Christy Turlington, former supermodel and Founder of Every Mother Counts</a></li>\n<li><a href=\"https://usaid.crowdhall.com/panel/beyond-the-usual-suspects\">Barbara Bush, President, Global Health Corps </a></li>\n</ul>\n<p>…and many other leaders and development professionals! <a href=\"http://frontiers.usaid.gov/frontiers/agenda\">Check out the full agenda</a>, and pick out which events you will watch live. Stay tuned for live updates of our event on <a href=\"https://twitter.com/usaid\">Twitter</a> too by using the hashtag <a href=\"https://twitter.com/#!/search/developmentis\">#Developmentis</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "mf5P8WTW3mQ"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "development-is",
+   "name": "Development is"
+  },
+  {
+   "slug": "frontiers",
+   "name": "Frontiers"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 145,
+ "key": "/2012/06/video-of-the-week-2",
+ "year": "2012",
+ "month": "06",
+ "slug": "video-of-the-week-2",
+ "original": "https://blog.usaid.gov/2012/06/video-of-the-week-2/",
+ "capture": "20230329134531",
+ "listed": true,
+ "first_good": "20120614025326",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240228201903"
+}

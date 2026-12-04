@@ -1,0 +1,56 @@
+{
+ "title": "VIDEO of the Week: President Obama",
+ "design": "later",
+ "author": "Rudy Gharib",
+ "author_slug": "rudy-gharib",
+ "date": "2012-11-20",
+ "html": "<p>Yesterday, President Barack Obama was the first sitting U.S. President to visit <a href=\"http://www.usaid.gov/burma\">Burma</a>. There, he officially opened the USAID mission after a 24-year hiatus. “Today, I was proud to reestablish our USAID mission in this country, which is our lead development agency,” said President Obama. The President affirmed the United States’ partnership  in helping Burma, “reestablish its capacity to feed its people and to care for its sick, and educate its children, and build its democratic institutions as you continue down the path of reform.”</p>\n<p>To learn more about our efforts in Burma, visit www.usaid.gov/burma.</p>\n<p>Watch the full video of the President’s remark’s at the University of Yangon:</p>\n<video-here kind=\"youtube\" id=\"JD3d-IzaM0M\"></video-here>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "JD3d-IzaM0M"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "barack-obama",
+   "name": "Barack Obama"
+  },
+  {
+   "slug": "burma",
+   "name": "Burma"
+  },
+  {
+   "slug": "president-obama",
+   "name": "President Obama"
+  },
+  {
+   "slug": "university-of-yangon",
+   "name": "University of Yangon"
+  }
+ ],
+ "words": 109,
+ "key": "/2012/11/video-of-the-week-president-obama",
+ "year": "2012",
+ "month": "11",
+ "slug": "video-of-the-week-president-obama",
+ "original": "https://blog.usaid.gov/2012/11/video-of-the-week-president-obama/",
+ "capture": "20230602211000",
+ "listed": true,
+ "first_good": "20121205045647",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20240527085721"
+}

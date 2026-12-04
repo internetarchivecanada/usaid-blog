@@ -1,0 +1,86 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Josie Green, USAID intern",
+ "author_slug": "lpa-admin",
+ "date": "2013-07-13",
+ "html": "<p>The <a href=\"http://www.postzambia.com/post-read_article.php?articleId=35246\">Post Zambia</a> reported that <a href=\"http://www.usaid.gov/zambia\">Zambia</a> and USAID are working together to improve literacy among the nation’s young. This collaboration recently launched “Reading Tools in a Box,” a collection of low-cost reading materials to improve early grade literacy. The box is said to help learners develop important reading skills.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Children from Lusaka’s Vera Chiluba school in Zambia. Photo credit: Sinjela Derrick</figcaption></figure>\n<p>An article in <a href=\"http://fcw.com/articles/2013/07/11/usaid-disaster-relief.aspx\">Federal Computer Week</a> reports on a rolling contest sponsored by USAID and Humanity United. The <a href=\"http://www.usaid.gov/news-information/press-releases/usaid-humanity-united-announce-winners-tech-challenge-atrocity-prevention\">Tech Challenge for Atrocity Prevention contest</a>, encourages innovative and technology-driven solutions for international aid. The latest batch of winners was announced on July 10th. The first place winner in the communication category created a “<a href=\"http://www.servalproject.org/\">Smartphone software</a> that keeps communication intact in the face of infrastructure damage.”</p>\n<p>A publication in <a href=\"http://www.foreignpolicy.com/articles/2013/07/09/obama_energy_power_africa_investment?wp_login_redirect=0\">The Foreign Policy</a> addressed the issue that <a href=\"http://blog.usaid.gov/2013/07/usaid-power-africa/\">two-thirds of the population of sub-Saharan Africa lacks access to power</a>. During his recent trip to Africa, President Obama made a commitment to energy as a way in which the United States could help, while also creating investment opportunities for U.S. businesses. Obama is quoted saying, “Access to electricity is fundamental to opportunity in this age,” adding that it’s the “energy that allows an idea to be transformed into a real business.”</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/07/898.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/898-150x121.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/898.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "federal-computer-week",
+   "name": "Federal Computer Week"
+  },
+  {
+   "slug": "foreign-policy",
+   "name": "Foreign Policy"
+  },
+  {
+   "slug": "human-trafficking",
+   "name": "Human Trafficking"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "literacy",
+   "name": "Literacy"
+  },
+  {
+   "slug": "post-zambia",
+   "name": "Post Zambia"
+  },
+  {
+   "slug": "power-africa",
+   "name": "Power Africa"
+  },
+  {
+   "slug": "tech-challenge-for-atrocity-prevention",
+   "name": "Tech Challenge for Atrocity Prevention"
+  },
+  {
+   "slug": "zambia",
+   "name": "Zambia"
+  }
+ ],
+ "words": 210,
+ "key": "/2013/07/usaid-in-the-news-70",
+ "year": "2013",
+ "month": "07",
+ "slug": "usaid-in-the-news-70",
+ "original": "https://blog.usaid.gov/2013/07/usaid-in-the-news-70/",
+ "capture": "20230325111611",
+ "listed": true,
+ "first_good": "20130720033136",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20250102030701"
+}

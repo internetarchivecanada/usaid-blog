@@ -1,0 +1,64 @@
+{
+ "title": "Video of the Week: Abby Wambach named USAID Development Champion",
+ "design": "later",
+ "author": "Mori Taheripour",
+ "author_slug": "sgruber",
+ "date": "2012-08-01",
+ "html": "<video-here kind=\"youtube\" id=\"NzAX75wnWpc\"></video-here>\n<p>Today we announced that U.S. Olympic soccer star Abby Wambach will serve as the agency’s first-ever Development Champion. In this role, Wambach will raise awareness of the work USAID is undertaking to improve the lives of young women and girls through sport around the world.</p>\n<p>Watch this video for a special message from Abby recorded before she left to London to compete as part of the U.S. Women’s Olympic Soccer Team.</p>\n<p>Learn more about USAID’s work using <a href=\"http://www.usaid.gov/sport4dev\">sport for development</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "NzAX75wnWpc"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "cross-cutting-programs",
+   "name": "Cross-Cutting Programs"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "abby-wambach",
+   "name": "Abby Wambach"
+  },
+  {
+   "slug": "olympics",
+   "name": "Olympics"
+  },
+  {
+   "slug": "sport",
+   "name": "sport"
+  },
+  {
+   "slug": "sport-for-development",
+   "name": "Sport for Development"
+  },
+  {
+   "slug": "sports",
+   "name": "Sports"
+  },
+  {
+   "slug": "sports-in-development",
+   "name": "Sports in Development"
+  }
+ ],
+ "words": 81,
+ "key": "/2012/08/video-of-the-week-abby-wambach-named-usaid-development-champion",
+ "year": "2012",
+ "month": "08",
+ "slug": "video-of-the-week-abby-wambach-named-usaid-development-champion",
+ "original": "https://blog.usaid.gov/2012/08/video-of-the-week-abby-wambach-named-usaid-development-champion/",
+ "capture": "20230325051244",
+ "listed": true,
+ "first_good": "20130309132335",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240227141603"
+}

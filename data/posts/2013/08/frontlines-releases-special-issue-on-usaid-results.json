@@ -1,0 +1,118 @@
+{
+ "title": "FrontLines Releases Special Issue on USAID Results",
+ "design": "later",
+ "author": "Angela Rucker",
+ "author_slug": "lpa-admin",
+ "date": "2013-08-14",
+ "html": "<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>Swaziland mother Zanele is thankful that 2-month-old son Nkosingphile was born HIV-free. Between 2004 and 2010, the USAID-supported Call to Action Project made dramatic progress in preventing new HIV infections in children in the country. Photo credit: Jon Hrusa, EPA</figcaption></figure>\n<p>Read the latest edition of USAID’s <a href=\"http://www.usaid.gov/news-information/frontlines/aid-action-delivering-results\">FrontLines</a> for a special issue reviewing 20 projects the Agency counts among its most successful. Start with these five:</p>\n<ul>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/aid-action-delivering-results/catching-ethiopians-they-fall\">Result</a>: In 2011, U.S. efforts to promote resilience ahead of natural disasters helped prevent 7 million <a href=\"http://www.usaid.gov/ethiopia\">Ethiopians</a> and 4 million <a href=\"http://www.usaid.gov/kenya\">Kenyans</a> from needing emergency aid or becoming refugees.</li>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/aid-action-delivering-results/building-vaccine-achievements-agency-and\">Result</a>: In the 1970s, immunization coverage of basic childhood vaccines was below 10 percent. Today it is estimated at around 79 percent thanks in large part to global efforts by USAID and others to bring the power of life saving vaccines to millions of the world’s poor.</li>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/aid-action-delivering-results/famine-feast-brazil\">Result</a>: Decades ago, <a href=\"http://www.usaid.gov/brazil\">Brazil</a> was facing rapid population growth and a food crisis. Today, it is the third largest agricultural producer in the world.</li>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/aid-action-delivering-results/text-savvy-filipinos-mobile-banking\">Result</a>: Fifteen years ago USAID launched a program to make financial services available to microentrepreneurs in the <a href=\"http://www.usaid.gov/philippines\">Philippines</a>. Today, these banks have disbursed over 3 million loans worth $1 billion and engaged more than 1 million new borrowers.</li>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/aid-action-delivering-results/afghanistan-road-recovery\">Result</a>: Ten years ago, <a href=\"http://www.usaid.gov/afghanistan\">Afghanistan</a> had one of the world’s worst health care systems. With U.S. Government support, the country has experienced the largest increase in life expectancy and largest decreases in maternal and child mortality of any country in the world.</li>\n</ul>\nIf you want an e-mail reminder in your inbox when the latest issue of <em>FrontLines</em> has been posted online, subscribe <a href=\"http://transition.usaid.gov/cgi-bin/listserv.cgi\">here</a>.",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/08/Frontlines-Banner-Results-460x307.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/Frontlines-Banner-Results-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/Frontlines-Banner-Results-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/Frontlines-Banner-Results-460x307.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/Frontlines-Banner-Results-600x400.jpg"
+    ],
+    [
+     675,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/Frontlines-Banner-Results.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "brazil",
+   "name": "Brazil"
+  },
+  {
+   "slug": "entrepreneurship",
+   "name": "Entrepreneurship"
+  },
+  {
+   "slug": "ethiopia",
+   "name": "Ethiopia"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "immunization",
+   "name": "immunization"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "microentrepreneur",
+   "name": "microentrepreneur"
+  },
+  {
+   "slug": "philippines",
+   "name": "Philippines"
+  },
+  {
+   "slug": "resilience",
+   "name": "Resilience"
+  },
+  {
+   "slug": "results",
+   "name": "Results"
+  },
+  {
+   "slug": "vaccines",
+   "name": "Vaccines"
+  }
+ ],
+ "words": 272,
+ "key": "/2013/08/frontlines-releases-special-issue-on-usaid-results",
+ "year": "2013",
+ "month": "08",
+ "slug": "frontlines-releases-special-issue-on-usaid-results",
+ "original": "https://blog.usaid.gov/2013/08/frontlines-releases-special-issue-on-usaid-results/",
+ "capture": "20210613212211",
+ "listed": false,
+ "first_good": "20130820221318",
+ "captures": 18,
+ "later_status": "200",
+ "later_ts": "20250114163513"
+}

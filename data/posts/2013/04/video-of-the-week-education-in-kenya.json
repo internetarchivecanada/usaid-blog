@@ -1,0 +1,84 @@
+{
+ "title": "Video of the Week: Education in Kenya",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-15",
+ "html": "<video-here kind=\"youtube\" id=\"9xak0YofVCQ\"></video-here>\n<p><a href=\"http://www.usaid.gov/what-we-do/education\">Education</a> is an important component of <a href=\"http://www.usaid.gov/endextremepoverty\">reducing poverty</a>, promoting peace, and empowering individuals to participate in democratic institutions. Since 2003, primary school enrollment has increased more than 50 percent in <a href=\"http://www.usaid.gov/kenya\">Kenya</a>. In recognition of USAID’s 50th anniversary working in partnership with Kenya, this video provides an overview of USAID’s education programs and particularly focuses on efforts to reach vulnerable, marginalized children.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "9xak0YofVCQ"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "children",
+   "name": "Children"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "peace",
+   "name": "Peace"
+  },
+  {
+   "slug": "poverty",
+   "name": "Poverty"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 63,
+ "key": "/2013/04/video-of-the-week-education-in-kenya",
+ "year": "2013",
+ "month": "04",
+ "slug": "video-of-the-week-education-in-kenya",
+ "original": "https://blog.usaid.gov/2013/04/video-of-the-week-education-in-kenya/",
+ "capture": "20221001202000",
+ "listed": true,
+ "first_good": "20130425023930",
+ "captures": 24,
+ "later_status": "",
+ "later_ts": ""
+}

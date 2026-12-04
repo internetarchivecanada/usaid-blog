@@ -1,0 +1,44 @@
+{
+ "title": "Video of the Week: GEO Unleashing the Power of Open Data",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2014-02-07",
+ "html": "<video-here kind=\"youtube\" id=\"30npeqkx4as\"></video-here>\n<p>Fueled by open data, GEO’s efforts are now evident in most regions of the world. The United States has been a pioneer in making satellite and other observations data freely available and is a major supporter of GEO. The U.S. delegation to the conference included representatives from multiple agencies, including NOAA, NASA, the U.S. Geological Survey, the U.S. Department of Commerce, USDA, USAID and the State Department.</p>\n<p>See Also <a href=\"http://www.whitehouse.gov/blog/2014/01/22/renewed-commitment-unleashing-open-data-about-earth\">A Renewed Commitment to Unleashing Open Data about the Earth: Whitehouse Blog</a></p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "30npeqkx4as"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "science-and-technology",
+   "name": "Science and Technology"
+  }
+ ],
+ "words": 81,
+ "key": "/2014/02/video-of-the-week-geo-unleashing-the-power-of-open-data",
+ "year": "2014",
+ "month": "02",
+ "slug": "video-of-the-week-geo-unleashing-the-power-of-open-data",
+ "original": "https://blog.usaid.gov/2014/02/video-of-the-week-geo-unleashing-the-power-of-open-data/",
+ "capture": "20230324233100",
+ "listed": true,
+ "first_good": "20140327013906",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20231128204831"
+}

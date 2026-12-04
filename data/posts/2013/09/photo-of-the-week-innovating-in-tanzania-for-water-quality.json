@@ -1,0 +1,78 @@
+{
+ "title": "Photo of the Week: Innovating in Tanzania for Water Quality",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-09-17",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2013/09/photo-of-the-week-innovating-in-tanzania-for-water-quality/photo-of-week-inno/\"><img-here n=\"0\"></a><figcaption>This innovation – implemented by USAID’s MEASURE Evaluation project and supported by LAUNCH – is a simple test that can measure water quality in the field without a lab. Photo Credit: Acquagenex</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/09/photo-of-week-INNO-240x180.jpg",
+   "alt": "This innovation - implemented by USAID's MEASURE Evaluation project and supported by LAUNCH - is a simple test that can measure water quality in the field without a lab.  Photo Credit:",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/photo-of-week-INNO-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/photo-of-week-INNO-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/photo-of-week-INNO-240x180.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/photo-of-week-INNO-460x345.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/photo-of-week-INNO-600x450.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "water-and-sanitation",
+   "name": "Water and Sanitation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "tanzania",
+   "name": "Tanzania"
+  },
+  {
+   "slug": "water",
+   "name": "Water"
+  }
+ ],
+ "words": 32,
+ "key": "/2013/09/photo-of-the-week-innovating-in-tanzania-for-water-quality",
+ "year": "2013",
+ "month": "09",
+ "slug": "photo-of-the-week-innovating-in-tanzania-for-water-quality",
+ "original": "https://blog.usaid.gov/2013/09/photo-of-the-week-innovating-in-tanzania-for-water-quality/",
+ "capture": "20230601025709",
+ "listed": true,
+ "first_good": "20150910231855",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240617174018"
+}

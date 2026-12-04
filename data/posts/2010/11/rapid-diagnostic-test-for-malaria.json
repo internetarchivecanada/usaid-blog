@@ -1,0 +1,75 @@
+{
+ "title": "Pic of the Week: Rapid Diagnostic Test for Malaria",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-11-10",
+ "html": "<p><img-here n=\"0\">Mr. Moussa Diagne (left), Entomologist with the Parasite Control Service in <a href=\"http://www.usaid.gov/senegal\">Senegal</a>, performs a Rapid Diagnostic Test (RDT) for <a href=\"http://www.usaid.gov/what-we-do/global-health/malaria\">malaria</a> on Dr. Zeke Emanuel, Special Advisor on Health Policy to the Director of the White House Office of Management and Budget, during the first leg of a three-country visit to health programs in Africa. RDTs, which were introduced in late 2007, have proven to be a more scientific method for identifying malaria cases. Last week, a report released by the international partnership Roll Back Malaria announced that in just one year, Senegal has managed to reduce the number of cases of malaria by 41%. Senegal is a focus country of the President’s Malaria Initiative. Photo is from Nicole Schiegg/USAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/11/DSC01101-1024x768.jpg",
+   "alt": "(At left) Mr. Moussa Diagne, Entomologist with the Parasite Control Service in Senegal, performs a Rapid Diagnostic Test (RDT) for malaria on Dr. Zeke Emanuel, Special Advisor on Health Policy to the Director of the White House Office of Management and Budget",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/11/DSC01101-300x225.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/11/DSC01101-1024x768.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "malaria",
+   "name": "Malaria"
+  },
+  {
+   "slug": "presidents-malaria-initiative",
+   "name": "President's Malaria Initiative"
+  },
+  {
+   "slug": "rapid-diagnostic-test",
+   "name": "Rapid Diagnostic Test"
+  },
+  {
+   "slug": "senegal",
+   "name": "Senegal"
+  }
+ ],
+ "words": 120,
+ "key": "/2010/11/rapid-diagnostic-test-for-malaria",
+ "year": "2010",
+ "month": "11",
+ "slug": "rapid-diagnostic-test-for-malaria",
+ "original": "https://blog.usaid.gov/2010/11/rapid-diagnostic-test-for-malaria/",
+ "capture": "20230530090122",
+ "listed": true,
+ "first_good": "20170102103940",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20240527045012"
+}

@@ -1,0 +1,114 @@
+{
+ "title": "Better Diagnostics Critical to the Fight against Typhoid",
+ "design": "later",
+ "author": "Stephen Baker, PhD and Jeremy Farrar, BSc, MBBS, FRCP, DPhil, The Hospital for Tropical Diseases, Vietnam",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-02",
+ "html": "<p><em>During the month of May, IMPACT will be highlighting USAID’s work in Global Health. From May 1-10, we will be featuring the role that Science, Technology &amp; Innovation plays in <a href=\"http://www.usaid.gov/what-we-do/global-health\">Global Health</a>.</em></p>\n<p>The lack of a robust, sensitive, and easy-to-use diagnostic test is one of the most serious barriers to the control and prevention of typhoid fever.</p>\n<p>Typhoid fever is a severe bacterial infection spread through water or food that has been contaminated with human waste. The disease causes high fever, flu-like symptoms, abdominal pain, and systemic illness that can result in severe morbidity or death.</p>\n<p>An estimated 21 million people fall ill due to typhoid each year, and unfortunately, the burden of disease is greatest among the most vulnerable: school- and pre-school-age children. These children primarily live in poverty throughout <a href=\"http://www.usaid.gov/where-we-work/asia\">Asia</a> and <a href=\"http://www.usaid.gov/where-we-work/africa\">Africa</a>, typically in crowded and unsanitary conditions without access to safe water or basic sanitation.</p>\n<figure class=\"alignleft\"><img-here n=\"0\"><figcaption>Women and children in Bihar state, India. Photo credit: Esther Havens</figcaption></figure>\n<p>When they fall ill with typhoid, recovery is no guarantee. WHO estimates at least 216,000 people die from typhoid each year. The disease can be treated with antibiotics, but resistance to common drugs is widespread and increasing.</p>\n<p>The lack of effective diagnostics means it is more difficult to identify patients, provide effective treatment and prevent the disease from spreading, especially for drug resistant typhoid. It also hinders our ability to conduct surveillance and to identify high-burden and at-risk populations. For policymakers, ministries of health, and others, this lack of diagnostics obscures the true impact of the disease, and reduces the sense of urgency that is required to address it.</p>\n<p>There are vaccines available to prevent typhoid; however, they have limitations. Existing vaccines are only moderately effective and provide limited protection to young children. But without a more trusted method for identifying patients, it is also more difficult to conduct efficacy trials of next generation vaccines and clinical therapies. The lack of a sensitive diagnostic test increases the number of patients that must be recruited for these trials and, as a result, dramatically increases the associated costs and time. As a result, in the past few decades, the field has moved forward only with public sector investment.</p>\n<p>We don’t have to wait for next generation diagnostics to make a strong case that international organizations and national governments should invest in the control and prevention of typhoid. Timely case identification and management with antibiotics has dramatically reduced case fatality rates, and access to clean water and basic sanitation will provide the best long-term solution.</p>\n<p>But at the same time, we know that next generation vaccines providing high levels of lasting protection as early as infancy and effective clinical care may not become available to the children that would benefit most because the cost of needed trials is too high. And when children’s lives are at stake, we need to move quickly.  That’s why we need to rise to the challenge of developing better typhoid diagnostics, and soon.</p>\n<p>Learn more about typhoid fever and how to get involved at <a href=\"http://www.coalitionagainsttyphoid.org/\">www.coalitionagainsttyphoid.org</a>.</p>\n<p>Follow USAID for Global Health (<a href=\"https://twitter.com/USAIDGH\">@USAIDGH</a>) on Twitter and use #GHMatters to join in the conversation.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/110824_sabin_567-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/110824_sabin_567-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/110824_sabin_567-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/110824_sabin_567-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/110824_sabin_567-600x399.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "children",
+   "name": "Children"
+  },
+  {
+   "slug": "disease",
+   "name": "disease"
+  },
+  {
+   "slug": "ghmatters",
+   "name": "GHMatters"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "infectious-disease",
+   "name": "Infectious disease"
+  },
+  {
+   "slug": "safe-water",
+   "name": "safe water"
+  },
+  {
+   "slug": "sanitation",
+   "name": "Sanitation"
+  },
+  {
+   "slug": "typhoid",
+   "name": "typhoid"
+  },
+  {
+   "slug": "typhoid-fever",
+   "name": "typhoid fever"
+  },
+  {
+   "slug": "vaccines",
+   "name": "Vaccines"
+  },
+  {
+   "slug": "who",
+   "name": "WHO"
+  }
+ ],
+ "words": 527,
+ "key": "/2013/05/better-diagnostics-critical-to-the-fight-against-typhoid",
+ "year": "2013",
+ "month": "05",
+ "slug": "better-diagnostics-critical-to-the-fight-against-typhoid",
+ "original": "https://blog.usaid.gov/2013/05/better-diagnostics-critical-to-the-fight-against-typhoid/",
+ "capture": "20230602223301",
+ "listed": true,
+ "first_good": "20130704062710",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240615040724"
+}

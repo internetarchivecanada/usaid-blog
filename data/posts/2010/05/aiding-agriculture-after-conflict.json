@@ -1,0 +1,73 @@
+{
+ "title": "Aiding Agriculture after Conflict",
+ "design": "later",
+ "author": "Rajiv Shah",
+ "author_slug": "rshah",
+ "date": "2010-05-18",
+ "html": "<figure class=\"alignleft\"><img-here n=\"0\"><figcaption>USAID and the Ministry of Agriculture and Forestry launched the FARM program, which marshals a variety of resources in a re-emerging agricultural area.  It's designed to inspire others to join as partners in reducing hunger in southern Sudan.</figcaption></figure>\n<p>Today we launched the Food, Agribusiness, and Rural Markets (FARM) Program, an innovative and promising partnership with the Government of South Sudan to rebuild capacity in the “green belt zone,” where conflict destroyed much local agricultural production during Sudan’s civil war.  This area has high potential and, with new road construction, will be connected to fast-growing markets for farm goods.</p>\n<p><a href=\"http://www.usaid.gov/news-information/press-releases/usaid-launches-food-agribusiness-and-rural-markets-farm-program\">Read more about the FARM program here.</a></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/USAID-Dr.-Shah-and-Sudanese-Ministry-of-Agriculture-and-Forestry-launch-FARM-300x225.jpg",
+   "alt": "USAID Administrator & Sudanese Ministry of Agriculture and Forestry launch FARM",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "security",
+   "name": "Security"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  }
+ ],
+ "words": 105,
+ "key": "/2010/05/aiding-agriculture-after-conflict",
+ "year": "2010",
+ "month": "05",
+ "slug": "aiding-agriculture-after-conflict",
+ "original": "https://blog.usaid.gov/2010/05/aiding-agriculture-after-conflict/",
+ "capture": "20230402062020",
+ "listed": true,
+ "first_good": "20100904174645",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240527010154"
+}

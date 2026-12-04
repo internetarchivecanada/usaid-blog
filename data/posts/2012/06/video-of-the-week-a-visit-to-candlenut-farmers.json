@@ -1,0 +1,56 @@
+{
+ "title": "Video of the Week: A Visit to Candlenut Farmers",
+ "design": "later",
+ "author": "USAID Timor/Leste",
+ "author_slug": "sgruber",
+ "date": "2012-06-25",
+ "html": "<video-here kind=\"youtube\" id=\"TgGJtwkOdkk\"></video-here>\n<p>This week’s video comes from our USAID Mission in <a href=\"http://www.usaid.gov/timor-leste\">Timor-Leste</a>. USAID works with candlenut farmers and their communities to teach them how to increase yields and reach new markets.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "TgGJtwkOdkk"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "timor-leste",
+   "name": "Timor-Leste"
+  }
+ ],
+ "words": 30,
+ "key": "/2012/06/video-of-the-week-a-visit-to-candlenut-farmers",
+ "year": "2012",
+ "month": "06",
+ "slug": "video-of-the-week-a-visit-to-candlenut-farmers",
+ "original": "https://blog.usaid.gov/2012/06/video-of-the-week-a-visit-to-candlenut-farmers/",
+ "capture": "20230330012224",
+ "listed": true,
+ "first_good": "20130219212454",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20231211024505"
+}

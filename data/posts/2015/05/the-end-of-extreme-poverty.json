@@ -1,0 +1,97 @@
+{
+ "title": "The End of Extreme Poverty",
+ "design": "later",
+ "author": "Hope Bryer",
+ "author_slug": "rhohmann",
+ "date": "2015-05-19",
+ "html": "<figure class=\"aligncenter\"><a href=\"https://www.youtube.com/watch?v=jA2ezOnHzgk\"><img-here n=\"0\"></a><figcaption>Alex Thier, USAID’s Assistant to the Administrator for Policy, Planning and Learning, on the main stage at TEDx Foggy Bottom 2015. / Gregg Rapaport, USAID</figcaption></figure>\n<p>The end of extreme poverty is President Obama’s bold vision, central to the mission of USAID.</p>\n<p>For as long as humans have existed, so have the travails of poverty.</p>\n<p>If you were born in 1980, you had a 50 percent chance of living in destitution — a life without enough food, medicine, education or freedom to live a decent life.</p>\n<p>But there is reason to believe in a world of less disparity: In just two decades, we have cut global rates of extreme poverty in half, and we now have the tools to <a href=\"http://www.usaid.gov/endextremepoverty\">eradicate extreme poverty by 2030</a>.</p>\n<p>At a recent TEDx talk, one of our agency’s top experts on poverty policy, <a href=\"http://www.usaid.gov/sites/default/files/biography/Independent%20Office/J%20Alex%20Thier%20165x210.jpg\">Alex Thier</a>, shared USAID’s vision for manifesting this reality.</p>\n<video-here kind=\"youtube\" id=\"jA2ezOnHzgk\"></video-here>\n<p>Thier shared the three critical principles that drive how USAID and its partners collaborate to end extreme poverty: fostering economic growth globally; cultivating transparent, democratic systems of governance; and embracing a “<a href=\"http://blog.usaid.gov/2014/04/ending-extreme-poverty-with-a-new-model-of-development/\">new model for development</a>” that is built on partnerships, local ownership, innovation and a relentless focus on results.</p>\n<p>“Ending extreme poverty will be perhaps the greatest accomplishment of our human civilization,” Thier told the audience of 1,500 people who attended <a href=\"http://www.tedxfoggybottom.net/\">TEDx Foggy Bottom</a> in Washington, D.C., last month.</p>\n<p>Strong governments are the cornerstone of healthy and resilient societies and one of the key factors to ending extreme poverty.</p>\n<p>Thier shared contrasting stories of how good governance — and the lack of it — impacted how two countries rebounded from separate, devastating earthquakes that occurred weeks apart in 2010.</p>\n<figure class=\"aligncenter\"><img-here n=\"1\"><figcaption>Five years ago, a 7.0 earthquake hit Haiti. It killed 300,000 people. Just weeks later, an earthquake that was 500 times more powerful struck Chile. Yet that earthquake killed 1/500th the number of people. / PPL/USAID</figcaption></figure>\n<p>Chile’s government set the right course in advance of the earthquake by preparing for such a disaster, creating and enforcing rigorous building codes that protected its population. The government built institutions and infrastructure while investing in its people.</p>\n<p>Haiti did not. When the earthquake struck the island, the most vulnerable population — those living in extreme poverty in poorly constructed buildings of densely populated ghettos — experienced the loss of not only their homes, but thousands of their lives.</p>\n<p>“What’s particularly tragic is that it’s avoidable,” he said. “It’s not theory or fate. It’s not about geography or natural resources. It’s about the choices that governments and their societies make every day.”</p>\n<p>Cultivating more resilient, democratic societies like the one in Chile is just one of the ways that USAID is working to make Obama’s vision of ending extreme poverty a reality. With our international partners, we are well on our way to solving one of humanity’s greatest challenges.</p>\n<h3>ABOUT THE AUTHORS</h3>\nHope Bryer is the Communications Team Lead for USAID’s Bureau for Policy, Planning and Learning.\n\n<h3>Related Links:</h3>\n<ul>\n<li>Read more about <a href=\"http://www.usaid.gov/ending-extreme-poverty\">USAID’s role</a> in ending extreme poverty</li>\n<li>See USAID’s <a href=\"http://blog.usaid.gov/2014/08/haitis-high-tech-revolution-the-new-model-in-action/\">new model of development </a>in action in Haiti</li>\n<li>For more information, follow <a href=\"https://twitter.com/usaidpolicy\">@USAIDPolicy</a> and <a href=\"https://twitter.com/thieristan\">@Thieristan</a></li>\n</ul>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2015/05/ATtedx2000.jpg",
+   "alt": "Alex Thier, USAID’s Assistant to the Administrator for Policy, Planning and Learning, on the main stage at TEDx Foggy Bottom 2015. / Gregg Rapaport, USAID",
+   "srcset": [
+    [
+     180,
+     "https://blog.usaid.gov/wp-content/uploads/2015/05/ATtedx2000-180x120.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2015/05/ATtedx2000-300x200.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2015/05/ATtedx2000-600x400.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2015/05/ATtedx2000.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2015/05/Haiti-vs-Chile.jpg",
+   "alt": "Five years ago, a 7.0 earthquake hit Haiti. It killed 300,000 people. Just weeks later, an earthquake that was 500 times more powerful struck Chile. Yet that earthquake killed 1/500th the number of people. / PPL/USAID",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2015/05/Haiti-vs-Chile-300x169.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2015/05/Haiti-vs-Chile-600x337.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2015/05/Haiti-vs-Chile.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "jA2ezOnHzgk"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "alex-thier",
+   "name": "Alex Thier"
+  },
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "tedx",
+   "name": "TEDx"
+  },
+  {
+   "slug": "xp",
+   "name": "XP"
+  }
+ ],
+ "words": 520,
+ "key": "/2015/05/the-end-of-extreme-poverty",
+ "year": "2015",
+ "month": "05",
+ "slug": "the-end-of-extreme-poverty",
+ "original": "https://blog.usaid.gov/2015/05/the-end-of-extreme-poverty/",
+ "capture": "20230717170803",
+ "listed": true,
+ "first_good": "20150523022350",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20240617194936"
+}

@@ -1,0 +1,123 @@
+{
+ "title": "Designing for Women: The Mobile Challenge",
+ "design": "later",
+ "author": "Christopher Burns, Economic Growth and Agricultural Development Advisor",
+ "author_slug": "lpa-admin",
+ "date": "2012-09-23",
+ "html": "<p><a href=\"http://blog.usaid.gov/2012/09/building-a-better-user-experience-the-mobile-chapter/smartphones/\"><img-here n=\"0\"></a>Imagine if you picked up a smartphone and didn’t know how to use it. What must it be like to have such a powerful device in the palm of your hand and not be able to utilize it? For many technically illiterate women in the developing world, navigating a smartphone or even a more basic feature phone is a real challenge.</p>\n<p>Based on research performed in Egypt, India, Papua New Guinea and Uganda, as part of the <a href=\"http://www.mwomen.org\">GSMA mWomen Program</a>, we know that on average, resource-poor women are 22% less likely to want a mobile phone because they would not know how to use it.  Yet we also know from other GSMA research that mobile phones afford women critical entrepreneurial opportunities, security, and a greater sense of family connection.</p>\n<p>Mobile phone use in the developing world is exploding, yet women are at risk of being left behind, missing out on opportunities and services from education to healthcare.  Making the user experience easier would open up a multitude of possibilities. So what if there was a more intuitive way of navigating your phone?</p>\n<p>The GSMA mWomen Program, as part of USAID’s <a href=\"http://www.usaid.gov/news-information/press-releases/usaid-ausaid-gsma-and-visa-partner-gsma-mwomen-programme-global\">mWomen Global Development Alliance</a>, has set out to do just that by launching the <em>GSMA mWomen Design Challenge: Redefining the User Experience</em> at the third annual Social Good Summit in New York. Through submissions from the global design and developer community, the <a href=\"http://designchallenge.mwomen.org/\">Design Challenge</a> seeks to increase access to life enhancing mobile services so that regardless of someone’s skill level, they can pick up a phone and maximize its potential.</p>\n<p>At the Social Good Summit, USAID, GSMA, AusAID, Qtel Group and the design firm Huge, shared possible approaches to solving this issue, by making the mobile user interface and experience more intuitive.  Mobile phones are a real game changer when it comes to tackling global challenges around the world but if the design does not change, hundreds of millions of women risk being left out in this next mobile revolution.  That is a risk we cannot afford to take.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/09/smartphones.png",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/smartphones-150x70.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/smartphones-240x112.png"
+    ],
+    [
+     340,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/smartphones.png"
+    ]
+   ],
+   "align": "alignright"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "unga",
+   "name": "UNGA"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "ausaid",
+   "name": "AusAID"
+  },
+  {
+   "slug": "egypt",
+   "name": "Egypt"
+  },
+  {
+   "slug": "gsma",
+   "name": "GSMA"
+  },
+  {
+   "slug": "india",
+   "name": "India"
+  },
+  {
+   "slug": "mashable",
+   "name": "Mashable"
+  },
+  {
+   "slug": "mobile",
+   "name": "mobile"
+  },
+  {
+   "slug": "mobile-design-challenge",
+   "name": "mobile design challenge"
+  },
+  {
+   "slug": "mwomen",
+   "name": "mWomen"
+  },
+  {
+   "slug": "pacific-islands",
+   "name": "pacific islands"
+  },
+  {
+   "slug": "papua-new-guinea",
+   "name": "Papua New Guinea"
+  },
+  {
+   "slug": "qtel-group",
+   "name": "Qtel Group"
+  },
+  {
+   "slug": "social-good-summit",
+   "name": "Social Good Summit"
+  },
+  {
+   "slug": "uganda",
+   "name": "Uganda"
+  }
+ ],
+ "words": 341,
+ "key": "/2012/09/building-a-better-user-experience-the-mobile-chapter",
+ "year": "2012",
+ "month": "09",
+ "slug": "building-a-better-user-experience-the-mobile-chapter",
+ "original": "https://blog.usaid.gov/2012/09/building-a-better-user-experience-the-mobile-chapter/",
+ "capture": "20230323022040",
+ "listed": true,
+ "first_good": "20120928071518",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20230929204445"
+}

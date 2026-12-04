@@ -1,0 +1,62 @@
+{
+ "title": "Picture of the Week",
+ "design": "earlier",
+ "author": "Blog Administrator",
+ "author_slug": "lpa-admin",
+ "date": "2010-10-27",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/10/Haiti-pic-of-the-week.jpg\"><img-here n=\"0\"></a><figcaption>A farmer shows an example of a pepper grown at a farm that is part of a USAID WINNER project in Kenscoff, outside of Port-au-Prince, Haiti. The Watershed Initiative for National Natural Environmental Resources  program or WINNER for short, is a five-year, $126 million program funded  by USAID to increase productivity in the country’s ailing agricultural  sector.  Photo Credit: Kendra Helmer/USAID</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/10/Haiti-pic-of-the-week-300x227.jpg",
+   "alt": "",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/10/Haiti-pic-of-the-week.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "farm",
+   "name": "Farm"
+  },
+  {
+   "slug": "food-security-month",
+   "name": "Food Security Month"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "pic-of-the-week",
+   "name": "Pic of the Week"
+  }
+ ],
+ "words": 61,
+ "key": "/2010/10/picture-of-the-week-4",
+ "year": "2010",
+ "month": "10",
+ "slug": "picture-of-the-week-4",
+ "original": "http://blog.usaid.gov:80/2010/10/picture-of-the-week-4/",
+ "capture": "20120623125631",
+ "listed": false,
+ "first_good": "20101224072858",
+ "captures": 3,
+ "later_status": "500",
+ "later_ts": "20130223164116"
+}

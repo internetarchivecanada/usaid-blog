@@ -1,0 +1,45 @@
+{
+ "title": "Pictures that Tell the Story for Us",
+ "design": "later",
+ "author": "Stephanie Grosser",
+ "author_slug": "sgrosser",
+ "date": "2011-11-02",
+ "html": "<p>Our new <a href=\"http://action.usaid.gov\">FWD public awareness campaign</a> tells the story about the crisis in the Horn of Africa through sharable info-graphics, public service announcements, interactive maps, and toolkits.  Through these interactive features we invite people to engage in the campaign rather than be recipients of static information.</p>\n<p>Another way to tell the story of the crisis is through pictures. World Vision has posted a compelling slideshow of images – giving a very real image of the situation.  Whether you’re looking at pictures of worried mothers holding their starving children, swirling sands, or freshly dug graves outside of a refugee camp, these pictures bring you face to face with the devastating crisis.</p>\n<p>View the <a href=\"http://media.worldvision.org/slideshow/hornofafrica-slideshow.swf\">full slideshow</a>.</p>\n<figure class=\"aligncenter\"><a href=\"http://www.flickr.com/photos/usaid_images/6282893019/\"><img-here n=\"0\"></a><figcaption>Blowing sand makes life even more miserable for drought refugees, Dadaab Refugee Camp, Kenya. Photo Credit: Jon Warren, World Vision</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://farm7.static.flickr.com/6240/6282893019_a545d710e0.jpg",
+   "alt": "Sand Storm",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "fwd",
+   "name": "FWD"
+  },
+  {
+   "slug": "horn-of-africa",
+   "name": "Horn of Africa"
+  }
+ ],
+ "words": 135,
+ "key": "/2011/11/pictures-that-tell-the-story-for-us",
+ "year": "2011",
+ "month": "11",
+ "slug": "pictures-that-tell-the-story-for-us",
+ "original": "https://blog.usaid.gov/2011/11/pictures-that-tell-the-story-for-us/",
+ "capture": "20230325195040",
+ "listed": true,
+ "first_good": "20111105033418",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20240615100339"
+}

@@ -1,0 +1,66 @@
+{
+ "title": "Photo of the Week: Happy Baby",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2012-07-23",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/07/photo-of-the-week-happy-baby/img_0014-babby/\"><img-here n=\"0\"></a><figcaption>A happy baby crawls around a health clinic in Swaziland. Photo Credit: James Pursey, Elizabeth Glaser Pediatric AIDS Foundation</figcaption></figure>\n<p>This year, the International AIDS Society (IAS) is hosting the 19th International AIDS Conference, which takes place in Washington, DC, from July 22–27. Learn more about <a href=\"http://transition.usaid.gov/our_work/global_health/aids2012/index.html\">USAID activities at the International AIDS Conference</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/08/IMG_0014-babby-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/08/IMG_0014-babby-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/08/IMG_0014-babby-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/08/IMG_0014-babby-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/08/IMG_0014-babby-600x400.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "aids",
+   "name": "AIDS"
+  },
+  {
+   "slug": "children",
+   "name": "Children"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  }
+ ],
+ "words": 53,
+ "key": "/2012/07/photo-of-the-week-happy-baby",
+ "year": "2012",
+ "month": "07",
+ "slug": "photo-of-the-week-happy-baby",
+ "original": "https://blog.usaid.gov/2012/07/photo-of-the-week-happy-baby/",
+ "capture": "20230330015342",
+ "listed": true,
+ "first_good": "20130220152657",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20231203005942"
+}

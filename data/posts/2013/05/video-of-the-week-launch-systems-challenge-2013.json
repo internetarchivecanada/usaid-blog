@@ -1,0 +1,88 @@
+{
+ "title": "Video of the Week: LAUNCH Systems Challenge 2013",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-07",
+ "html": "<video-here kind=\"vimeo\" id=\"64939206\"></video-here>\n<p>Last week, USAID and partners NASA, NIKE Inc., and the Department of State, held a LAUNCH 2020 Summit to kick off a <a href=\"http://nikeinc.com/news/nike-nasa-u-s-state-department-and-usaid-seek-innovations-to-revolutionize-sustainable-materials\">new LAUNCH focus on systems innovation</a>. LAUNCH is aimed at identifying, showcasing, and accelerating innovative approaches to specific global challenges. LAUNCH searches for visionaries whose world-class ideas, technologies, or programs show great promise for making tangible impacts on society. On April 24, the LAUNCH 2013 Systems Challenge went live, calling innovators to come up with programs and processes that will transform the system of fabrics to one that advances equitable global economic growth, drives human prosperity and replenishes the planet’s resources. The challenge closes on July 15.  We will also soon be opening our first LAUNCH “nano-challenge,” a call for solutions specifically aimed at university students.</p>\n<p>Please visit <a href=\"http://www.launch.org\">www.launch.org</a> for more information about the program. You can <a href=\"http://www.launch.org/challenges/systems-2013#readmore\">view the current challenge statement and submit an application</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "vimeo",
+   "id": "64939206"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "department-of-state",
+   "name": "Department of State"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "launch",
+   "name": "LAUNCH"
+  },
+  {
+   "slug": "launch-2013-systems-challenge",
+   "name": "LAUNCH 2013 Systems Challenge"
+  },
+  {
+   "slug": "launch-2020-summit",
+   "name": "LAUNCH 2020 Summit"
+  },
+  {
+   "slug": "nasa",
+   "name": "NASA"
+  },
+  {
+   "slug": "nike",
+   "name": "Nike"
+  },
+  {
+   "slug": "science",
+   "name": "Science"
+  },
+  {
+   "slug": "systems-innovation",
+   "name": "systems innovation"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 150,
+ "key": "/2013/05/video-of-the-week-launch-systems-challenge-2013",
+ "year": "2013",
+ "month": "05",
+ "slug": "video-of-the-week-launch-systems-challenge-2013",
+ "original": "https://blog.usaid.gov/2013/05/video-of-the-week-launch-systems-challenge-2013/",
+ "capture": "20230327162647",
+ "listed": true,
+ "first_good": "20130619051653",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20231211023120"
+}

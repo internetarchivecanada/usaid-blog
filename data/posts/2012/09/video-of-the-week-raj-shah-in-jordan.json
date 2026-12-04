@@ -1,0 +1,49 @@
+{
+ "title": "Video of the Week: Raj Shah in Jordan",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-09-11",
+ "html": "<frame-here src=\"http://c.brightcove.com/services/viewer/federated_f9/1305591333001?isVid=1&amp;isUI=true\"></frame-here>\n<p>USAID Administrator Dr. Rajiv Shah announces <a href=\"http://www.state.gov/r/pa/prs/ps/2012/09/197336.htm\">additional humanitarian assistance in response to the ongoing violence in Syria</a> while visiting the Za’atri refugee camp in Jordan with Jaafar Hassan, Jordanian Minister of Planning and International Cooperation.</p>\n<p>The United States is committed to helping the innocent children, women, and men affected by the ongoing conflict in Syria.  Learn more about <a href=\"http://www.usaid.gov/crisis/syria\">USAID’s work to address the needs of conflict-affected people in Syria</a> and neighboring countries through the provision of emergency medical care, food, and relief items, as well as humanitarian coordination and logistics support to relief agencies.</p>\n<p>Read <a href=\"http://www.usaid.gov/news-information/speeches/remarks-administrator-rajiv-shah-za%E2%80%99atri-refugee-camp-jordan\">Administrator Shah’s remarks at the Za’atri Refugee Camp</a> in Jordan.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [
+  "http://c.brightcove.com/services/viewer/federated_f9/1305591333001?isVid=1&isUI=true"
+ ],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "jordan",
+   "name": "Jordan"
+  },
+  {
+   "slug": "refugees",
+   "name": "Refugees"
+  },
+  {
+   "slug": "syria",
+   "name": "Syria"
+  },
+  {
+   "slug": "wfp",
+   "name": "WFP"
+  }
+ ],
+ "words": 105,
+ "key": "/2012/09/video-of-the-week-raj-shah-in-jordan",
+ "year": "2012",
+ "month": "09",
+ "slug": "video-of-the-week-raj-shah-in-jordan",
+ "original": "https://blog.usaid.gov/2012/09/video-of-the-week-raj-shah-in-jordan/",
+ "capture": "20230530071203",
+ "listed": true,
+ "first_good": "20120917063641",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240522231117"
+}

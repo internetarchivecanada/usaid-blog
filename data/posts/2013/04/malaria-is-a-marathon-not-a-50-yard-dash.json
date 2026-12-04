@@ -1,0 +1,90 @@
+{
+ "title": "Malaria is a Marathon, Not a 50-yard Dash",
+ "design": "later",
+ "author": "Katy French, Vice President for Corporate Affairs, MosquitoZone International",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-24",
+ "html": "<p><em>Each year, <a href=\"http://ow.ly/jWAcM\">World Malaria Day</a> (April 25) commemorates the global fight toward zero malaria deaths and mobilizes action to combat malaria. This year’s theme is “Invest in the Future: Defeat Malaria.”</em></p>\n<p>I used to call them “disease <em>du jour”</em> bills. As a staffer on the U.S. Senate committee with jurisdiction over public health issues, every time a Senator’s nephew or cousin or college roommate’s daughter got a terrible diagnosis, it was my job to explain why passing a one-time bill wasn’t the answer for every disease. Washington’s attention span tends to wane after the galas end, the celebrities leave town, and the surge of early funding and enthusiasm dries up.  Without unglamorous vigilance, the disease remains after the politicians and paparazzi move on to the next disease <em>du jour</em>. Global health was no different.  After working on malaria policy for several years, I noticed the buzz starting to shift to tuberculosis. Malaria control was just so… 2006.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>For children under five, malaria mortality rates have fallen dramatically with scale-up of malaria control efforts. Photo credit: USAID</figcaption></figure>\n<p>Surely the private sector wouldn’t be so fickle, right? I joined MosquitoZone International, a U.S.-based firm that offers <a href=\"http://www.usaid.gov/what-we-do/global-health/malaria\">malaria prevention</a> services to companies with operations in endemic areas. How exciting to work with clients who were absolutely committed to keeping their workers and communities safe from malaria! It turns out, of course, that companies can sometimes be a lot like governments. They invest in controlling malaria and they make so much progress that pressure builds to redirect scarce resources into one of the other health and safety threats facing their workers and their bottom line. But malaria doesn’t go quietly into the night.</p>\n<p>One of our clients started off doing everything right. They committed to eliminating malaria at a sub-Saharan African project site. They hired us to run a comprehensive vector control program and we don’t play around. Our entomologists knew every mosquito on that jobsite by name and killed it. By 2011, our client had zero new cases among non-immune expatriate workers and zero complicated cases among semi-immune local workers. They bragged about their success on the company web site. Problem solved.</p>\n<p>Inevitably, the urgency of the need for investment in sophisticated entomology was questioned. After all, there were plenty of other problems clamoring for their health and safety resources. Unfortunately, when you stop putting experienced entomological eyeballs on surveillance data, the bugs get the upper hand. After we left, the company failed to respond to entomological data suggesting a major spike in the mosquito population that should have prompted a five-alarm investigation. The company recognized the problem, recommitted to entomological excellence and their success continues with MosquitoZone’s entomologists driving their prevention program today.</p>\n<p>Time and again, we see the same predictable cycle in public and private sector programs all over the world. Success turns the volume down on the alarm bells that drive the investments that produced that success in the first place, and when that happens, only <em>failure</em> raises the alarm again. But failure isn’t just a technical abstraction about budget line-items or resistance data. Failure means babies dying, workers downed, and human productivity and potential plummeting.</p>\n<p>When it comes to the wily mosquito, <em>every</em> day has to be World Malaria Day.</p>\n<p><em>Katy French is the Vice President for Corporate Affairs at MosquitoZone International.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/04/wmdfact-460x204.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/wmdfact-150x66.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/wmdfact-240x106.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/wmdfact-460x204.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/wmdfact-600x267.jpg"
+    ],
+    [
+     1269,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/wmdfact.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "5th-birthday",
+   "name": "5th birthday"
+  },
+  {
+   "slug": "child-mortality",
+   "name": "Child Mortality"
+  },
+  {
+   "slug": "malaria",
+   "name": "Malaria"
+  },
+  {
+   "slug": "mosquito",
+   "name": "mosquito"
+  },
+  {
+   "slug": "mosquitozone",
+   "name": "MosquitoZone"
+  },
+  {
+   "slug": "world-malaria-day",
+   "name": "World Malaria Day"
+  }
+ ],
+ "words": 554,
+ "key": "/2013/04/malaria-is-a-marathon-not-a-50-yard-dash",
+ "year": "2013",
+ "month": "04",
+ "slug": "malaria-is-a-marathon-not-a-50-yard-dash",
+ "original": "https://blog.usaid.gov/2013/04/malaria-is-a-marathon-not-a-50-yard-dash/",
+ "capture": "20230602152540",
+ "listed": true,
+ "first_good": "20130512084016",
+ "captures": 34,
+ "later_status": "200",
+ "later_ts": "20241011150152"
+}

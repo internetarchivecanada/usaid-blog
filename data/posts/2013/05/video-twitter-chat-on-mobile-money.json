@@ -1,0 +1,80 @@
+{
+ "title": "VIDEO: Twitter Chat on Mobile Money on May 9",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-06",
+ "html": "<video-here kind=\"youtube\" id=\"vX2PbgERrH4\"></video-here>\n<p>Join Nandini Harihareswara on Thursday, May 9th at Noon EDT for an #AskUSAID Twitter Expert Hour.  She will answer all your questions about USAID’s work with mobile money and electronic payments. Tweet <a href=\"https://twitter.com/mSolutionsUSAID\">@MSolutionsUSAID</a> your questions using the hashtag #AskUSAID.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "vX2PbgERrH4"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "askusaid",
+   "name": "#AskUSAID"
+  },
+  {
+   "slug": "e-payments",
+   "name": "e-payments"
+  },
+  {
+   "slug": "electronic-payments",
+   "name": "electronic payments"
+  },
+  {
+   "slug": "expert-hour",
+   "name": "Expert Hour"
+  },
+  {
+   "slug": "mobile-banking",
+   "name": "mobile banking"
+  },
+  {
+   "slug": "mobile-banking-technology",
+   "name": "mobile banking technology"
+  },
+  {
+   "slug": "mobile-money",
+   "name": "mobile money"
+  },
+  {
+   "slug": "mobile-solutions-2",
+   "name": "Mobile solutions"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "twitter",
+   "name": "Twitter"
+  }
+ ],
+ "words": 39,
+ "key": "/2013/05/video-twitter-chat-on-mobile-money",
+ "year": "2013",
+ "month": "05",
+ "slug": "video-twitter-chat-on-mobile-money",
+ "original": "https://blog.usaid.gov/2013/05/video-twitter-chat-on-mobile-money/",
+ "capture": "20230330010749",
+ "listed": true,
+ "first_good": "20130607021028",
+ "captures": 32,
+ "later_status": "200",
+ "later_ts": "20231210162003"
+}

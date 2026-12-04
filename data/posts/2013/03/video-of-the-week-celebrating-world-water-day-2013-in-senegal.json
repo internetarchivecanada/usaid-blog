@@ -1,0 +1,64 @@
+{
+ "title": "Video of the Week: Celebrating World Water Day 2013 in Senegal",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-03-18",
+ "html": "<video-here kind=\"youtube\" id=\"GinAbiLzn0g\"></video-here>\n<p>A USAID-funded dike in <a href=\"http://www.usaid.gov/senegal\">Senegal</a>‘s Boli Valley has extended the rice growing season to nine months a year, and permitted recovery of hundreds of hectares of land for cultivation to help ensure food security in the region. USAID also provides seeds and financing to local farmers, including women, who make a significant contribution to sowing the land and maintaining the dike.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "GinAbiLzn0g"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "senegal",
+   "name": "Senegal"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  },
+  {
+   "slug": "water",
+   "name": "Water"
+  }
+ ],
+ "words": 62,
+ "key": "/2013/03/video-of-the-week-celebrating-world-water-day-2013-in-senegal",
+ "year": "2013",
+ "month": "03",
+ "slug": "video-of-the-week-celebrating-world-water-day-2013-in-senegal",
+ "original": "https://blog.usaid.gov/2013/03/video-of-the-week-celebrating-world-water-day-2013-in-senegal/",
+ "capture": "20230330090931",
+ "listed": true,
+ "first_good": "20130423035439",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20240527011743"
+}

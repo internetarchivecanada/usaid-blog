@@ -1,0 +1,114 @@
+{
+ "title": "Tracking Tigers for Conservation",
+ "design": "later",
+ "author": "Stuti Basnyet, Senior Development Outreach and Communications Specialist, USAID/Nepal",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-16",
+ "html": "<p>The days of tiger hunting from the backs of elephants in the shadow of the Himalayas are thankfully over, but after years of overhunting and loss of habitat, the tiger hunt has taken on a new meaning in <a href=\"http://www.usaid.gov/nepal\">Nepal</a>. Today, tourists can still head out on elephant back to spot tigers and the endangered rhinoceros in Chitwan National Park, but the only shooting done is by camera. And now Nepali scientists, with assistance from the U.S. Agency for International Development, are using genetic research to track, identify and protect the remaining 125 tigers in this region.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>A large adult male tiger seen in the Terai Arc Landscape. Tiger conservation is a top priority in Nepal, a source and transit point of poaching and the illegal trade of wildlife. Photo credit: Christy Williams, WWF</figcaption></figure>\n<p>Over the last two years, the USAID-funded “Nepal Tiger Genome Project” has used an innovative genetic technology to build a comprehensive national DNA database of the endangered Bengal tigers living in Nepal’s Terai Arc Landscape—one of the few remaining tiger habitats on the earth—by collecting and recording a unique genetic fingerprint from each adult tiger’s scat.  This closely held information is used to identify every tiger and its territory.  The data is used to protect habitat, as well as inform law enforcement and protect the animals from poachers.</p>\n<p>The project extracts each animal’s unique genetic code from non-invasively collected scat samples. To date, the project has collected over 1,100 samples from Nepal’s four major national parks. Findings of this research are expected to facilitate a better understanding of the genetic and population dynamics of Bengal tigers in Nepal. With valuable data of this nature, conservation policies and strategies at local, national, and international levels can be greater informed, and therefore, all the more effective.</p>\n<p>“This is the first time systematic sampling was used to collect and build a comprehensive genetic database of Bengal tigers in Nepal. Although tiger genetic work has been going on in India and other countries, such elaborate data collection and archiving has not been tried with Bengal tigers,” stated Mr. Karmacharya who is the principal investigator for the project and also heads the Center for Molecular Dynamics Nepal, a wholly Nepali-owned and managed by a non-profit private sector institute.</p>\n<p>The project is a concerted effort between the Department of National Parks and Wildlife Conservation and the Center for Molecular Dynamics Nepal, with both Nepali and U.S. scientists involved in collecting samples and conducting genetic analysis. Dibesh Karmacharya and Kanchan Thapa are heading the project in close collaboration with Dr. Lisette Waits of the University of Idaho and Dr. Marcella Kelly from Virginia Tech.</p>\n<p>Already, the technology is being replicated and expanded to gather genetic information of other species such as the one horned Asian rhinoceros, elephants and snow leopards, allowing conservation professionals to track, and better conserve, these fragile and endangered species not only in Nepal but in other parts of the world too.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/04/A-big-adult-male-tiger-seen-in-June-at-the-Corbett-National-Park-of-the-Terai-Arc-Landscape_hariyo-ban-460x319.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/A-big-adult-male-tiger-seen-in-June-at-the-Corbett-National-Park-of-the-Terai-Arc-Landscape_hariyo-ban-150x104.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/A-big-adult-male-tiger-seen-in-June-at-the-Corbett-National-Park-of-the-Terai-Arc-Landscape_hariyo-ban-240x166.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/A-big-adult-male-tiger-seen-in-June-at-the-Corbett-National-Park-of-the-Terai-Arc-Landscape_hariyo-ban-460x319.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/A-big-adult-male-tiger-seen-in-June-at-the-Corbett-National-Park-of-the-Terai-Arc-Landscape_hariyo-ban-600x416.jpg"
+    ],
+    [
+     1643,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/A-big-adult-male-tiger-seen-in-June-at-the-Corbett-National-Park-of-the-Terai-Arc-Landscape_hariyo-ban.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bengal-tigers",
+   "name": "Bengal tigers"
+  },
+  {
+   "slug": "chitwan-national-park",
+   "name": "Chitwan National Park"
+  },
+  {
+   "slug": "conservation",
+   "name": "conservation"
+  },
+  {
+   "slug": "dna",
+   "name": "DNA"
+  },
+  {
+   "slug": "genetic-technology",
+   "name": "genetic technology"
+  },
+  {
+   "slug": "nepal",
+   "name": "Nepal"
+  },
+  {
+   "slug": "nepal-tiger-genome-project",
+   "name": "Nepal Tiger Genome Project"
+  },
+  {
+   "slug": "overhunting",
+   "name": "overhunting"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "tiger-habitat",
+   "name": "tiger habitat"
+  },
+  {
+   "slug": "tigers",
+   "name": "tigers"
+  },
+  {
+   "slug": "wildlife",
+   "name": "wildlife"
+  }
+ ],
+ "words": 492,
+ "key": "/2013/04/tracking-tigers-for-conservation",
+ "year": "2013",
+ "month": "04",
+ "slug": "tracking-tigers-for-conservation",
+ "original": "https://blog.usaid.gov/2013/04/tracking-tigers-for-conservation/",
+ "capture": "20230327192527",
+ "listed": true,
+ "first_good": "20130418122721",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240526234800"
+}

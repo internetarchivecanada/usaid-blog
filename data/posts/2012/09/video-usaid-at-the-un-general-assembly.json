@@ -1,0 +1,52 @@
+{
+ "title": "Video: USAID at the UN General Assembly",
+ "design": "later",
+ "author": "Abby Sugrue",
+ "author_slug": "asugrue",
+ "date": "2012-09-28",
+ "html": "<video-here kind=\"youtube\" id=\"3AOY1xicHRs\"></video-here>\n<p>Each Fall, world leaders from every sector descend on New York City for the United Nations General Assembly (UNGA).  The 67th session was no exception. From the official high-level meeting at the UN, to side events and multiple individual meetings, UNGA provides an opportunity for leaders to come together and achieve important outcomes. This was the third year at UNGA for USAID Administrator, Dr. Rajiv Shah. His focus was on food security and nutrition, child survival, maternal health, humanitarian assistance and the Agency’s commitment to achieving the Millennium Development Goals (MDGs).</p>\n<p>We had trouble keeping up with Dr. Shah as he delivered remarks at the <a href=\"http://betterthancash.org/\">Better Than Cash Alliance</a> launch event, a global public-private partnership dedicated to supporting organizations’ transition away from cash to electronic payments; launched <a href=\"http://itvs.org/women-and-girls-lead-global\">Women and Girls Lead Global</a>, a public-private alliance focused on using the power of documentary film and new media to empower women and girls around the world; highlighted child survival, technology and innovation at the Social Good Summit; and co-hosted a high-level event with Rockefeller Foundation President Dr. Judith Rodin on the new international commitment to building resilience for vulnerable communities.</p>\n<p>Is Dr. Shah’s words,  “Our engagement at the end of the day makes the difference between a safer, more secure, more economically prosperous world and one that is less so.”</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "3AOY1xicHRs"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "unga",
+   "name": "UNGA"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "raj-shah",
+   "name": "Raj Shah"
+  },
+  {
+   "slug": "un-general-assembly",
+   "name": "UN General Assembly"
+  },
+  {
+   "slug": "unga",
+   "name": "UNGA"
+  }
+ ],
+ "words": 219,
+ "key": "/2012/09/video-usaid-at-the-un-general-assembly",
+ "year": "2012",
+ "month": "09",
+ "slug": "video-usaid-at-the-un-general-assembly",
+ "original": "https://blog.usaid.gov/2012/09/video-usaid-at-the-un-general-assembly/",
+ "capture": "20221202155503",
+ "listed": true,
+ "first_good": "20121004041516",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240610103400"
+}

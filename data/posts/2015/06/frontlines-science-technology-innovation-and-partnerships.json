@@ -1,0 +1,63 @@
+{
+ "title": "FrontLines: Science, Technology, Innovation and Partnerships",
+ "design": "later",
+ "author": "Angela Rucker",
+ "author_slug": "rhohmann",
+ "date": "2015-06-01",
+ "html": "<p><img-here n=\"0\"></p>\n<p>Read the latest edition of USAID’s <a href=\"http://www.usaid.gov/news-information/frontlines/science-technology-innovation-and-partnerships\">FrontLines</a> to learn some of the ways the Agency is tackling the world’s toughest challenges—like poverty, disease and climate change—by applying science, technology, innovation and partnerships. Some highlights:</p>\n<ul>\n<li><a href=\"http://go.usa.gov/38tXk\">Mobile banking</a> is slowly spreading across sub-Saharan Africa—a region where banks are scarce, but cell phones are plentiful.</li>\n<li><a href=\"http://go.usa.gov/38tKF\">Three Egyptian girls show their smarts</a> in an international competition after attending USAID-supported schools that specialize in new ways to teach science, technology, engineering and math.</li>\n<li>With a <a href=\"http://go.usa.gov/38tkm\">hackathon</a>, Ukrainians show the world how they can pool their ideas and resources to come up with solutions to help 1 million displaced countrymen.</li>\n<li>Don’t judge the looks of this contraption that resembles a diver’s wetsuit until you see how it is <a href=\"http://go.usa.gov/38tQ4\">saving new mothers’ lives</a> in Timor-Leste.</li>\n<li>If you think tropical storms are the biggest threat to Caribbean nations like Jamaica, think again. <a href=\"http://go.usa.gov/38tnx\">USAID is helping Jamaica’s farmers</a> prepare for an equally devastating and recurring menace—drought.</li>\n</ul>\n<p>Don’t miss an issue of FrontLines. To receive an email reminder in your inbox when the latest issue of <a href=\"http://www.usaid.gov/news-information/frontlines\">FrontLines</a> has been posted online, subscribe <a href=\"http://www.usaid.gov/news-information/frontlines/science-technology-innovation-and-partnerships\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2015/06/Blog.FrontLinesPhoto.6-1-2015.jpg",
+   "alt": "Frontlines banner",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2015/06/Blog.FrontLinesPhoto.6-1-2015-300x125.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2015/06/Blog.FrontLinesPhoto.6-1-2015-600x250.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2015/06/Blog.FrontLinesPhoto.6-1-2015.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "frontlines-2",
+   "name": "FrontLines"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "words": 185,
+ "key": "/2015/06/frontlines-science-technology-innovation-and-partnerships",
+ "year": "2015",
+ "month": "06",
+ "slug": "frontlines-science-technology-innovation-and-partnerships",
+ "original": "https://blog.usaid.gov/2015/06/frontlines-science-technology-innovation-and-partnerships/",
+ "capture": "20230530045036",
+ "listed": true,
+ "first_good": "20150607025152",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20241106113042"
+}

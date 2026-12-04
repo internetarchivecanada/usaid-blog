@@ -1,0 +1,66 @@
+{
+ "title": "Food Security Open Data Challenge",
+ "design": "later",
+ "author": "Maura O'Neill, Chief Innovation Officer and Kat Townsend, Special Assistant for Engagement",
+ "author_slug": "sgruber",
+ "date": "2012-05-25",
+ "html": "<p>Last week, President Obama announced the G-8’s commitment to the “<a href=\"http://usaid.gov/press/factsheets/2012/fs120518.html\">New Alliance for Food Security and Nutrition</a>”, the next phase of the G-8’s shared commitment to achieving global food security and nutrition goals. One of the elements of this New Alliance is a focus on science, technology, and innovation including the importance of open and available food security data. The group also committed to convene an international conference on food security and Open Data for G-8 members and stakeholders to determine how to increase openness and access to data. Seizing on the commitment of the G-8, USAID convened <a href=\"http://agrilinks.kdid.org/g8-speakers-innovation-session-presenters\">six leading innovators</a> to showcase mapping, videos, and other tools that use data for more effective development.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/2012/05/food-security-open-data-challenge/thin-air/\"><img-here n=\"0\"></a><figcaption>Thin Air Nitrogen Solutions, fertilizer fixes nitrogen from the air, sidestepping the need for energy-intensive production and transportation infrastructure to get fertilizers to farmers’ fields. Photo Credit: Thin Air Nitrogen Solutions, LLC</figcaption></figure>\n<p>Following the President’s speech, USAID launched a Food Security Open Data Challenge that invites technologists, agriculture stakeholders, entrepreneurs, academics, and others to determine the most creative and wide-reaching use of open data for food security solutions and better, cheaper, and faster results. This work builds on USAID’s far- reaching commitment to open data including the Open Government Partnership, Open Government Initiative, International Aid Transparency Initiative, the newly launched GeoCenter to increase GIS capacity in USAID, and others. Continuing this commitment to transparency, USAID invites all who are interested to join us, and lend your creativity, your curiosity, and your partnership to raising millions out of poverty. The results of this challenge will contribute to the development of an international conference on food security and Open Data for G-8 members and stakeholders, and will complement <a href=\"http://www.feedthefuture.gov/\">Feed the Future</a>’s work to fight hunger and promote broad-based economic growth, particularly through development in the agricultural sector.</p>\n<p>USAID’s Food Security Open Data Challenge includes three core events. In June, USAID will host an Ideation Jam where technologists and agricultural stakeholders will identify key questions of the challenge by focusing on the overlap of food security priorities and the potential of available data. In August, USAID will host a Codeathon to convene technologists, agriculture stakeholders, government representatives, entrepreneurs, and startup experts to finalize challenge submissions and design interventions that are available for investment. Finally in September, Administrator Shah will host a Food Security Datapalooza and announce challenge winners and showcase some of the best ideas for open-data based solutions to food security.</p>\n<p>We look forward to working with a wide range of partners in this effort and welcome you to join us. Palantir Technologies, a Silicon Valley leader in information analysis, is an early partner and will open its mapping and analytical platform to participants so that all food security stakeholders, technologists or not, can participate in new ways to analyze existing information for actionable results.</p>\n<p>Read more about the <a href=\"http://agrilinks.kdid.org/open-agriculture-data-innovation-challenge\">Codeathon</a> or <a href=\"mailto:OpenAgData@USAID.Gov\">contact us</a> to participate.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/05/thin-air-300x225.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/05/thin-air-300x225.jpg"
+    ],
+    [
+     399,
+     "https://blog.usaid.gov/wp-content/uploads/2012/05/thin-air.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "codeathon",
+   "name": "Codeathon"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "g8",
+   "name": "G8"
+  },
+  {
+   "slug": "new-alliance-for-food-security-and-nutrition",
+   "name": "New Alliance for Food Security and Nutrition"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  }
+ ],
+ "words": 481,
+ "key": "/2012/05/food-security-open-data-challenge",
+ "year": "2012",
+ "month": "05",
+ "slug": "food-security-open-data-challenge",
+ "original": "https://blog.usaid.gov/2012/05/food-security-open-data-challenge/",
+ "capture": "20230329071429",
+ "listed": true,
+ "first_good": "20120528014408",
+ "captures": 39,
+ "later_status": "200",
+ "later_ts": "20241011151522"
+}

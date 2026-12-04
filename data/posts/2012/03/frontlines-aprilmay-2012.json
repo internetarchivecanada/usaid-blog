@@ -1,0 +1,85 @@
+{
+ "title": "USAID’s FrontLines – April/May 2012",
+ "design": "later",
+ "author": "Angela Rucker",
+ "author_slug": "lpa-admin",
+ "date": "2012-03-15",
+ "html": "<a href=\"http://blog.usaid.gov/2012/01/frontlines-democracy-human-rights-and-governance/frontlines-header-2/\"><img-here n=\"0\"></a>\n<p>Read the latest edition of USAID’s premier publication, <a href=\"http://www.usaid.gov/frontlines/\"><em>FrontLines</em></a>, to learn more about the Agency’s work with partnerships and in the countries that make up the Latin America and Caribbean region.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/2012/03/frontlines-aprilmay-2012/armenia_usaid_eye-screening-for-vulnerable-people/\"><img-here n=\"1\"></a><figcaption>The Armenian EyeCare Project (AECP) is the brainchild of an Armenian-American diaspora-led organization, which launched its efforts in 2003 to strengthen the eye-care system and reduce preventable blindness in Armenia. In 2004, USAID and AECP joined forces. Through the partnership, USAID/Armenia helped AECP scale up its programs, which complemented the mission’s health care goals for the country. For part of that effort, AECP brought in a mobile eye hospital, which made stops in 90 percent of Armenia’s communities to provide eye exams and necessary treatments. Pictured: a man receives an eye exam. Photo credit: AECP</figcaption></figure>\n<p>Some highlights:</p>\n<ul>\n<li>Forget the bling: Among <a href=\"http://www.usaid.gov/press/frontlines/fl_mar12/FL_mar12_PPP_DIAMONDS.html\">diamond miners in Central African Republic</a>, a girl’s (and a boy’s) best friend is a properly filed land rights agreement.</li>\n</ul>\n<ul>\n<li>Soap. Water. Tippy Tap. After answering nature’s call, some <a href=\"http://www.usaid.gov/press/frontlines/fl_mar12/FL_mar12_PPP_SENEGAL.html\">Senegalese wash up</a> in ways both inventive and resourceful.</li>\n</ul>\n<ul>\n<li>What is proving good for economic growth in <a href=\"http://www.usaid.gov/press/frontlines/fl_mar12/FL_mar12_PPP_SRI_LANKA.html\">post-war Sri Lanka</a> is also providing a positive communal experience for people from all sides of the two-decades-long conflict.</li>\n</ul>\n<ul>\n<li>Prevention <a href=\"http://www.usaid.gov/press/frontlines/fl_mar12/FL_mar12_LAC_CRIME.html\">programs fight violence</a> in some Caribbean and Central American crime hotspots.</li>\n</ul>\n<ul>\n<li>After a helping hand from USAID decades ago, Brazil is <a href=\"http://www.usaid.gov/press/frontlines/fl_mar12/FL_mar12_LAC_TRILATERAL.html\">paying its agricultural success forward</a> by providing aid to less developed countries to help expand their harvests and food exports.</li>\n</ul>\n<p><em><a href=\"http://www.usaid.gov/frontlines/subscribe/\">Subscribe to FrontLines</a></em> for an email reminder when the latest issue is posted online.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header.png",
+   "alt": "frontlines banner graphic",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header-300x69.png"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header-550x126.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header.png"
+    ]
+   ],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/03/Armenia_USAID_eye-screening-for-vulnerable-people-300x199.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/03/Armenia_USAID_eye-screening-for-vulnerable-people-300x199.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/03/Armenia_USAID_eye-screening-for-vulnerable-people-550x365.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "cross-cutting-programs",
+   "name": "Cross-Cutting Programs"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "partnerships",
+   "name": "Partnerships"
+  }
+ ],
+ "words": 255,
+ "key": "/2012/03/frontlines-aprilmay-2012",
+ "year": "2012",
+ "month": "03",
+ "slug": "frontlines-aprilmay-2012",
+ "original": "https://blog.usaid.gov/2012/03/frontlines-aprilmay-2012/",
+ "capture": "20230325180525",
+ "listed": true,
+ "first_good": "20130218015221",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20231128202713"
+}

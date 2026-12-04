@@ -1,0 +1,66 @@
+{
+ "title": "Photo of the Week: Food Assistance in Kenya",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-10-22",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2013/10/photo-of-the-week-7/10332661535_2eb3d8ff8c/\"><img-here n=\"0\"></a><figcaption>A young child benefits from food aid in Dadaab, Kenya. Photo Credit: World Food Programme</figcaption></figure>\n<p><a href=\"http://www.usaid.gov/who-we-are/organization/bureaus/bureau-democracy-conflict-and-humanitarian-assistance/office-food\">The Office of Food for Peace (FFP)</a> provides emergency food assistance to those affected by conflict and natural disasters and provides development food assistance to address the underlying causes of hunger. FFP’s programs cover a broad array of activities designed to help communities build their resilience so they can prevent or mitigate shocks, make sure they have food during a crisis and provide them the tools to recover and build the foundation for their long-term development. Our goal remains constant: to minimize hunger in the world so that people everywhere can enjoy active and productive lives and ultimately, to ensure that one day no one needs food assistance.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/10/10332661535_2eb3d8ff8c-240x180.jpg",
+   "alt": "A young child benefits from food aid in Dadaab, Kenya. Photo Credit: World Food Programme",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332661535_2eb3d8ff8c-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332661535_2eb3d8ff8c-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332661535_2eb3d8ff8c-240x180.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332661535_2eb3d8ff8c-460x345.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332661535_2eb3d8ff8c.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  }
+ ],
+ "words": 123,
+ "key": "/2013/10/photo-of-the-week-7",
+ "year": "2013",
+ "month": "10",
+ "slug": "photo-of-the-week-7",
+ "original": "https://blog.usaid.gov/2013/10/photo-of-the-week-7/",
+ "capture": "20230530115141",
+ "listed": true,
+ "first_good": "20131023135726",
+ "captures": 24,
+ "later_status": "301",
+ "later_ts": "20241220142514"
+}

@@ -1,0 +1,86 @@
+{
+ "title": "FrontLines: Energy/Infrastructure",
+ "design": "later",
+ "author": "Angela Rucker, FrontLines",
+ "author_slug": "lpa-admin",
+ "date": "2014-02-26",
+ "html": "<a href=\"http://www.usaid.gov/news-information/frontlines/energy-infrastructure\"><img-here n=\"0\"></a>\n<p>Read the latest edition of USAID’s <a href=\"http://www.usaid.gov/news-information/frontlines/energy-infrastructure\">FrontLines</a> to see how the Agency invests in energy and infrastructure projects around the world. Some highlights:</p>\n<p>An <a href=\"http://www.usaid.gov/news-information/frontlines/energy-infrastructure/making-powerful-impact-ethiopia\">Ethiopian-born entrepreneur</a> from Canada was hoping to operate a mining facility in his homeland, but his plans were thwarted by one thing — a lack of energy to power the mine. Read how Nejib Abba Biya and the Ethiopian Government, with support from the United States, are working to use the country’s natural geothermal energy as a reliable, renewable power source.</p>\n<p><a href=\"http://www.usaid.gov/news-information/frontlines/energy-infrastructure/electricity-sparks-life-northern-haiti\">Electricity 24 hours a day</a>, seven days a week is the new — and welcome — normal for residents living in Haiti’s Caracol Village.</p>\n<p>Waiting and waiting and waiting for a web page to load — that is so 1990s. Just ask the residents and aid workers at the refugee camp in Dadaab, Kenya, where <a href=\"http://www.usaid.gov/news-information/frontlines/energy-infrastructure/dadaabnet-wiring-worlds-largest-refugee-camp\">high-speed Internet access</a> is only a click away.</p>\n<p>It’s Sri Lanka’s version of “Back to the Future” as some of its citizens embrace <a href=\"http://www.usaid.gov/news-information/frontlines/energy-infrastructure/rural-sri-lanka-ancient-technology-eases-water-woes\">rainwater harvesting</a>, a practice dating back to the 5th century that today has a 21st century, enviro-friendly appeal.</p>\nIf you want an e-mail reminder in your inbox when the latest issue of <a href=\"http://www.usaid.gov/news-information/frontlines/energy-infrastructure\">FrontLines</a> has been posted online, <a href=\"http://www.usaid.gov/stayconnected/listserv\">subscribe here</a>.",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/02/fl_blog_janfeb14.jpg",
+   "alt": "FrontLines January/February 2014: Energy / Infrastructure",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/02/fl_blog_janfeb14-150x111.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2014/02/fl_blog_janfeb14-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/02/fl_blog_janfeb14-240x178.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2014/02/fl_blog_janfeb14-460x341.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/02/fl_blog_janfeb14.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "frontlines-2",
+   "name": "FrontLines"
+  },
+  {
+   "slug": "power-africa",
+   "name": "Power Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "electricity",
+   "name": "Electricity"
+  },
+  {
+   "slug": "infrastructure",
+   "name": "Infrastructure"
+  },
+  {
+   "slug": "mobile-technology",
+   "name": "Mobile Technology"
+  },
+  {
+   "slug": "power-africa",
+   "name": "Power Africa"
+  },
+  {
+   "slug": "renewable-energy",
+   "name": "Renewable energy"
+  }
+ ],
+ "words": 205,
+ "key": "/2014/02/frontlines-energyinfrastructure",
+ "year": "2014",
+ "month": "02",
+ "slug": "frontlines-energyinfrastructure",
+ "original": "https://blog.usaid.gov/2014/02/frontlines-energyinfrastructure/",
+ "capture": "20230602224910",
+ "listed": true,
+ "first_good": "20140427040759",
+ "captures": 26,
+ "later_status": "-",
+ "later_ts": "20230904052156"
+}

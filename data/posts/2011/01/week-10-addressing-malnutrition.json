@@ -1,0 +1,61 @@
+{
+ "title": "Week 10: Addressing Malnutrition",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2011-01-27",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg\"><img-here n=\"0\"></a></p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/01/costa-rica.jpg\"><img-here n=\"1\"></a><figcaption>Insufficient food and lack of knowledge about child feeding makes malnutrition a major health problem in many developing countries. To help solve the problem Costa Rica in the 1960’s has established a National Nutrition Clinic under the direction of Dr. Uriel Badilla, one of only two nutrition specialists in the tiny country. Dr. Badilla received training for his work at the National Institute of Nutrition and Children’s Hospital of Mexico under a grant from USAID. Photo Credit: USAID</figcaption></figure>\n<p>We have a long history of addressing malnutrition and it remains one of our top priorities.<br>\nCheck out our current work at <a href=\"http://www.feedthefuture.gov\">Feed the Future</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "alt": "USAID 50th anniversary banner",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/costa-rica-e1296168133713.jpg",
+   "alt": "",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/01/costa-rica.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "malnutrition",
+   "name": "malnutrition"
+  }
+ ],
+ "words": 104,
+ "key": "/2011/01/week-10-addressing-malnutrition",
+ "year": "2011",
+ "month": "01",
+ "slug": "week-10-addressing-malnutrition",
+ "original": "https://blog.usaid.gov/2011/01/week-10-addressing-malnutrition/",
+ "capture": "20230329171934",
+ "listed": true,
+ "first_good": "20110130180548",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20240527012755"
+}

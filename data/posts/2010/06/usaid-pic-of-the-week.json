@@ -1,0 +1,79 @@
+{
+ "title": "USAID – Pic of the Week",
+ "design": "later",
+ "author": "Rob Noyes",
+ "author_slug": "rnoyes",
+ "date": "2010-06-24",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/06/Angelina-Jolie-visits-USAID-in-Haiti1.jpg\"><img-here n=\"0\"></a><figcaption>Angelina Jolie visits USAID at the U.S. Embassy on June 19, 2010. Photo by: Kendra Helmer</figcaption></figure>\n<p>Angelina Jolie, U.N.’s goodwill ambassador, talks with USAID/Haiti Mission Director Carleene Dei (in black vest) at the U.S. Embassy in Port-au-Prince, Haiti, on June 19, 2010. Jolie spoke about child-protection issues with the State Department, <a href=\"http://www.usaid.gov\">USAID</a> and USAID partner <a href=\"http://www.padf.org/\">Pan American Development Foundation</a>.</p>\n<p>For more pics, check out <a href=\"http://www.facebook.com/album.php?aid=184858&amp;id=62690599685&amp;l=7b8dc1823b\">USAID’s Facebook Album</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/06/Angelina-Jolie-visits-USAID-in-Haiti1-300x200.jpg",
+   "alt": "Angelina Jolie visits USAID",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/06/Angelina-Jolie-visits-USAID-in-Haiti1-300x200.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/06/Angelina-Jolie-visits-USAID-in-Haiti1-1024x682.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/06/Angelina-Jolie-visits-USAID-in-Haiti1.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "angelina-jolie",
+   "name": "Angelina Jolie"
+  },
+  {
+   "slug": "earthquake",
+   "name": "Earthquake"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "pic-of-the-week",
+   "name": "Pic of the Week"
+  }
+ ],
+ "words": 69,
+ "key": "/2010/06/usaid-pic-of-the-week",
+ "year": "2010",
+ "month": "06",
+ "slug": "usaid-pic-of-the-week",
+ "original": "https://blog.usaid.gov/2010/06/usaid-pic-of-the-week/",
+ "capture": "20230325105054",
+ "listed": true,
+ "first_good": "20100906161548",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240421080431"
+}

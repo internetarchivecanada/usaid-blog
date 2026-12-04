@@ -1,0 +1,142 @@
+{
+ "title": "Virginia Tech Students Fight Human Trafficking, One App at a Time",
+ "design": "later",
+ "author": "Wes Williams, Kwamina Orleans-Pobee and Nicholas Montgomery, undergraduate students at Virginia Polytechnic Institute and State University (Virginia Tech)",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-17",
+ "html": "<p><em>In March, the United States Agency for International Development (USAID) and its partners announced the winners of its <a href=\"http://www.challengeslavery.org/\">Counter-Trafficking in Persons (C-TIP) Campus Challenge Tech Contest</a>– a global call to college students to develop creative technology solutions to help prevent human trafficking. USAID invited some of the contest winners and participants to Washington, D.C., this April to participate in the <a href=\"http://www.whitehouse.gov/endtrafficking\">White House Forum to Combat Human Trafficking</a> and discuss their winning concepts with USAID staff and partner organizations. This is a blog about their trip to Washington. </em></p>\n<p>Popular culture has pegged Washington, D.C., as the home of the bureaucrat, a city where red tape rules. Our time in the capital is a testament to the narrowness of this idea. While we don’t pretend that we got a full picture of the federal government during our brief stay, the experiences we shared speak to a government that still has compassionate members and is made up of individuals that see love as “central to this fight.” This was a phrase that Ambassador Luis CdeBaca used as he spoke during the presentation of the President’s Advisory Council on Faith-Based and Neighborhood Partnerships report on “Building Partnerships to Eradicate Modern-Day Slavery.” This event was one of many meetings we attended during our two days, a time spent better understanding government intervention in human trafficking and developing further the ideas that were awarded first and second place prizes in the USAID C-TIP Campus Challenge.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>C-TIP Campus Challenge Tech Contest participants meet with Sarah Mendelson, USAID Deputy Assistant Administrator for Democracy, Conflict and Humanitarian Assistance. Photo Credit: USAID</figcaption></figure>\n<p>Our two winning concepts – <a href=\"http://youtu.be/ADP04eXQLq8\"><em>AboliShop</em></a> a web browser application that helps online shoppers make smart choices by alerting them to products that may have forced or exploited labor in their supply chains, and a <a href=\"http://www.usaid.gov/sites/default/files/documents/2496/Mxit%20Freedom%20Line.pdf\"><em>Mxit trafficking hotline</em></a> (PDF) that marries Africa’s largest social network with existing hotline technologies – were tuned and refined by a variety of trafficking experts while we were in Washington. This refinement process has seen us through to the other side, where we are now in a position to move toward making these products available for public use in the near future.</p>\n<p>During our time in Washington, USAID connected us with a variety of groups, from religious leaders to large corporations to passionate activists, all aiming to end trafficking on a global scale. We saw much of the public sector’s commitment at the <a href=\"http://www.whitehouse.gov/blog/2013/04/10/working-together-combat-human-trafficking\">White House Forum to End Human Trafficking</a> and the private sector’s commitment at the Google announcement of their <a href=\"http://googleblog.blogspot.com/2013/04/fighting-human-trafficking.html\">Global Trafficking Hotline Network</a>. Our discussions with these groups made a difference in the future of AboliShop and the Mxit trafficking hotline and also reshaped the way we will be involved in the fight on a personal level.</p>\n<p>As for the future of our projects, we want to see AboliShop become a common, not a niche, experience for online consumers, which will only be possible with the energy and resources of groups willing to work alongside us. Africa is in desperate need of trafficking hotline resources, as the existing hotlines are both sparse and limited by a variety of factors. We hope that we can be part of the solution to this problem, joining the organizations already working on the ground to grow the African trafficking hotline network. Keep an eye out for news from AboliShop and Mxit in the days to come.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/CTIP-460x345.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/CTIP-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/CTIP-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/CTIP-240x180.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/CTIP-460x345.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/CTIP-600x450.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "abolishop",
+   "name": "Abolishop"
+  },
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "app",
+   "name": "App"
+  },
+  {
+   "slug": "c-tip-policy",
+   "name": "C-TIP policy"
+  },
+  {
+   "slug": "counter-trafficking",
+   "name": "counter-trafficking"
+  },
+  {
+   "slug": "endtrafficking",
+   "name": "endtrafficking"
+  },
+  {
+   "slug": "global-trafficking-hotline-network",
+   "name": "Global Trafficking Hotline Network"
+  },
+  {
+   "slug": "human-trafficking",
+   "name": "Human Trafficking"
+  },
+  {
+   "slug": "mobile-applications",
+   "name": "mobile applications"
+  },
+  {
+   "slug": "modern-slavery",
+   "name": "Modern Slavery"
+  },
+  {
+   "slug": "mxit",
+   "name": "Mxit"
+  },
+  {
+   "slug": "mxit-trafficking-hotline",
+   "name": "Mxit trafficking hotline"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "trafficking",
+   "name": "Trafficking"
+  },
+  {
+   "slug": "trafficking-app-challenge",
+   "name": "Trafficking App Challenge"
+  },
+  {
+   "slug": "trafficking-hotline",
+   "name": "trafficking hotline"
+  },
+  {
+   "slug": "virginia-tech",
+   "name": "Virginia Tech"
+  },
+  {
+   "slug": "white-house",
+   "name": "White House"
+  }
+ ],
+ "words": 563,
+ "key": "/2013/05/virginia-tech-students-fight-human-trafficking-one-app-at-a-time",
+ "year": "2013",
+ "month": "05",
+ "slug": "virginia-tech-students-fight-human-trafficking-one-app-at-a-time",
+ "original": "https://blog.usaid.gov/2013/05/virginia-tech-students-fight-human-trafficking-one-app-at-a-time/",
+ "capture": "20230325175301",
+ "listed": true,
+ "first_good": "20150918223647",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20240617173736"
+}

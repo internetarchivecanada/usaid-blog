@@ -1,0 +1,48 @@
+{
+ "title": "Video of the Week",
+ "design": "later",
+ "author": "Evan Papp, Office of Transition Initiatives",
+ "author_slug": "lpa-admin",
+ "date": "2012-08-06",
+ "html": "<video-here kind=\"youtube\" id=\"tVjh_ffNwwo\"></video-here>\n<p>In this short video, Diego Bustamante talks about his experience working as a counterpart with USAID’s Office of Transition Initiatives (OTI). Diego highlights the innovative approach OTI used in Colombia from 2007 through 2011 that led to the Colombian government adopting OTI’s strategy, which helped to reduce conflict and improve government legitimacy in former guerilla controlled areas.</p>\n<p>The video was made to showcase OTI’s work at the <a href=\"http://frontiers.usaid.gov/\">Frontiers in Development Conference</a> in Washington, D.C. on June 11, 2012. The video was shown before a panel titled, “Helping Democracies Deliver.”</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "tVjh_ffNwwo"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "colombia",
+   "name": "Colombia"
+  },
+  {
+   "slug": "frontiers",
+   "name": "Frontiers"
+  },
+  {
+   "slug": "latin-america",
+   "name": "Latin America"
+  }
+ ],
+ "words": 89,
+ "key": "/2012/08/video-of-the-week-4",
+ "year": "2012",
+ "month": "08",
+ "slug": "video-of-the-week-4",
+ "original": "https://blog.usaid.gov/2012/08/video-of-the-week-4/",
+ "capture": "20230321080803",
+ "listed": true,
+ "first_good": "20120808094516",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20230930031255"
+}

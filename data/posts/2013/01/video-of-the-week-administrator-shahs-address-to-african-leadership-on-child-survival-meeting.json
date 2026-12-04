@@ -1,0 +1,56 @@
+{
+ "title": "Video of the Week: Administrator Shah’s Address to African Leadership on Child Survival Meeting",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-01-22",
+ "html": "<video-here kind=\"youtube\" id=\"I2Y7y-EfIHM\"></video-here>\n<p>In an effort to catalyze global action for child survival, the Governments of Ethiopia, India, and the United States together with UNICEF convened the ‘Child Survival Call to Action’ in Washington, D.C. in June 2012. . Under the banner of ‘Committing to Child Survival: <a href=\"http://www.apromiserenewed.org/index.html\">A Promise Renewed</a>‘, more than 160 governments signed a pledge to renew their commitment to child survival, to eliminate all preventable child mortality in two decades.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "I2Y7y-EfIHM"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "child-survival-call-to-action",
+   "name": "Child Survival Call to Action"
+  },
+  {
+   "slug": "ethiopia",
+   "name": "Ethiopia"
+  }
+ ],
+ "words": 71,
+ "key": "/2013/01/video-of-the-week-administrator-shahs-address-to-african-leadership-on-child-survival-meeting",
+ "year": "2013",
+ "month": "01",
+ "slug": "video-of-the-week-administrator-shahs-address-to-african-leadership-on-child-survival-meeting",
+ "original": "https://blog.usaid.gov/2013/01/video-of-the-week-administrator-shahs-address-to-african-leadership-on-child-survival-meeting/",
+ "capture": "20230323165510",
+ "listed": true,
+ "first_good": "20130217104535",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240416095740"
+}

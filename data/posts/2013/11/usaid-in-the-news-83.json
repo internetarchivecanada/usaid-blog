@@ -1,0 +1,102 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Kelsey Bensch, USAID intern",
+ "author_slug": "lpa-admin",
+ "date": "2013-11-23",
+ "html": "<p><a href=\"http://www.usnews.com/news/articles/2013/11/20/aid-workers-settle-in-for-long-haul-after-haiyan\">US News and World Report</a> reported on USAID’s contributions to the relief effort in the Philippines following the destruction of Typhoon Haiyan. The article focuses on USAID’s decision to purchase food directly from local Filipino distributors—a choice which will not only ease the logistical complications of getting supplies to the areas where they are needed, but also inject cash into the Philippine economy at a time when it is greatly needed. Jeremy Konyndyk, director of the U.S. Foreign Disaster Assistance program at USAID, said, “We’re getting to a point where we can start thinking about recovery aspects, but we don’t want to declare victory prematurely. The destruction in those coastal areas was near total.”</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>This photo was taken in hard-hit Tacloban, where USAID, working with UNICEF, has helped repair the municipal water system. Photo credit: IOM/J. Lowry</figcaption></figure>\n<p><a href=\"http://www.trust.org/item/20131119172121-sncrv\">Thomas Reuters Foundation</a> featured a story that examined the <a href=\"http://www.usaid.gov/haiyan\">USAID relief efforts in the Philippines</a> in the light of lessons learned from the 2010 Haiti earthquake. The piece quotes USAID Administrator Rajiv Shah saying that the Philippines’ “strong, capable central government” will help avoid problems in the reconstruction process. “To get reconstruction investment back into the (Philippines) economy and rebuild these communities will take a longer amount of time and will have to be very strategic and focused. But it will require very strong leadership from the government of Philippines and we expect we will see that,” said Shah.</p>\n<p><a href=\"http://www.gmanetwork.com/news/story/336529/news/nation/relief-ops-in-yolanda-hit-areas-their-biggest-so-far-usaid-exec\">GMA News</a> reported on the scale of USAID’s relief operations for victims of <a href=\"http://www.usaid.gov/haiyan\">Typhoon Haiyan</a>, quoting Al Dwyer, the head of the Disaster Assistance Response Team (DART) at USAID, who said that the current effort in the Philippines “is much greater than what we have ever done in the past.” The U.S. is working with other countries to coordinate the response, and has donated at least $47 million in humanitarian assistance and sent 2.6 million food parcels thus far.</p>\n<p>Another piece from <a href=\"http://www.gmanetwork.com/news/story/335951/news/nation/us-pledges-add-l-10m-for-yolanda-victims\">GMA News</a> focused on the $10 million that was pledged earlier in the week by the U.S. government to help restore clean water in Tacloban City and provide support to the logistical operations. USAID Assistant Administrator of Democracy, Conflict, and Humanitarian Assistance Nancy E. Lindborg said that the funding “will allow much-needed relief supplies to reach to hard-hit areas and ensure that 200,000 people in and around Tacloban have clean running water.”</p>\n<p><a href=\"https://www.devex.com/en/news/usaid-must-improve-on-resilience-understand/82354\">Devex</a> reported on a <a href=\"http://www.usaid.gov/news-information/speeches/nov-21-2013-administrator-rajiv-shah-brookings-institution-ending-extreme-poverty\">speech</a> given by Administrator Shah at Brookings Institution, which outlined the agency’s new three-part commitment to helping end extreme poverty. The approach will focus on public-private partnerships, country programs that demand mutual accountability and disaster-prone, fragile areas and communities. In the speech, Shah expressed that a focus on fragile areas must be better informed by an understanding of what results investment in these areas can be expected to produce.</p>\n<p><a href=\"http://www.spyghana.com/usaid-awards-scholarships-water-sanitation-related-studies/\">Spy Ghana</a> covered USAID scholarship awards to prospective students through the USAID West Africa Water Supply, Sanitation and Hygiene Program at the University for Development Studies in Tamale. The scholarships will support 30 students at six universities in Burkina Faso, Ghana, and Niger who wish to pursue master’s degrees in the fields of soil and water conservation, innovation communications, development studies, and science.</p>\n<p><a href=\"http://www.dhakatribune.com/environment/2013/nov/20/four-year-tiger-conservation-project-starts-2014\">Dhaka Tribune</a> featured a piece on the USAID Bengal Tiger Conservation Activity partnership with WildTeam focused on conserving the rich biodiversity of Bangladesh, particularly the Royal Bengal Tiger. The effort, named the Bagh Project, will devote approximately $13 million to wildlife conservation efforts through reducing illegal trafficking, minimizing human-wildlife conflict, enhancing outreach and engagement, and improving livelihoods for conservation.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/11/10980627386_b6612cd934-240x159.jpg",
+   "alt": "This photo was taken in hard-hit Tacloban, where USAID, working with UNICEF, has helped repair the municipal water system. Photo credit:  IOM/J. Lowry",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/10980627386_b6612cd934-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/10980627386_b6612cd934-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/10980627386_b6612cd934-460x306.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/10980627386_b6612cd934.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "haiyan",
+   "name": "Haiyan"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "philippines",
+   "name": "Philippines"
+  },
+  {
+   "slug": "typhoon-haiyan",
+   "name": "Typhoon Haiyan"
+  },
+  {
+   "slug": "typhoon-yolanda",
+   "name": "Typhoon Yolanda"
+  }
+ ],
+ "words": 586,
+ "key": "/2013/11/usaid-in-the-news-83",
+ "year": "2013",
+ "month": "11",
+ "slug": "usaid-in-the-news-83",
+ "original": "https://blog.usaid.gov/2013/11/usaid-in-the-news-83/",
+ "capture": "20221129175508",
+ "listed": true,
+ "first_good": "20140912135121",
+ "captures": 26,
+ "later_status": "",
+ "later_ts": ""
+}

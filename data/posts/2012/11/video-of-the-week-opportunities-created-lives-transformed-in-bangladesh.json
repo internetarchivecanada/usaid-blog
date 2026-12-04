@@ -1,0 +1,56 @@
+{
+ "title": "Video of the Week “Opportunities Created, Lives Transformed in Nepal”",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-11-08",
+ "html": "<video-here kind=\"youtube\" id=\"bhm5D6wtDag\"></video-here>\n<p>Check out this  incredible video on opportunities created, lives transformed in Nepal. Over the past five years, USAID’s Education for Income Generation program has helped tens of thousands of youth not only find skills-based work at home but also become employers themselves. Today, 74,000 disadvantaged youth are reaping benefits, with higher incomes, raised living standards, and substantially increased food security.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "bhm5D6wtDag"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bangladesh",
+   "name": "Bangladesh"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "words": 60,
+ "key": "/2012/11/video-of-the-week-opportunities-created-lives-transformed-in-bangladesh",
+ "year": "2012",
+ "month": "11",
+ "slug": "video-of-the-week-opportunities-created-lives-transformed-in-bangladesh",
+ "original": "https://blog.usaid.gov/2012/11/video-of-the-week-opportunities-created-lives-transformed-in-bangladesh/",
+ "capture": "20230530112454",
+ "listed": true,
+ "first_good": "20121204195837",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240610184548"
+}

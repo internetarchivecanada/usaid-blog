@@ -1,0 +1,56 @@
+{
+ "title": "Podcast of the Week: Changing the World One Property Right at a Time",
+ "design": "later",
+ "author": "USAID Office of Education",
+ "author_slug": "lrodriguez",
+ "date": "2013-09-11",
+ "html": "<video-here kind=\"youtube\" id=\"kMfCXoHG1Lg\"></video-here>\n<p>Land tenure, or helping people in developing countries establish clear rights to their property, is a little-known issue that is nonetheless essential to the global fight on poverty. This podcast, based on an interview with USAID’s land tenure division chief Gregory Myers, explains the issue and how the U.S. Government is helping secure property rights around the globe. Follow our work on land tenure this month on Twitter by following <a href=\"https://twitter.com/search?q=%23landmatters&amp;src=typd\">#landmatters</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "kMfCXoHG1Lg"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "land-tenure-2",
+   "name": "Land Tenure"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "land-tenure",
+   "name": "land tenure"
+  },
+  {
+   "slug": "landmatters",
+   "name": "landmatters"
+  }
+ ],
+ "words": 72,
+ "key": "/2013/09/podcast-of-the-week-changing-the-world-one-property-right-at-a-time",
+ "year": "2013",
+ "month": "09",
+ "slug": "podcast-of-the-week-changing-the-world-one-property-right-at-a-time",
+ "original": "https://blog.usaid.gov/2013/09/podcast-of-the-week-changing-the-world-one-property-right-at-a-time/",
+ "capture": "20230530065110",
+ "listed": true,
+ "first_good": "20140110094140",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240416192959"
+}

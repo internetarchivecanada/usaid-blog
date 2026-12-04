@@ -1,0 +1,140 @@
+{
+ "title": "Shared Ag Data is a Secured Future for Vulnerable Populations",
+ "design": "later",
+ "author": "Jimmy Wambua, M-Farm",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-29",
+ "html": "<p>In Kahuho village, up on the foot of the Aberdare Ranges, is a potato farmer, Loise Mugure. Loise owns a two-and-a-half acre piece of land but while she could plant it all at once, she only cultivates a quarter an acre each season. She is among the 87 farmers from her village who approached <a href=\"http://www.mfarm.co.ke/\">M-Farm</a> for help.</p>\n<p>The price uncertainty on agricultural commodities has forced farmers to gamble on how much to plant each season.</p>\n<p>Yes, these farmers had learned and embraced good agricultural practices. They have adopted new climate resilient crop varieties, even improved the health of their soils but their problems persisted. They needed information on how the markets behaved.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Local farmer sells potatoes. Photo credit: USAID</figcaption></figure>\n<p>At M-Farm, we set out to five markets in <a href=\"http://www.usaid.gov/kenya\">Kenya</a> to provide them with real-time agricultural price information. We went a step further and made this information readily available through SMS platform. We thought this was the ultimate solution the farmers needed. There still existed a gap. The farmers wanted to be shown the future of markets. It needed data. The data was scarce. We could only do much with the few months’ data we had gathered.</p>\n<p>Working with farmers on a daily basis, I became frustrated too. I could not provide them with the outlooks they needed because I did not have the agricultural data to analyse and present to them.</p>\n<p>It is exciting to have the <a href=\"http://www.fews.net/Pages/default.aspx\">Famine Early Warning Systems Network</a> (FEWSNET) dataset on Agriculture available to M-Farm. As a software solution and Agribusiness company focused on connecting farmers, we intend to integrate this dataset into our SMS information platform for our farmers.</p>\n<p>We are processing the data to more meaningful information to farmers, then package it to suit their needs. This will help the farmers take important decisions on agricultural productivity.</p>\n<p>What is beautiful about the FEWSNET data that the USAID has provided to our farmers is that it is from markets we know and on crops that are our staples. Finding local interpretation of the FEWSNET dataset gives us control of our situation. We can help protect food insecure populations from hunger with this data that has been made open to us.</p>\n<figure class=\"alignleft\"><img-here n=\"1\"><figcaption>Agricultural productivity creates benefits for everyone in the community. Photo credit: USAID</figcaption></figure>\n<p>With access to the FEWSNET market price data, our farmers are richer with more useful information on the market behavior. The more the data, the more sophisticated the analysis and the presentation tool.</p>\n<p>Connecting farmers with the right information and at the right time levels the playing field for them, creates transparency and improves their livelihoods.</p>\n<p>At M-Farm the FEWSNET database is not just data, it is critical information that is finding its way into the lives of the primary producers who feed the nation.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/04/selling-305x460.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     99,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/selling-99x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/selling-240x360.jpg"
+    ],
+    [
+     305,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/selling-305x460.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/selling-600x902.jpg"
+    ],
+    [
+     2000,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/selling.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/04/save-hungry-population-240x159.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/save-hungry-population-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/save-hungry-population-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/save-hungry-population-460x305.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/save-hungry-population-600x398.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "ag-data",
+   "name": "ag data"
+  },
+  {
+   "slug": "agribusiness",
+   "name": "Agribusiness"
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "famine-early-warning-systems-network",
+   "name": "Famine Early Warning Systems Network"
+  },
+  {
+   "slug": "farming",
+   "name": "farming"
+  },
+  {
+   "slug": "fewsnet",
+   "name": "FEWSNET"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "m-farm",
+   "name": "M-Farm"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "resilience",
+   "name": "Resilience"
+  },
+  {
+   "slug": "sms",
+   "name": "SMS"
+  }
+ ],
+ "words": 462,
+ "key": "/2013/04/shared-ag-data-is-a-secured-future-for-vulnerable-populations",
+ "year": "2013",
+ "month": "04",
+ "slug": "shared-ag-data-is-a-secured-future-for-vulnerable-populations",
+ "original": "https://blog.usaid.gov/2013/04/shared-ag-data-is-a-secured-future-for-vulnerable-populations/",
+ "capture": "20230530034909",
+ "listed": true,
+ "first_good": "20130531232046",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20240624185418"
+}

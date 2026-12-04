@@ -1,0 +1,87 @@
+{
+ "title": "USAID’s Frontlines – June 2010",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-07-06",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/07/Frontlines.jpg\"><img-here n=\"0\"></a><br>\nRead the latest edition of USAID’s premier publication, FrontLines for  these stories:</p>\n<p>Administrator Rajiv Shah supports the new $3.5 billion Feed the Future initiative with trips to two target countries, Bangladesh and Sudan</p>\n<p>USAID responds to two back-to-back natural disasters in Guatemala in May</p>\n<p>In the Agency’s new science and technology office, scientific breakthroughs are being touted as a way to tackle health, agriculture and water challenges in developing countries</p>\n<p>Preventing trade in “conflict diamonds” in Central African Republic starts with helping miners clearly establish ownership rights to diamond-rich properties</p>\n<p>The 2010 InterAction forum draws hundreds to debate the methods, policies, goals and rationale for U.S. foreign aid</p>\n<hr>\n<p>Read these stories and more in the new issue of <a href=\"http://www.usaid.gov/press/frontlines/\">FrontLines</a>. If you would like to automatically receive FrontLines every month, you can subscribe <a href=\"http://www.usaid.gov/frontlines/subscribe/\">here</a>.</p>\n<hr>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/07/Frontlines-300x101.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Frontlines-300x101.jpg"
+    ],
+    [
+     853,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Frontlines.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/07/Frontlines.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "bangladesh",
+   "name": "Bangladesh"
+  },
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  }
+ ],
+ "words": 135,
+ "key": "/2010/07/usaids-frontlines-june-2010",
+ "year": "2010",
+ "month": "07",
+ "slug": "usaids-frontlines-june-2010",
+ "original": "https://blog.usaid.gov/2010/07/usaids-frontlines-june-2010/",
+ "capture": "20230330011135",
+ "listed": true,
+ "first_good": "20100711001441",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240417082516"
+}

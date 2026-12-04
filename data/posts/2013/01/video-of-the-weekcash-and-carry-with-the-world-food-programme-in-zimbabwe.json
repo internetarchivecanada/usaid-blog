@@ -1,0 +1,49 @@
+{
+ "title": "Video of the Week: Cash and Carry with the World Food Programme in Zimbabwe",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-01-07",
+ "html": "<frame-here src=\"http://gifts.wfp.org/sites/all/libraries/flowplayer3/flowplayer.commercial-3.2.5.swf?0.41921527520753443\"></frame-here>\n<p>In parts of <a href=\"http://www.usaid.gov/zimbabwe/food-assistance\">Zimbabwe</a> where market conditions allow, the <a href=\"http://www.wfp.org\">World Food Programme</a>  is arranging for cash to be given to those in need.  In this way, people make their own decisions about buying their food – and the local economy benefits too.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [
+  "http://gifts.wfp.org/sites/all/libraries/flowplayer3/flowplayer.commercial-3.2.5.swf?0.41921527520753443"
+ ],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "world-food-programme",
+   "name": "World Food Programme"
+  },
+  {
+   "slug": "zimbabwe",
+   "name": "Zimbabwe"
+  }
+ ],
+ "words": 42,
+ "key": "/2013/01/video-of-the-weekcash-and-carry-with-the-world-food-programme-in-zimbabwe",
+ "year": "2013",
+ "month": "01",
+ "slug": "video-of-the-weekcash-and-carry-with-the-world-food-programme-in-zimbabwe",
+ "original": "https://blog.usaid.gov/2013/01/video-of-the-weekcash-and-carry-with-the-world-food-programme-in-zimbabwe/",
+ "capture": "20230609011718",
+ "listed": true,
+ "first_good": "20130115085454",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20250101150727"
+}

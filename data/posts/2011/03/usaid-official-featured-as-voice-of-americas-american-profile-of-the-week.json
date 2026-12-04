@@ -1,0 +1,67 @@
+{
+ "title": "USAID Official Featured as Voice of America’s “American Profile of the Week”",
+ "design": "later",
+ "author": "Nicole Schiegg",
+ "author_slug": "nicole-schiegg",
+ "date": "2011-03-22",
+ "html": "<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/03/480-1-giving-dropsimg-040.jpg\"><img-here n=\"0\"></a><figcaption>Ellyn Ogden, USAID’s worldwide polio eradication coordinator, immunizes a child during a festive kick-off event for a polio vaccination campaign in Kabul, Afghanistan.</figcaption></figure>\n<p>USAID’s Worldwide Polio Eradication Coordinator, Ellyn Ogden, has devoted her career to eradicating polio and advocating for children’s health.</p>\n<p><a href=\"http://www.voanews.com/english/news/usa/people/Leading-the-US-Fight-to-End-Polio--118357584.html\">Read</a> more about her life and work in this week’s VOA profile.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/03/480-1-giving-dropsimg-040-300x200.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/03/480-1-giving-dropsimg-040-300x200.jpg"
+    ],
+    [
+     480,
+     "https://blog.usaid.gov/wp-content/uploads/2011/03/480-1-giving-dropsimg-040.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/03/480-1-giving-dropsimg-040.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "polio",
+   "name": "Polio"
+  },
+  {
+   "slug": "voice-of-america",
+   "name": "Voice of America"
+  }
+ ],
+ "words": 54,
+ "key": "/2011/03/usaid-official-featured-as-voice-of-americas-american-profile-of-the-week",
+ "year": "2011",
+ "month": "03",
+ "slug": "usaid-official-featured-as-voice-of-americas-american-profile-of-the-week",
+ "original": "https://blog.usaid.gov/2011/03/usaid-official-featured-as-voice-of-americas-american-profile-of-the-week/",
+ "capture": "20210615065118",
+ "listed": false,
+ "first_good": "20111017093519",
+ "captures": 19,
+ "later_status": "",
+ "later_ts": ""
+}

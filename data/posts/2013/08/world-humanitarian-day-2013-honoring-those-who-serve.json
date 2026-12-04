@@ -1,0 +1,103 @@
+{
+ "title": "World Humanitarian Day 2013: Honoring Those Who Serve",
+ "design": "later",
+ "author": "Carol Chan, Acting Director, Office of U.S. Foreign Disaster Assistance",
+ "author_slug": "lpa-admin",
+ "date": "2013-08-16",
+ "html": "<p><img-here n=\"0\"><em>World Humanitarian Day is August 19, 2013.</em></p>\n<p>Exactly 10 years ago, on August 19, 2003, a bomb exploded at the United Nations headquarters in Baghdad. Twenty-two people died that day and dozens more were injured—men and women who dedicated their lives to help and care for people affected by the war in Iraq.</p>\n<p>A decade later, this tragic event has become a time for the international community to recognize the sacrifice of aid workers around the world who face danger and adversity to help others. On World Humanitarian Day, we pause to remember those who died, as well as celebrate the commitment and passion of those, who, at this very moment, are saving lives in some of the most dangerous regions around the world.</p>\n<p>It’s a day to remember the doctors, nurses, and medical staff providing assistance on the frontlines of the <a href=\"http://www.usaid.gov/crisis/syria\">conflict in Syria</a>. It’s a day to remember our teams working in <a href=\"http://www.usaid.gov/crisis/south-sudan\">South Sudan</a>’s Jonglei State, where violence has displaced approximately 100,000 people to remote areas where they lack the most basic necessities.</p>\n<p>It’s a day to highlight the efforts of unsung heroes across the globe: our USAID colleagues, our dedicated partners, and the global community, who are tirelessly responding to crises that are growing in complexity and magnitude. For three consecutive years, annual economic losses from disasters have exceeded $100 billion, according to the U.N.  And last year, the number of people displaced within their own countries by conflict and other violence skyrocketed to 28.8 million—the highest figure every recorded.</p>\n<p>This World Humanitarian Day, the U.N. is kicking off a one-month campaign called <a href=\"http://www.worldhumanitarianday.org\"><em>The World Needs More</em></a>to inspire governments, companies, and individuals to turn words into action and raise awareness of humanitarian needs around the world.  It’s a global movement not only to mobilize critical resources for the millions affected by disasters around the world, but to remind us of what we can achieve by working together.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/08/WHD13_RGB_ENGLISH-logo-376x460.png",
+   "alt": "World Humanitarian Day logo",
+   "srcset": [
+    [
+     122,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/WHD13_RGB_ENGLISH-logo-122x150.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/WHD13_RGB_ENGLISH-logo-240x293.png"
+    ],
+    [
+     376,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/WHD13_RGB_ENGLISH-logo-376x460.png"
+    ],
+    [
+     575,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/WHD13_RGB_ENGLISH-logo.png"
+    ]
+   ],
+   "align": "alignright"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "baghdad",
+   "name": "Baghdad"
+  },
+  {
+   "slug": "crisis",
+   "name": "crisis"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "disaster-response",
+   "name": "Disaster Response"
+  },
+  {
+   "slug": "foreign-assistance",
+   "name": "Foreign Assistance"
+  },
+  {
+   "slug": "humanitarian",
+   "name": "Humanitarian"
+  },
+  {
+   "slug": "humanitarian-assistance-2",
+   "name": "humanitarian assistance"
+  },
+  {
+   "slug": "international-assistance",
+   "name": "international assistance"
+  },
+  {
+   "slug": "iraq",
+   "name": "Iraq"
+  },
+  {
+   "slug": "world-humanitarian-day",
+   "name": "World Humanitarian Day"
+  }
+ ],
+ "words": 323,
+ "key": "/2013/08/world-humanitarian-day-2013-honoring-those-who-serve",
+ "year": "2013",
+ "month": "08",
+ "slug": "world-humanitarian-day-2013-honoring-those-who-serve",
+ "original": "https://blog.usaid.gov/2013/08/world-humanitarian-day-2013-honoring-those-who-serve/",
+ "capture": "20230605170655",
+ "listed": true,
+ "first_good": "20130823083643",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240227135823"
+}

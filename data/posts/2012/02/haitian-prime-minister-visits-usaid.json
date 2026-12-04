@@ -1,0 +1,62 @@
+{
+ "title": "Haitian Prime Minister Visits USAID",
+ "design": "later",
+ "author": "Kendra Helmer",
+ "author_slug": "lrodriguez",
+ "date": "2012-02-07",
+ "html": "<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/2012/02/haitian-prime-minister-visits-usaid/haitipm1_helmer/\"><img-here n=\"0\"></a><figcaption>USAID Deputy Adminstrator Donald Steinberg (left) meets Haiti's Prime Minister Garry Conille on Feb. 7, 2012. Photo by Kendra Helmer/USAID</figcaption></figure>\n<p>USAID officials met with a delegation from the government of Haiti on Tuesday to discuss international coordination and the pace of reconstruction following the 2010 earthquake. Haiti Prime Minister Garry Conille and other representatives met with USAID officials including Administrator Rajiv Shah, Deputy Administrator Donald Steinberg,  Assistant Administrator for Latin America and the Caribbean Mark Feierstein and Haiti Task Team Director Elizabeth Hogan. Also participating was the State Department’s Haiti Special Coordinator Thomas Adams.</p>\n<p>The group also discussed <a href=\"http://haiti.usaid.gov/\">USAID programs in Haiti</a> (including support to the legislature), donor coordination, women’s affairs and facilitating private investment. During his five-day visit to Washington, D.C., Conille also plans to meet with congressional members and institutions including the World Bank and International Monetary Fund.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/02/haitipm1_helmer-300x217.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/02/haitipm1_helmer-300x217.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/02/haitipm1_helmer-550x398.jpg"
+    ],
+    [
+     2000,
+     "https://blog.usaid.gov/wp-content/uploads/2012/02/haitipm1_helmer.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "reconstruction",
+   "name": "Reconstruction"
+  }
+ ],
+ "words": 140,
+ "key": "/2012/02/haitian-prime-minister-visits-usaid",
+ "year": "2012",
+ "month": "02",
+ "slug": "haitian-prime-minister-visits-usaid",
+ "original": "https://blog.usaid.gov/2012/02/haitian-prime-minister-visits-usaid/",
+ "capture": "20230609005355",
+ "listed": true,
+ "first_good": "20120710065657",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240615102045"
+}

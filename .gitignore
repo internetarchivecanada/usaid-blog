@@ -1,0 +1,8 @@
+# Copies of Wayback Machine captures: data, kept on disk and on the studio, never committed
+raw/
+public/media/
+__pycache__/
+*.part
+.DS_Store
+logs/
+._*

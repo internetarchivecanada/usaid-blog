@@ -1,0 +1,54 @@
+{
+ "title": "Improving Microenterprise through Open Data",
+ "design": "later",
+ "author": "Hayley Samu",
+ "author_slug": "rhohmann",
+ "date": "2016-04-29",
+ "html": "<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>Fishing businesses such as this one are an example of USAID microenterprise activities that have provided Afro-Colombian and indigenous groups in Colombia with economic security. / Courtesy of ACDI/VOCA</figcaption></figure>\n<p>In rural and remote parts of northern Colombia, fertile land remains untouched and violence runs rampant. The “curse of resources” in the north has fueled illicit crop cultivation and violence between illegally armed groups, while the isolated south has suffered from little governance or infrastructure.</p>\n<p>To find ways to counter the economic hardship that violence and conflict create in Latin America and the Caribbean, about 100 people from 50 organizations gathered last year for a hackathon organized by USAID. Determined to improve the governance and economic state of these countries, hackathon members from data, policy and technical backgrounds developed eight projects.</p>\n<p>Sitting among regional and policy experts were representatives from two data-focused USAID groups: <a href=\"https://eads.usaid.gov\">Economic Analysis and Data Services</a>, which facilitates USAID’s access to and analysis of development data and information, and the <a href=\"https://dec.usaid.gov\">Development Experience Clearinghouse</a>, an online repository of USAID-funded technical and project documents spanning over 50 years.</p>\n<figure class=\"aligncenter\"><img-here n=\"1\"><figcaption>Colombians make panela, a form of sugar typical in Latin American countries and a source of income for many Afro-Colombian and indigenous groups. / David Osorio, ACDI/VOCA</figcaption></figure>\n<p>As data experts, questions of how USAID could leverage its wealth of data to benefit the growing number of projects in this region of the world were at the forefront of each group’s agenda.</p>\n<p>In a brainstorming session, the groups conceived of a plan to integrate their data into an interactive portal, called the <a href=\"https://eads.usaid.gov/mrr/\">Microenterprise Results Reporting Portal</a>, to visualize microenterprise information.</p>\n<p>Microenterprise consists of efforts to support and deliver financial services to the poor that are cost effective and financially sustainable. These projects vary from agricultural development, to microfinance loans and more. USAID believes that when citizens are thriving in a strong economy, crime and violence drop.</p>\n<p>The newly designed portal provides a clearer picture of the projects that are eliminating crime and violence, strengthening governments and restoring the livelihood of individuals in countries like Colombia.</p>\n<p>The <a href=\"https://eads.usaid.gov/mrr/\">Microenterprise Results Reporting Portal</a> includes an online map that contextualizes microenterprise information at the project level by location, year and sector. The portal houses a full view of each project from its initial startup cost to the monitoring and evaluation efforts.</p>\n<p>These projects include 41 USAID microenterprise investments around the world, such as water irrigation projects in Rwanda and business development programs for women in Afghanistan. It will eventually include more investments, linking nearly 200,000 downloadable technical and project documents.</p>\n<p>The collaboration of these two data-focused USAID groups presents an opportunity for the Agency to use open data to set project performance goals, analyze project impacts over time, and view the effectiveness of projects by location. By meeting our open data goals, we can become more efficient and effective in decision making and monitoring and evaluation of projects.</p>\n<p>Above all, this collaboration marks a step toward bridging USAID’s institutional knowledge to bureaus and offices that can harness this information to inform policy decisions.</p>\n<p>The portal is only one of the many successes originating from last year’s hackathon. Hopefully, future hackathons will be equally fruitful in helping USAID improve its work around the world.</p>\n<h3>ABOUT THE AUTHOR</h3>\nHayley Samu is the Communications Coordinator for USAID Economic Analysis and Data Services at DevTech Systems, Inc.\n\n<h3>RELATED LINKS:</h3>\n<ul>\n<li>Find out more about how <a href=\"https://eads.usaid.gov\">Economic Analysis and Data Services</a> is using data and interactive maps to help USAID’s work</li>\n<li>Follow Economic Analysis and Data Services on <a href=\"https://twitter.com/USAID_EADS\">Twitter</a></li>\n<li>Read more about <a href=\"https://eads.usaid.gov/mrr/about/\">microenterprise</a></li>\n<li>Read more about how hackathons are helping USAID <a href=\"https://www.usaid.gov/news-information/frontlines/science-technology-innovation-and-partnerships/hackathon-aims-help\">develop other projects</a></li>\n<li>Read about USAID’s <a href=\"https://blog.usaid.gov/2014/10/announcing-usaids-open-data-policy/\">open data policy</a></li>\n</ul>",
+ "images": [
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/04/24275333013_5730e2746b_k-e1461874516664.jpg",
+   "alt": "Fishing businesses such as this one are an example of USAID microenterprise activities that have provided Afro-Colombian and indigenous groups in Colombia with economic security. / Courtesy of ACDI/VOCA",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/04/9505937262_ad2479cf3c_k-e1461874543184.jpg",
+   "alt": "Colombians make panela, a form of sugar typical in Latin American countries and a source of income for many Afro-Colombian and indigenous groups. / David Osorio, ACDI/VOCA",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "microenterprise",
+   "name": "Microenterprise"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "words": 610,
+ "key": "/2016/04/improving-microenterprise-through-open-data",
+ "year": "2016",
+ "month": "04",
+ "slug": "improving-microenterprise-through-open-data",
+ "original": "https://blog.usaid.gov/2016/04/improving-microenterprise-through-open-data/",
+ "capture": "20210623080241",
+ "listed": false,
+ "first_good": "20161210213659",
+ "captures": 18,
+ "later_status": "200",
+ "later_ts": "20240723110346"
+}

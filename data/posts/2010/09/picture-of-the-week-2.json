@@ -1,0 +1,32 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-09-28",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/09/Burqa-Vote.jpg\"><img-here n=\"0\"></a><figcaption>Afghan women in Kabul proudly show their blue fingers as evidence of their vote in the 2010 Parliamentary Elections. Photo Credit: Courtney Body, USAID/Afghanistan</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/09/Burqa-Vote-300x199.jpg",
+   "alt": "",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/09/Burqa-Vote.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [],
+ "tags": [],
+ "words": 24,
+ "key": "/2010/09/picture-of-the-week-2",
+ "year": "2010",
+ "month": "09",
+ "slug": "picture-of-the-week-2",
+ "original": "http://blog.usaid.gov/2010/09/picture-of-the-week-2/",
+ "capture": "20130619205212",
+ "listed": false,
+ "first_good": "20111016172951",
+ "captures": 2,
+ "later_status": "",
+ "later_ts": ""
+}

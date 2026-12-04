@@ -1,0 +1,71 @@
+{
+ "title": "FrontLines: The End of Extreme Poverty",
+ "design": "later",
+ "author": "Angela Rucker, FrontLines",
+ "author_slug": "sgruber",
+ "date": "2014-04-02",
+ "html": "<p><a href=\"http://www.usaid.gov/news-information/frontlines/extreme-poverty\"><img-here n=\"0\"></a><br>\n<a href=\"http://www.usaid.gov/news-information/frontlines/extreme-poverty\">Read the latest edition of USAID’s <em>FrontLines</em></a> to learn about the Agency’s plans for eliminating extreme poverty within the next two decades. Some highlights:</p>\n<ul>\n<li>It’s called a share-out and in Malawi it is as welcome as when tax refunds arrive in the United States. On the appointed day, <a href=\"http://www.usaid.gov/news-information/frontlines/extreme-poverty/sharing-out-move-out-poverty\">participants in village savings and loans reap the benefits of diligent savings efforts</a> that began a year earlier. Families who barely had enough to scrape by five years ago are now starting businesses and expanding crop production with their own hard-earned savings.</li>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/extreme-poverty/timor-leste-conocophillips-improving-incomes-rural-farmers\">Greenhouses to fight extreme poverty?</a> Farmers in Timor-Leste started out skeptical. After witnessing successes at test sites, farmers now are coming on board to this technique, which not only provides dependable, year-round harvests to sell at market, but also nutritious produce for their families.</li>\n<li>Twenty years ago, the banking sector in Senegal collapsed. However, a series of reforms supported by USAID and new regulations instituted by the government helped heal that financial wound and save the nation’s economy. And there was a bonus: <a href=\"http://www.usaid.gov/news-information/frontlines/extreme-poverty/senegal-first-implosion-and-then-transformation\">the highest rate of economic growth and poverty reduction in Senegal’s history</a>.</li>\n<li>More than 1 billion people live in extreme poverty today. But in the next few decades, that number could be cut to almost zero. How? <a href=\"http://www.usaid.gov/news-information/frontlines/extreme-poverty/introduction-call-action-end-extreme-poverty\">USAID’s Alex Thier and Ilyse Stempler have some solutions</a>.If you want an e-mail reminder in your inbox when the latest issue of <em>FrontLines</em> has been posted online, <a href=\"http://www.usaid.gov/news-information/frontlines/extreme-poverty\">subscribe here</a>.</li>\n</ul>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/04/Frontlines_MarApr2014_blog-460x341.jpg",
+   "alt": "FrontLines March/April 2014: The End of Extreme Poverty",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/04/Frontlines_MarApr2014_blog-150x111.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/04/Frontlines_MarApr2014_blog-240x178.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2014/04/Frontlines_MarApr2014_blog-460x341.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/04/Frontlines_MarApr2014_blog.jpg"
+    ]
+   ],
+   "align": "alignright"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "frontlines-2",
+   "name": "FrontLines"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "end-extreme-poverty",
+   "name": "end extreme poverty"
+  },
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  }
+ ],
+ "words": 242,
+ "key": "/2014/04/frontlines-the-end-of-extreme-poverty",
+ "year": "2014",
+ "month": "04",
+ "slug": "frontlines-the-end-of-extreme-poverty",
+ "original": "https://blog.usaid.gov/2014/04/frontlines-the-end-of-extreme-poverty/",
+ "capture": "20230601015041",
+ "listed": true,
+ "first_good": "20141111173458",
+ "captures": 67,
+ "later_status": "200",
+ "later_ts": "20240228191144"
+}

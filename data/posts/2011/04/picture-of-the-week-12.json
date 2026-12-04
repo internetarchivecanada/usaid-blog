@@ -1,0 +1,59 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-04-05",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/04/bangladesh.jpg\"><img-here n=\"0\"></a><figcaption>Women dancing at the fair. Photo Credit: USAID/Bangladesh </figcaption></figure>\n<p>In recognition of this year’s International Women’s Day, the U.S. Mission in Bangladesh, through USAID/Bangladesh , joined with female political leaders, celebrities, academic experts, thought leaders, musicians, mothers, daughters to celebrate the economic, political and social contributions of women in Bangladesh. The 2-day Gender and Development Fair, “Equal Access to Education, Training, and Science &amp; Technology: Pathways to Decent Work for Women,” was held at the Bangabandhu International Conference Center over two days, March 14-15, 2011. The fair featured fair activities and several performances throughout the day by various development organizations and women entrepreneurs including a fabulous puppet show from JICA.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/04/bangladesh-300x200.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/04/bangladesh-300x200.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2011/04/bangladesh.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/04/bangladesh.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bangladesh",
+   "name": "Bangladesh"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 109,
+ "key": "/2011/04/picture-of-the-week-12",
+ "year": "2011",
+ "month": "04",
+ "slug": "picture-of-the-week-12",
+ "original": "https://blog.usaid.gov/2011/04/picture-of-the-week-12/",
+ "capture": "20230321082755",
+ "listed": true,
+ "first_good": "20110406044657",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240523004143"
+}

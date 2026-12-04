@@ -1,0 +1,71 @@
+{
+ "title": "With a Little Help from the Crowd, USAID Increases Government Transparency",
+ "design": "later",
+ "author": "Ben Hubbard, Director of USAID’s Development Credit Authority",
+ "author_slug": "sgruber",
+ "date": "2012-06-28",
+ "html": "<p><a href=\"http://storymaps.esri.com/stories/usaidcredit/\"><img-here n=\"0\"></a></p>\n<p>At USAID we’re fortunate to work on an incredible mission. But it’s an impossible one to achieve on our own. That’s why we’re always looking for creative ways to engage new problem solvers and develop new partnerships.</p>\n<p>One of the best ways to engage the public is to open up our data. Set it free. Make it accessible. By opening up seemingly boring reams of spreadsheets to outside analysis, we have an opportunity to discover new trends, opportunities, and yes, inefficiencies.</p>\n<p>In March, Administrator Shah wrote about how <a href=\"http://www.whitehouse.gov/blog/2012/03/15/effective-aid-transparent-and-accountable-aid\">effective aid is transparent and accountable aid</a>. This June, we took this commitment one step further when USAID’s GeoCenter and <a href=\"http://www.usaid.gov/what-we-do/economic-growth-and-trade/development-credit-authority-putting-local-wealth-work\">Development Credit Authority</a> (DCA) hosted the Agency’s first-ever crowdsourcing event to open and map loan guarantee data.</p>\n<p>Crowdsourcing is a distributed problem-solving process whereby tasks are outsourced to a network of people known as “the crowd.” Without the staff or resources to comb through 117,000 loan records on our own, we turned to the crowd for help in opening our data to the public.</p>\n<p>The idea that the public would be willing to volunteer their time to geocode data – that is, to pinpoint the location of USAID loan guarantee activities – raised some eyebrows.  Yet what we anticipated would take an entire weekend sorting through 10,000 hard to identify data points, only took 16 hours thanks to an incredible outpouring of support from the online volunteer communities <a href=\"http://blog.standbytaskforce.com/\">Standby Task Force</a> and <a href=\"http://giscorps.org/\">GIS Corps</a>. Social media tools helped bring many more people to the virtual table.</p>\n<p>Ultimately, volunteers wanted to meet like-minded people, plug into USAID, and make a difference. And they did. DCA utilizes partial credit guarantees to encourage private financial institutions in developing countries to lend their own money for local development. The released data represents an anonymized 117,000 loans made by these institutions thanks to risk-sharing agreements with the U.S. Government.   While this data was extremely valuable, we couldn’t map it until all of the location records were standardized.</p>\n<p>With the release of DCA’s data and associated map, entrepreneurs in developing countries can discover existing lending facilities in the sectors in which they work, USAID Missions can analyze guaranteed loans across borders for a more complete picture of development impact, and  donors can overlay their guarantee data onto USAID’s to increase future opportunities for collaboration. These are just a few of the immediate impacts of opening up our data.</p>\n<p>This event also marked the first time that data.gov was used as a crowdsourcing platform.  And thanks to partnerships with private companies like <a href=\"http://www.socrata.com/\">Socrata</a> and <a href=\"http://www.esri.com/news/releases/12-2qtr/esri-supports-usaid-crowdsourcing-event.html\">Esri</a>, we were able to customize the event at no additional cost to the Agency. By thinking outside of the box, we were able to put existing tools to use in new and innovative ways.</p>\n<p>The <a href=\"https://explore.data.gov/dataset/USAID-Development-Credit-Authority-Guarantee-Data-/7swc-ittd/about\">complete dataset</a>, <a href=\"http://storymaps.esri.com/stories/usaidcredit/\">associated map</a>, and <a href=\"http://transition.usaid.gov/our_work/economic_growth_and_trade/development_credit/pdfs/2012/USAIDCrowdsourcingCaseStudy.pdf\">case study</a> can all be accessed on <a href=\"http://www.usaid.gov/results-and-data/progress-data/data/dca\">USAID’s website</a>.  These materials were presented at the Woodrow Wilson Center for International Scholars on June 28th and available via <a href=\"http://techchange.org/live-events/\">livestream</a>.</p>\n<p>We invite you to explore the data, draw your own conclusions and add your analysis.</p>\n<p>We’ll continue to explore unique ways to engage the public in our work.  Development isn’t something that happens overnight. But with increased transparency, we can start working together to solve development challenges in a more efficient – and fun – way.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/06/crowdsourcing-map-550x315.png",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/06/crowdsourcing-map-300x172.png"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/06/crowdsourcing-map-550x315.png"
+    ],
+    [
+     1521,
+     "https://blog.usaid.gov/wp-content/uploads/2012/06/crowdsourcing-map.png"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "crowdsourcing",
+   "name": "Crowdsourcing"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "development-credit-authority",
+   "name": "Development Credit Authority"
+  },
+  {
+   "slug": "transparency",
+   "name": "Transparency"
+  }
+ ],
+ "words": 557,
+ "key": "/2012/06/with-a-little-help-from-the-crowd-usaid-increases-government-transparency",
+ "year": "2012",
+ "month": "06",
+ "slug": "with-a-little-help-from-the-crowd-usaid-increases-government-transparency",
+ "original": "https://blog.usaid.gov/2012/06/with-a-little-help-from-the-crowd-usaid-increases-government-transparency/",
+ "capture": "20230323012753",
+ "listed": true,
+ "first_good": "20120704172432",
+ "captures": 53,
+ "later_status": "403",
+ "later_ts": "20241214081522"
+}

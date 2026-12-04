@@ -1,0 +1,118 @@
+{
+ "title": "Digitizing Education",
+ "design": "later",
+ "author": "Catherine Oliver Smith, COO and Co-Founder, Urban Planet Mobile",
+ "author_slug": "lpa-admin",
+ "date": "2013-03-27",
+ "html": "<p><em>This year’s Women’s History Month</em> <em>theme is “Women Inspiring Innovation Through Imagination: Celebrating</em><em> Women </em><em>in Science, Technology, Engineering and Mathematics”</em><em>. In observance, USAID is</em> <em>spotlighting</em> <em>innovative</em> <em>women working in the</em>se <em>fields. Below is an interview with </em><em>Catherine Oliver Smith, COO and Co-Founder of Urban Planet Mobile.</em></p>\n<p><strong>How would you describe the work of Urban Planet?</strong></p>\n<p><a href=\"http://www.urbanplanetmobile.com/\">Urban Planet Mobile</a> develops and distributes digital education worldwide, primarily through basic mobile phones that provide English language education. The Urban English™ program design – simple SMS with an embedded audio file – creates the potential of reaching 95% of mobile phones worldwide with life-changing educational content. An English-speaking taxi driver in a tourism-based economy, for example, has the opportunity to earn a greater income than one who can’t speak English.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Students play a mobile game in Kenya. Photo credit: Ed Owles, Worldview</figcaption></figure>\n<p>We believe access to quality education is a human right so our focus is to make education readily available to people, with little or no other access, on a device they already own and use. We also ensure affordability by charging micro-payments. Free programs are hard to scale and sustain because there is always a cost to developing and deploying the content. By providing quality, in demand content, people are more inclined to make the small investment for the tangible results education brings.</p>\n<p>Urban Planet started with the goal of reaching the most basic phones and helping bring mobile education to the world. Today we are successfully reaching hundreds of thousands of people with our scalable and affordable technology. And this is only the beginning. Through the support of USAID, Urban Planet is testing and evaluating the effectiveness of <a href=\"http://www.urbanplanetmobile.com/mobiliteracy-uganda\">MobiLiteracy</a>, our 90-day mobile literacy program in <a href=\"http://www.usaid.gov/uganda\">Uganda</a>. The intervention is an out of school supplemental program for pre-literate children. It introduces letters, sounds, and common words, and works on developing both listening comprehension and encouraging storytelling and sharing.</p>\n<p><strong>Why is language learning critical for development? Is there something about this modality of education that disproportionately benefits women?</strong></p>\n<p>Literacy is the basis for learning, but it’s more than that. According to the <a href=\"http://www.unesco.org/fileadmin/MULTIMEDIA/HQ/ED/GMR/pdf/gmr2010/MDG2010_Facts_and_Figures_EN.pdf\">UNESCO</a> (PDF), in the developing world, the children of literate mothers have a 50% greater chance of surviving past the age of five. Literate communities are generally healthier, less violent, more civically engaged, and more economically strong.</p>\n<p>Mobile phones are very personal devices, more so than any other technology device. MobiLiteracy lessons are sent as a basic SMS daily lesson with an audio link. Mothers can open the audio lesson at a convenient time, which could also mean a safe and private time. The lesson can be deleted from the phone, saved, and also shared privately.</p>\n<p>While the lessons are generally meant for children, mothers with limited or no literacy can certainly benefit. Parental involvement in education is a proven precursor to success but parents with limited education feel inadequate and ashamed. This program empowers mothers to take an active role.</p>\n<p><strong>Where do you see this technology ultimately going over the next several decades? </strong></p>\n<p>The cost for tablets and smartphones will continue to decrease as the competition increases and the capacity of the technology expands. Also, areas with limited or no connection will get connected.</p>\n<p>Right now, simple programs that provide for supplemental education make a tremendous impact, but the future is more robust educational programs, widely accessible and available to people currently limited from such programs due to lack of technology and the requisite infrastructure. More and more formal curricula will be created for this digital world.</p>\n<p>While censorship and repression inhibit the spread of certain ideas, information, and education, through the use of mobile technologies, marginalized members of society will have unprecedented access to education. It is through education that a more peaceful, healthier, and better world will emerge.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/03/Urban-Planet-Mobile-Pic-460x258.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/Urban-Planet-Mobile-Pic-150x84.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/Urban-Planet-Mobile-Pic-240x135.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/Urban-Planet-Mobile-Pic-460x258.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/Urban-Planet-Mobile-Pic-600x337.jpg"
+    ],
+    [
+     800,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/Urban-Planet-Mobile-Pic.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "literacy",
+   "name": "Literacy"
+  },
+  {
+   "slug": "mobile-education",
+   "name": "mobile education"
+  },
+  {
+   "slug": "mobile-literacy",
+   "name": "Mobile Literacy"
+  },
+  {
+   "slug": "mobile-technology",
+   "name": "Mobile Technology"
+  },
+  {
+   "slug": "mobiliteracy",
+   "name": "MobiLiteracy"
+  },
+  {
+   "slug": "sms",
+   "name": "SMS"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "uganda",
+   "name": "Uganda"
+  },
+  {
+   "slug": "unesco",
+   "name": "UNESCO"
+  },
+  {
+   "slug": "urban-planet-mobile",
+   "name": "Urban Planet Mobile"
+  }
+ ],
+ "words": 634,
+ "key": "/2013/03/digitizing-education",
+ "year": "2013",
+ "month": "03",
+ "slug": "digitizing-education",
+ "original": "https://blog.usaid.gov/2013/03/digitizing-education/",
+ "capture": "20230530081521",
+ "listed": true,
+ "first_good": "20130331034744",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20241009191253"
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Bringing the Private Sector into Disaster Risk Reduction",
+ "design": "later",
+ "author": "By A. Sezin Tokar, Ph.D., Senior Hydrometeorological Hazard Advisor, Office of U.S. Foreign Disaster Assistance",
+ "author_slug": "lpa-admin",
+ "date": "2013-06-26",
+ "html": "<p>In this century alone, disasters killed approximately 1.2 million people and affected 2.9 billion people, almost half the world’s population. Furthermore, disaster risks continue to grow every day due to population growth, <a href=\"http://www.usaid.gov/endextremepoverty\">poverty</a>, weak governance, rapid and unplanned urbanization—especially in hazard-prone areas, climate change, and a general lack of awareness on disaster risks and losses.</p>\n<p>The United Nations Office for Disaster Risk Reduction (UNISDR)’s third Global Assessment Report (GAR13) was launched this month in the U.S., revealing how transformation of the global economy over the past few decades has led to an increase in disaster risks globally. The report, ‘From Shared Risk to Shared Value: The Business Case for Disaster Risk Reduction,’ highlights disaster losses in the past and also explores potential future disaster losses in business-as-usual scenarios.</p>\n<figure class=\"alignleft\"><img-here n=\"0\"><figcaption>Direct economic losses from disasters during this century—including the 2011 Japan earthquake and tsunami —are estimated at $2.5 trillion. Photo credit: Master Sgt. Jeremy Lock/U.S. Air Force</figcaption></figure>\n<p>USAID’s Office of U.S. Foreign Disaster Assistance (USAID/OFDA) seeks to save lives and alleviate suffering caused by disasters overseas—and significant progress has been made so far. However, challenges remain in mitigating the economic impacts of disasters and building resilience in communities and countries, a goal USAID/OFDA works toward and the reason why the Office lends support to the GAR13’s research and findings.</p>\n<p>Recent major disasters, including the 2011 earthquake in Japan, the 2011 floods in <a href=\"http://www.usaid.gov/thailand\">Thailand</a>, and last year’s Hurricane Sandy in the U.S., showcased how truly devastating disasters can be to businesses. Direct economic losses from this century are estimated at $2.5 trillion, a figure that is largely underestimated.</p>\n<p>However, indirect losses are even worse. For example, if a factory is destroyed by an earthquake and forced to close for a few months, not only is its output stalled but its workers also lose precious time while out of much needed work. If a flash flood demolishes a bridge, both small and large businesses are affected. A small local farm may become isolated, for example, preventing it from delivering its goods. This in turn will disrupt the supply chain for larger corporations. Even businesses in safe locations can be affected by disasters that impact their counterparts and suppliers in other parts of the world.</p>\n<p>It is clear that the benefits of disaster risk reduction efforts extend to businesses as well as affected individuals, and that incorporating the private sector into the process of reducing disaster risks in hazard-prone communities is necessary in today’s world. Disasters don’t recognize boundaries, and USAID/OFDA will continue to search for opportunities to engage the international community—including the private sector, public sector, our partners, and the people we seek to help—as we strive to save lives, alleviate suffering, and mitigate the economic and social impacts of future disasters.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/06/Japan-tsunami-deestruction-240x159.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Japan-tsunami-deestruction-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Japan-tsunami-deestruction-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Japan-tsunami-deestruction-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Japan-tsunami-deestruction-600x399.jpg"
+    ],
+    [
+     800,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Japan-tsunami-deestruction.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "disaster",
+   "name": "Disaster"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "disaster-risk-reduction",
+   "name": "Disaster Risk Reduction"
+  },
+  {
+   "slug": "earthquake",
+   "name": "Earthquake"
+  },
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "flood",
+   "name": "Flood"
+  },
+  {
+   "slug": "natural-disaster",
+   "name": "natural disaster"
+  },
+  {
+   "slug": "office-of-us-foreign-disaster-assistance",
+   "name": "Office of US Foreign Disaster Assistance"
+  },
+  {
+   "slug": "poverty",
+   "name": "Poverty"
+  },
+  {
+   "slug": "private-sector",
+   "name": "Private sector"
+  },
+  {
+   "slug": "tsunami",
+   "name": "tsunami"
+  }
+ ],
+ "words": 460,
+ "key": "/2013/06/private-sector-in-disaster-risk-reduction",
+ "year": "2013",
+ "month": "06",
+ "slug": "private-sector-in-disaster-risk-reduction",
+ "original": "https://blog.usaid.gov/2013/06/private-sector-in-disaster-risk-reduction/",
+ "capture": "20230320091037",
+ "listed": true,
+ "first_good": "20150912192127",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240227125907"
+}

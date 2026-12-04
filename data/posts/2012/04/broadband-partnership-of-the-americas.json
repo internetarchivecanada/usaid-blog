@@ -1,0 +1,43 @@
+{
+ "title": "Broadband Partnership of the Americas",
+ "design": "later",
+ "author": "Eric Postel",
+ "author_slug": "sgruber",
+ "date": "2012-04-19",
+ "html": "<p><em>Eric Postel is the Assistant Administrator for USAID’s Economic Growth, Agriculture, and Trade Bureau. </em></p>\n<p>President Obama, while attending the Summit of the Americas in Colombia, <a href=\"http://www.usaid.gov/news-information/press-releases/usaid-and-fcc-support-broadband-partnership-americas\">announced</a> a new <a href=\"http://www.usaid.gov/news-information/fact-sheets/broadband-partnership-americas\">Broadband Partnership of the Americas</a> (BPA), with a focus on expanding access to the Internet.  This Partnership is the first region-wide extension of the <a href=\"http://gbiportal.net/\">Global Broadband and Innovations</a> (GBI) program, originally launched by USAID in the fall of 2010.</p>\n<p>Within the international development community there is growing recognition of the value of information and communication technologies (ICTs) in advancing economic growth, and in enhancing the delivery of health, education, agriculture, and other services.  For that reason, ICTs are essential to achieving several of the <a href=\"http://www.usaid.gov/mdg\">Millennium Development Goals (MDGs)</a> and MDG Goal 8: <em>Develop a Global Partnership for Development</em> has a target of making available new technologies, especially information and communications. In 2005, the United Nations World Summit on Information Services (WSIS) established ten priority ICT-related targets.  Of these ten targets, “connect villages” is the first.  2010 data show progress against this target with mobile subscriptions reaching just under 70 percent of the population in developing countries, and the Internet reaching just over 20 percent.  Clearly there is more work to be done, however.</p>\n<p>A key component for leveraging ICTs within USAID’s development portfolio is expanding access of both mobile and broadband networks.  While much progress has been made, three constraints remain.  First, there is still a rural population of more than one billion people who do not have mobile coverage.  Second, most of the mobile networks put into place during the last decade are capable only of voice and text, but do not support full Internet access.  And third, there is the issue of affordability. Even where networks are available, pricing is often beyond the reach of the lower-income populations that are often the focus of USAID’s programs, especially in rural areas where connection costs are high.</p>\n<p>The GBI program is addressing these constraints by providing technical assistance to universal service funds (USFs).  USFs are created from taxes placed on telecommunication carriers for the purpose of supporting rural build-outs.  In addition, the GBI is working with private sector equipment manufacturers and carriers to deploy innovative, affordable and scalable solutions appropriate for small, rural communities.</p>\n<p>The most exciting aspect of the new Broadband Partnership of the Americas announced by the President, from my perspective, is the fact that it focuses on the Americas — that is, on countries in our own hemisphere.  It builds on earlier successes and melds the expansion of telecommunications with clean-energy solutions.  BPA also pulls together a rich partnership of local and international public and private sector entities with a specific focus.  This approach, especially in our hemisphere, underscores once again that working together we can make a difference.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "global-broadband",
+   "name": "Global Broadband"
+  },
+  {
+   "slug": "mdgs",
+   "name": "MDGs"
+  },
+  {
+   "slug": "partnerships",
+   "name": "Partnerships"
+  }
+ ],
+ "words": 460,
+ "key": "/2012/04/broadband-partnership-of-the-americas",
+ "year": "2012",
+ "month": "04",
+ "slug": "broadband-partnership-of-the-americas",
+ "original": "https://blog.usaid.gov/2012/04/broadband-partnership-of-the-americas/",
+ "capture": "20230530050705",
+ "listed": true,
+ "first_good": "20120422073205",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20231210010754"
+}

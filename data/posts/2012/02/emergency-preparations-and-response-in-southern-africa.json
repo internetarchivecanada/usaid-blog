@@ -1,0 +1,66 @@
+{
+ "title": "Emergency Preparations and Response in Southern Africa",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-02-17",
+ "html": "<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/2012/02/emergency-preparations-and-response-in-southern-africa/arrival-humanitarian-assistance_cyclones-2012-024-3/\"><img-here n=\"0\"></a><figcaption>A team unloads plastic sheeting for temporary shelters in Mozambique. (USAID/Bita Rodrigues) </figcaption></figure>\n<p>This week USAID is assisting communities and individuals impacted by the cyclones in Madagascar, Mozambique, and Malawi. We are providing shelter, clean water, and health protection to those affected by the cyclones.</p>\n<p>Fewer than 24 hours after Cyclone Giovanna made landfall on Madagascar’s exposed east coast, Thomas Gibb, USAID Madagascar’s Mission Disaster Relief Officer, was in a helicopter flying over the affected zones and surveying the damage.</p>\n<p>There is major damage, reported Gibb from the field:</p>\n<blockquote><p>From the air, you can clearly see roofs blown off and shattered homes. These homes were built with traditional materials that were not meant to withstand winds that reached 150 miles/hour. Some houses built on wooden stilts just crumbled… We could see clothes, bags of rice, and personal items from the sky. People have spread their meager belongings outside to dry. It looked like peoples’ lives were laid out in front of us.</p></blockquote>\n<p>USAID’s prepositioned relief supplies are already being distributed, and our disaster response experts are on the ground working alongside local officials to identify needs and learn what additional U.S. assistance is needed.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/02/Arrival-humanitarian-assistance_cyclones-2012-0242-550x365.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/02/Arrival-humanitarian-assistance_cyclones-2012-0242-300x199.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/02/Arrival-humanitarian-assistance_cyclones-2012-0242-550x365.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "cyclones",
+   "name": "Cyclones"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "malawi",
+   "name": "malawi"
+  },
+  {
+   "slug": "mozambique",
+   "name": "Mozambique"
+  }
+ ],
+ "words": 193,
+ "key": "/2012/02/emergency-preparations-and-response-in-southern-africa",
+ "year": "2012",
+ "month": "02",
+ "slug": "emergency-preparations-and-response-in-southern-africa",
+ "original": "https://blog.usaid.gov/2012/02/emergency-preparations-and-response-in-southern-africa/",
+ "capture": "20230320085754",
+ "listed": true,
+ "first_good": "20130220171429",
+ "captures": 23,
+ "later_status": "403",
+ "later_ts": "20241215023309"
+}

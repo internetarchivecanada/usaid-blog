@@ -1,0 +1,63 @@
+{
+ "title": "Snapshot from Sudan",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2011-01-06",
+ "html": "<p><img-here n=\"0\">USAID Assistant Administrator Nancy Lindborg with Darfuri children at the Otash camp for internally displaced persons outside Nyala, South Darfur. Photo is from Doug Arbuckle.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/nancylindborgsudan1-1024x768.jpg",
+   "alt": "USAID Assistant Administrator Nancy Lindborg with Darfuri children",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/nancylindborgsudan1-300x225.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/nancylindborgsudan1-1024x768.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "darfur",
+   "name": "Darfur"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  }
+ ],
+ "words": 25,
+ "key": "/2011/01/snapshot-from-sudan",
+ "year": "2011",
+ "month": "01",
+ "slug": "snapshot-from-sudan",
+ "original": "https://blog.usaid.gov/2011/01/snapshot-from-sudan/",
+ "capture": "20230609010717",
+ "listed": true,
+ "first_good": "20110109104044",
+ "captures": 29,
+ "later_status": "-",
+ "later_ts": "20231007214707"
+}

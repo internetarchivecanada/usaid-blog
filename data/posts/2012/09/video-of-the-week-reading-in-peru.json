@@ -1,0 +1,64 @@
+{
+ "title": "Video of the Week: Reading in Peru",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-09-07",
+ "html": "<video-here kind=\"vimeo\" id=\"37263724\"></video-here>\n<p>According to experts, in the first grade children must learn how to read and understand what they read. In the second  grade, they must improve their fluency, vocabulary, and comprehension. With more fluency there is greater chance for children to understand what they have read. That’s why in countries that are are more advanced in education, there are set reading standards for children. In Latin America, children who finish second grade are supposed to read 60 words a minute. Watch this <a href=\"http://vimeo.com/album/1817005/video/37263724\">video</a> to learn more about basic reading standards in Peru, and how young <a href=\"http://vimeo.com/album/1817005/video/37263724\">Peruvian children</a> learn how to read.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "vimeo",
+   "id": "37263724"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "international-literacy-day",
+   "name": "International Literacy Day"
+  },
+  {
+   "slug": "latin-america",
+   "name": "Latin America"
+  },
+  {
+   "slug": "peru",
+   "name": "Peru"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "words": 100,
+ "key": "/2012/09/video-of-the-week-reading-in-peru",
+ "year": "2012",
+ "month": "09",
+ "slug": "video-of-the-week-reading-in-peru",
+ "original": "https://blog.usaid.gov/2012/09/video-of-the-week-reading-in-peru/",
+ "capture": "20230401041656",
+ "listed": true,
+ "first_good": "20120909032215",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240416200903"
+}

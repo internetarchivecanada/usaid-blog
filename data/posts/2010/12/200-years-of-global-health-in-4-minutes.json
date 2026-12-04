@@ -1,0 +1,79 @@
+{
+ "title": "200 Years of Global Health in 4 Minutes",
+ "design": "later",
+ "author": "Ryan Cherlin",
+ "author_slug": "lpa-admin",
+ "date": "2010-12-13",
+ "html": "<p>Let’s be honest, statistics can be boring and oftentimes intimidating. It’s unfortunate because behind every statistic there is an incredible story to be told. While statisticians are not generally known for their charismatic personalities, Hans Rosling has done the impossible—he discovered a way to unearth compelling stories that are often lost in a vast sea of hard data.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/12/hans-rosling.png\"><img-here n=\"0\"></a><figcaption>Photo Credit: Ryan Cherlin/USAID</figcaption></figure>\n<p>Through his non profit venture <a href=\"http://www.gapminder.org/\">Gapminder</a>, Rosling is dedicated to telling the story of global health by converting numbers into exciting presentations with stunning animated and interactive graphics. In order to change mindsets with datasets, he relies on credible sources to supply him with the raw materials he needs.</p>\n<p>Rosling pulls data from several sources, including the <a href=\"http://www.usaid.gov/\">USAID</a> funded <a href=\"http://www.measuredhs.com/\">Demographic and Health Survey</a> (DHS), to create his animated presentations that have captivated global health professionals, government officials, policy makers, as well as audiences unfamiliar with global health issues. For the past 25 years, DHS has proved to be the gold standard of high quality and reliable data on health in developing nations. This data provides critical insight that helps decision makers establish evidence-based priorities and policies to progress the global health agenda.</p>\n<p>The DHS program works with countries’ health ministries and has conducted some 260 surveys in over 90 developing countries measuring key indicators including infant and child mortality, fertility, family planning use, maternal health, child immunization, and malnutrition levels. Beginning in 2001, DHS began measuring HIV prevalence in national surveys, leading to an international reassessment of both the extent and epidemiology of the AIDS epidemic.</p>\n<p>Check out more of Hans Rosling’s videos on the <a href=\"http://www.youtube.com/user/Gapcast\">Gapcast</a> YouTube channel.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/hans-rosling-296x300.png",
+   "alt": "",
+   "srcset": [
+    [
+     296,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/hans-rosling-296x300.png"
+    ],
+    [
+     678,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/hans-rosling.png"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/12/hans-rosling.png"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "demographic-and-health-survey",
+   "name": "Demographic and Health Survey"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "hans-rosling",
+   "name": "Hans Rosling"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "statistics",
+   "name": "statistics"
+  }
+ ],
+ "words": 271,
+ "key": "/2010/12/200-years-of-global-health-in-4-minutes",
+ "year": "2010",
+ "month": "12",
+ "slug": "200-years-of-global-health-in-4-minutes",
+ "original": "https://blog.usaid.gov/2010/12/200-years-of-global-health-in-4-minutes/",
+ "capture": "20230624140150",
+ "listed": true,
+ "first_good": "20110128053447",
+ "captures": 25,
+ "later_status": "-",
+ "later_ts": "20231007104346"
+}

@@ -1,0 +1,60 @@
+{
+ "title": "Video of the Week",
+ "design": "later",
+ "author": "Morning Washburn",
+ "author_slug": "sgruber",
+ "date": "2012-06-18",
+ "html": "<video-here kind=\"youtube\" id=\"UJPG_erSI0A\"></video-here>\n<p>You’re invited to join Powering Agriculture: An Energy Grand Challenge for Development, which is a multi-year initiative focused on promoting affordable, clean energy solutions for farmers and agribusinesses throughout the developing world. <a href=\"http://www.poweringag.org/\">Powering Agriculture: An Energy Grand Challenge for Development</a> supports market-driven approaches that link modern energy service providers with farmers, processors, input suppliers, and traders. These approaches aim to further integrate clean energy technologies in the agricultural sector to increase production, employ new value-added processing techniques, and reduce post-harvest loss. This Energy Grand Challenge for Development was launched last week at the Frontiers in Development conference and includes an online ideation community that you’re encouraged to join through <a href=\"http://www.poweringag.org/\">www.PoweringAg.org</a>— find it by clicking on “Join the Community.”</p>\n<p><a href=\"http://www.poweringag.org/\">Powering Agriculture: A Grand Challenge for Development</a> is implemented under the Grand Challenge for Development program that invites innovators everywhere to apply science, technology, and creative business models to address obstacles in the path of human development. USAID and its partners – the Swedish International Development Cooperation Agency (Sida), Duke Energy, the US Department of Agriculture (USDA), the African Development Bank (AfDB) and the Overseas Private Investment Corporation (OPIC) – seek to catalyze a movement of solvers to identify clean energy solutions to intensify the agriculture sector, enhance food security, and decouple food production from the use of fossil fuels. For more information on how to join the community now, share ideas, review the pre-solicitation notice, and apply for a grant starting July 12th, please visit: www.PoweringAg.org.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "UJPG_erSI0A"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "energy",
+   "name": "Energy"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "energy",
+   "name": "Energy"
+  },
+  {
+   "slug": "grand-challenge",
+   "name": "grand challenge"
+  }
+ ],
+ "words": 246,
+ "key": "/2012/06/video-of-the-week-3",
+ "year": "2012",
+ "month": "06",
+ "slug": "video-of-the-week-3",
+ "original": "https://blog.usaid.gov/2012/06/video-of-the-week-3/",
+ "capture": "20230324224550",
+ "listed": true,
+ "first_good": "20120619025113",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20240527005555"
+}

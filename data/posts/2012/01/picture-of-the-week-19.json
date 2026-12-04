@@ -1,0 +1,53 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Richard Nyberg, USAID",
+ "author_slug": "lrodriguez",
+ "date": "2012-01-18",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/01/picture-of-the-week-19/20111227disabilities_beneficiary_danang_le_thi_het_45__wheelchair_rnyberg_5588/\"><img-here n=\"0\"></a><figcaption>Ms. Le Thi Het (right) received a wheelchair from a USAID-funded project in Danang, Vietnam which enables her to get around. She is able to easily access a nearby community rehabilitation center supported by USAID where she has been able to strengthen her legs to operate a sewing machine and expand her business with her sister, Le Thi Thuong. Photo Credit: Richard Nyberg, USAID</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/01/20111227Disabilities_Beneficiary_Danang_Le_Thi_Het_45__Wheelchair_RNyberg_5588-550x365.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "disabilities",
+   "name": "Disabilities"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "vietnam",
+   "name": "Vietnam"
+  }
+ ],
+ "words": 64,
+ "key": "/2012/01/picture-of-the-week-19",
+ "year": "2012",
+ "month": "01",
+ "slug": "picture-of-the-week-19",
+ "original": "https://blog.usaid.gov/2012/01/picture-of-the-week-19/",
+ "capture": "20230321083747",
+ "listed": true,
+ "first_good": "20120220142049",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240527103736"
+}

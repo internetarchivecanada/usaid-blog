@@ -1,0 +1,95 @@
+{
+ "title": "Video of the Week: Reaching Farmers Where it is Needed Most",
+ "design": "later",
+ "author": "Dustin Andres, Social Marketing Specialist, FHI 360",
+ "author_slug": "kristenb",
+ "date": "2012-12-24",
+ "html": "<p>In social marketing, we know that visual learning is more likely to engender successful behavior change than many other types of learning. Traditional agricultural extension services are designed to link farmers person-to-person with new information about appropriate farming practices, when and what to plant, and how to use farm technologies. Traditionally, farming associations or other organizations will employ extension agents to visit communities and train others – thus, “showing” farmers new techniques instead of simply “telling.”</p>\n<p>But there is a fundamental problem with this model: Too much ground to cover. Because more than 80 percent of the food produced in “developing” places is grown by smallholder farmers, extension services can be expensive, difficult to scale and to sustain.</p>\n<p>It is critical to address these issues with whatever tools are at our disposal. One approach is the complementary use of video in a hybrid extension service. A study conducted by India-based NGO <a href=\"http://www.digitalgreen.org/\">Digital Green</a> (originally a Microsoft Research pilot) concluded that money spent on a video service can be up to ten times more effective than a traditional extension service, on a per adoption basis.*</p>\n<p>So why does video work better? It’s the Swiss Army knife of communications tools. While modern extension services are highly dependent on the quality of the trainer, a video can be rehearsed until it tells its story effectively, and then used in perpetuity. That enables an organization to articulate and reinforce a message in a uniquely scalable way. Video can also provide tailored and actionable directions to illiterate farmers. Further, the savings and increased convenience for projects can be huge – in terms of human resources, training and travel time and other associated costs.</p>\n<p>By the end of 2012, USAID’s <a href=\"http://kdid.org/projects/field-support/facet\">FACET</a> project team will have conducted low-cost video workshops for USAID implementing partners, mission staff, agribusinesses and farmer associations in seven countries in sub-Saharan Africa. Using a participatory workshop model the goal is to catalyze video usage to strengthen agricultural extension.</p>\n<p>This <a href=\"http://www.flickr.com/photos/26982003@N02/sets/72157631990586051/\">photo slideshow</a> is from FACET’s recent October workshop in Dakar, Senegal. Participants included project staff and partners from the USAID‘s<a href=\"http://senegal.usaid.gov/fr/node/264\"> Le Projet Croissance Economique</a>, which focuses on Senegal’s agricultural growth, productivity and competitiveness.</p>\n<p>Below is a one minute clip of a mock video put together by the FEPROMAS team, a Senegalese farming federation, during the workshop, focusing on best practices in packaging corn for the marketplace.</p>\n<p><a href=\"http://vimeo.com/53363440\"><img-here n=\"0\"></a></p>\n<p>Read more about the <a href=\"http://blog.usaid.gov/2012/05/video-workshops-and-toolkit-offer-crash-course-to-agriculture-projects-in-sub-saharan-africa/\">workshop content</a>.</p>\n<p>View and download FACET’s Low-Cost <a href=\"http://www.ictforag.org/video\">Video Toolkit</a>.</p>\n<p>Follow @ICTforAg on <a href=\"https://twitter.com/ICTforAg\">Twitter</a> and <a href=\"https://www.facebook.com/IctForAg?ref=hl\">Facebook</a>.</p>\n<p>* Gandhi, R.; Veeraraghavan, R.; Toyama, K.; Ramprasad, V. (2009). <a href=\"http://itidjournal.org/itid/article/view/322\">Participant Video and Mediated Instruction for Agricultural Extension</a>. <em>Digital Green.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/12/ReachingFarmers-460x230.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/ReachingFarmers-150x75.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/ReachingFarmers-240x120.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/ReachingFarmers-460x230.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/ReachingFarmers-600x300.jpg"
+    ],
+    [
+     965,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/ReachingFarmers.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "digital-communication",
+   "name": "Digital Communication"
+  },
+  {
+   "slug": "digital-green",
+   "name": "Digital Green"
+  },
+  {
+   "slug": "facet",
+   "name": "FACET"
+  },
+  {
+   "slug": "farm-technology",
+   "name": "Farm Technology"
+  },
+  {
+   "slug": "le-projet-croissance-economique",
+   "name": "Le Projet Croissance Economique"
+  },
+  {
+   "slug": "video",
+   "name": "Video"
+  }
+ ],
+ "words": 436,
+ "key": "/2012/12/video-of-the-week-reaching-farmers-where-it-is-needed-most",
+ "year": "2012",
+ "month": "12",
+ "slug": "video-of-the-week-reaching-farmers-where-it-is-needed-most",
+ "original": "https://blog.usaid.gov/2012/12/video-of-the-week-reaching-farmers-where-it-is-needed-most/",
+ "capture": "20230605154256",
+ "listed": true,
+ "first_good": "20130114040336",
+ "captures": 43,
+ "later_status": "200",
+ "later_ts": "20240615035744"
+}

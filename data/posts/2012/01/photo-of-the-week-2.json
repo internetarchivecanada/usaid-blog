@@ -1,0 +1,53 @@
+{
+ "title": "Photo of the Week",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-01-12",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/01/photo-of-the-week-2/digital-camera-2/\"><img-here n=\"0\"></a><figcaption>Climbing the apricot tree in their garden, these children are happy to be surrounded by a successful harvest. USAID's Productive Agriculture program helps farmers increase production and processing of agricultural products in Western Khatlon, around Dushanbe, and the Sughd Regions of Tajikistan. Photo: USAID Productive Agriculture program</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/01/Boys-on-tree-e1326383613957-550x352.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "tajikistan",
+   "name": "Tajikistan"
+  }
+ ],
+ "words": 47,
+ "key": "/2012/01/photo-of-the-week-2",
+ "year": "2012",
+ "month": "01",
+ "slug": "photo-of-the-week-2",
+ "original": "https://blog.usaid.gov/2012/01/photo-of-the-week-2/",
+ "capture": "20230601024424",
+ "listed": true,
+ "first_good": "20120414231855",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20250119074514"
+}

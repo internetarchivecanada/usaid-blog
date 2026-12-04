@@ -1,0 +1,70 @@
+{
+ "title": "Photo of the Week “Education in South Sudan”",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-11-14",
+ "html": "<p>In the spirit of <a href=\"http://iew.state.gov/\">International Education Week</a>, we decided to share our favorite picture of children learning in South Sudan.</p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/11/photo-of-the-week-education-in-south-sudan/south-sudan/\"><img-here n=\"0\"></a><figcaption>A group of children sit in class in the Northern Bahr el-Ghazal State in South Sudan. Photo Credit: Ezra Simon USAID/South Sudan</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/11/South-Sudan-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/South-Sudan-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/South-Sudan-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/South-Sudan-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/South-Sudan-600x400.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "international-education-week",
+   "name": "International Education Week"
+  },
+  {
+   "slug": "south-sudan",
+   "name": "South Sudan"
+  }
+ ],
+ "words": 43,
+ "key": "/2012/11/photo-of-the-week-education-in-south-sudan",
+ "year": "2012",
+ "month": "11",
+ "slug": "photo-of-the-week-education-in-south-sudan",
+ "original": "https://blog.usaid.gov/2012/11/photo-of-the-week-education-in-south-sudan/",
+ "capture": "20230530080724",
+ "listed": true,
+ "first_good": "20121117233354",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240227135915"
+}

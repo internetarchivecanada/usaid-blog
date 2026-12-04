@@ -1,0 +1,72 @@
+{
+ "title": "USAID Book Club: Why Nations Fail",
+ "design": "later",
+ "author": "Fall Semester",
+ "author_slug": "lpa-admin",
+ "date": "2012-10-12",
+ "html": "<p><a href=\"http://blog.usaid.gov/2012/09/usaid-book-club-book-one/fall_semester_featureimage_c/\"><img-here n=\"0\"></a></p>\n<p><strong>Book:</strong> <a href=\"http://whynationsfail.com/\">Why Nations Fail</a> by Daron Acemoglu and James A. Robinson</p>\n<p><strong>Chosen by:</strong> USAID Chief Economist Steven Radelet</p>\n<p><strong>Synopsis: </strong> Why Nations Fail is a sweeping book aimed at answering one of the most critical questions facing the world today: why are some nations rich and others poor? Authors Daron Acemoglu and James A. Robinson argue that it is political and economic institutions that underlie economic success. More strongly, they argue that development differences across countries are exclusively due to differences in political and economic institutions, and reject other theories that attribute some of the differences to culture, weather, geography or lack of knowledge about the best policies and practices. Written for a non-technical audience, the book romps through several thousand years of human history by drawing on examples from the Roman Empire, the Mayan city-states, medieval Venice, the Soviet Union, the United States, countries in Africa, and China to build a new theory of the political economy of development. It also looks forward, asking whether China’s rapid growth will continue, whether America’s best days are behind it, and whether western aid organizations use the best approaches and ideas in helping reduce poverty.</p>\n<figure class=\"alignright\"><img-here n=\"1\"><figcaption>USAID Chief Economist Steven Radelet. Official Photo</figcaption></figure>\n<p><strong>Steve Radelet: </strong> If you like books that focus on the big questions of development and put today’s development challenges in a broad historical context, you’ll love Why Nations Fail. This is a very ambitious book written by two of the world’s most respected academic development economists, and is a must-read for anyone interested in why some countries are rich and others poor.</p>\n<p>The authors make a strong case for the importance of institutions – property rights, rule of law, a level playing field and strong incentives of investments in new technologies and skills – in explaining differences in development across countries. They further argue that bad institutions are the product of political systems that create private gains for elites in developing countries and impoverish the broader society along the way. Countries with “extractive” economic and political institutions remain impoverished, whereas those with “inclusive” institutions are able to achieve sustained income growth and lift people out of poverty.</p>\n<p>There is much that is right about this argument. But the book falters by overreaching and by arguing that differences in development progress are due exclusively to institutions. It dismisses the view that bad ideas – whether they be cultural ideas such as that women should be subservient, or economic ideas such as massive central planning – lead to poverty , and argues that while these are important they ultimately are caused by differences in institutions. Sometimes the arguments seem to get a bit circular. The authors believe the geography does not matter, and that institutions explain all of the income differences between land-locked deserts like Chad and coastal city-states like Singapore – a view that makes little sense to me.</p>\n<p>And they take a shot at institutions like USAID that provide technical and policy advice to developing countries, arguing that we are wasting our time because while elites in developing countries know the right thing to do, they choose to do otherwise for their own self-interests. There are undoubtedly many elites that fit that picture, and we all know. But those of us who work with capacity-constrained governments in low-income countries that do not have the expertise to analyze what has worked around the world will find this conclusion puzzling and at odds with our own experiences. We have all worked with senior officials that want to do the right thing, but do not know the options and want to learn more about best practices and experiences from successful countries.</p>\n<p>This is a book that will make you think hard about why some countries are rich and others poor, what we do, why we do it, and how we can best contribute to developing country’s efforts to fight poverty and achieve development success. Read it and let the debate begin.</p>\n<p><strong>Discussion Questions:</strong></p>\n<ol>\n<li>How do institutions create the incentives that lead to sustained development and poverty reduction?</li>\n<li>Do you think that institutions explain all of the differences in development across countries, or are some of these differences due to geography, culture, ideas or even just luck (good or bad)?</li>\n<li>The book argues that China has so far developed with extractive rather than inclusive institutions, and therefore China’s rapid growth cannot continue and may even collapse. Do you agree?</li>\n<li>What are the implications of the arguments in this book for USAID and how we direct our assistance?</li>\n</ol>\n<p><strong>Get Involved:</strong> Use the comments section of this blog post to share your answers, or tweet them to us at #fallsemester.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-460x191.png",
+   "alt": "Fall semester @USAID banner image",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-150x62.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-240x100.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-460x191.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-600x250.png"
+    ],
+    [
+     960,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C.png"
+    ]
+   ],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://www.usaid.gov/sites/default/files/styles/165x210_bio/public/biography/Leadership/Steve%20Radelet%20165x210.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "fall-semester",
+   "name": "Fall Semester"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "book-club",
+   "name": "Book Club"
+  },
+  {
+   "slug": "fall-semester",
+   "name": "Fall Semester"
+  }
+ ],
+ "words": 773,
+ "key": "/2012/10/usaid-book-club-why-nations-fail",
+ "year": "2012",
+ "month": "10",
+ "slug": "usaid-book-club-why-nations-fail",
+ "original": "https://blog.usaid.gov/2012/10/usaid-book-club-why-nations-fail/",
+ "capture": "20230401034711",
+ "listed": true,
+ "first_good": "20121231092122",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20241024020456"
+}

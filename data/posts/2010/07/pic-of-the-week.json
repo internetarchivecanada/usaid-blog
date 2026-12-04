@@ -1,0 +1,59 @@
+{
+ "title": "Pic of the Week",
+ "design": "later",
+ "author": "Rob Noyes",
+ "author_slug": "rnoyes",
+ "date": "2010-07-14",
+ "html": "<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/07/Science-Advisor-Dr.-John-P.-Holdren.jpg\"><img-here n=\"0\"></a><figcaption>U.S. President's Science Advisor, Dr. John P. Holdren speaks at USAID's Science and Technology Conference. Credit: USAID/Bethany Egan</figcaption></figure>\n\n<p>Dr. John P. Holdren, the President’s Science Advisor and Co-Chair of the President’s Council of Advisors on Science and Technology (PCAST) speaks at the USAID conference entitled Transforming Development Through Science, Technology and Innovation.  USAID has gathered many of the world’s leading scientists and development thinkers, along with leaders of key federal science agencies to help map out a bold new Science, Technology and Innovation strategy for <a href=\"http://www.usaid.gov\">USAID</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/07/Science-Advisor-Dr.-John-P.-Holdren-199x300.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     199,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Science-Advisor-Dr.-John-P.-Holdren-199x300.jpg"
+    ],
+    [
+     680,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Science-Advisor-Dr.-John-P.-Holdren-680x1024.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/07/Science-Advisor-Dr.-John-P.-Holdren.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "obama",
+   "name": "Obama"
+  },
+  {
+   "slug": "pic-of-the-week",
+   "name": "Pic of the Week"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  }
+ ],
+ "words": 87,
+ "key": "/2010/07/pic-of-the-week",
+ "year": "2010",
+ "month": "07",
+ "slug": "pic-of-the-week",
+ "original": "https://blog.usaid.gov/2010/07/pic-of-the-week/",
+ "capture": "20230325045555",
+ "listed": true,
+ "first_good": "20100719231750",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20231128195049"
+}

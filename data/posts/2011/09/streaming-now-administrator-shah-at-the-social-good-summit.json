@@ -1,0 +1,52 @@
+{
+ "title": "Administrator Shah at the Social Good Summit",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-09-19",
+ "html": "<p>You can learn more about the FWD public awareness campaign at <a href=\"http://blog.usaid.gov/2011/09/fwd-the-facts-about-famine-war-and-drought-in-the-horn-of-africa/\">FWD the Facts about Famine, War, and Drought in the Horn of Africa</a> and by visiting <a href=\"http://action.usaid.gov/\">FWD</a>.</p>\n<video-here kind=\"youtube\" id=\"nw6qZQWxYE0\"></video-here>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "nw6qZQWxYE0"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "unga",
+   "name": "UNGA"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "fwd",
+   "name": "FWD"
+  },
+  {
+   "slug": "social-good-summit",
+   "name": "Social Good Summit"
+  },
+  {
+   "slug": "unga",
+   "name": "UNGA"
+  }
+ ],
+ "words": 29,
+ "key": "/2011/09/streaming-now-administrator-shah-at-the-social-good-summit",
+ "year": "2011",
+ "month": "09",
+ "slug": "streaming-now-administrator-shah-at-the-social-good-summit",
+ "original": "https://blog.usaid.gov/2011/09/streaming-now-administrator-shah-at-the-social-good-summit/",
+ "capture": "20230325043053",
+ "listed": true,
+ "first_good": "20111016112716",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20240624192958"
+}

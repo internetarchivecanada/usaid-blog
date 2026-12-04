@@ -1,0 +1,117 @@
+{
+ "title": "FrontLines Releases May/June 2013 Issue",
+ "design": "later",
+ "author": "Angela Rucker, FrontLines",
+ "author_slug": "lpa-admin",
+ "date": "2013-06-07",
+ "html": "<p><img-here n=\"0\">Read the latest edition of USAID’s <a href=\"http://www.usaid.gov/news-information/frontlines/feed-future\"><em>FrontLines</em> </a>to get updates about how the Agency is implementing the Feed the Future initiative. Some highlights:</p>\n<ul>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/feed-future/guns-honey-and-rice\">Convincing poachers</a> to leave behind that life for farming is winning converts in Zambia.\n<figure class=\"alignright\"><img-here n=\"1\"><figcaption>Paul Jean Marc, a member of one of Haiti’s flower growers associations, shows one of the association’s greenhouses filled with chrysanthemums. Photo credit: Feed the Future</figcaption></figure></li>\n</ul>\n<ul>\n<li>One of Tajikistan’s <a href=\"http://www.usaid.gov/news-information/frontlines/feed-future/laws-land-raise-tajik-women-farmers\">newest land rights activists</a> says that she “can’t sit around and watch women being disrespected and mistreated because they don’t know their legal rights or are afraid to fight.” When her farm was nearly stolen from her, USAID helped her fight back.</li>\n</ul>\n<ul>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/feed-future/rice-hope\">Good grains</a> are translating into good health and good business for a growing number of Senegalese women’s groups.</li>\n</ul>\n<ul>\n<li>With the recent introduction of <a href=\"http://www.usaid.gov/news-information/frontlines/feed-future/haitis-greenhouse-revolution\">greenhouses in Haiti</a>, harvests of broccoli, peppers, tomatoes, leeks, beets, carrots and flowers stand a fighting chance against the region’s punishing weather.</li>\n</ul>\n<p>If you want an e-mail reminder in your inbox when the latest issue of <a href=\"http://www.usaid.gov/news-information/frontlines\">FrontLines</a> has been posted online, subscribe <a href=\"http://transition.usaid.gov/cgi-bin/listserv.cgi\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/06/FL_HD1-460x70.png",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/FL_HD1-150x23.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/FL_HD1-240x36.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/FL_HD1-460x70.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/FL_HD1-600x92.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/FL_HD1.png"
+    ]
+   ],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/06/Haiti_IMG_0752-240x160.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Haiti_IMG_0752-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Haiti_IMG_0752-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Haiti_IMG_0752-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/Haiti_IMG_0752-600x400.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "farming",
+   "name": "farming"
+  },
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "greenhouses",
+   "name": "Greenhouses"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "tajikistan",
+   "name": "Tajikistan"
+  },
+  {
+   "slug": "zambia",
+   "name": "Zambia"
+  }
+ ],
+ "words": 176,
+ "key": "/2013/06/frontlines-releases-mayjune-2013-issue",
+ "year": "2013",
+ "month": "06",
+ "slug": "frontlines-releases-mayjune-2013-issue",
+ "original": "https://blog.usaid.gov/2013/06/frontlines-releases-mayjune-2013-issue/",
+ "capture": "20230601021256",
+ "listed": true,
+ "first_good": "20150910165350",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20241220112117"
+}

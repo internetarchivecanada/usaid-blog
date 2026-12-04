@@ -1,0 +1,152 @@
+{
+ "title": "Behind the Scenes: Interview with Andrew Hoell on Dryness Conditions in East Africa",
+ "design": "later",
+ "author": "Dr. Andrew Hoell, Climate Scientist, University of California – Santa Barbara",
+ "author_slug": "lpa-admin",
+ "date": "2013-10-17",
+ "html": "<p><em>This blog is part of an interview blog series called “Behind the Scenes.” It includes interviews with USAID leaders, program implementers, Mission Directors, and development issue experts who help fulfill USAID’s mission. They are a casual behind-the-scenes look into USAID’s daily effort to deliver economic, development and humanitarian assistance around the world — and the results we’ve seen.</em></p>\n<p><strong>When did you first become interested in climate research?</strong></p>\n<p>New England snow storms sparked my interest in weather at a young age. As an undergraduate, I attended the University of Massachusetts to study Meteorology. During my second year as an undergraduate, I became interested in how weather patterns behaved over the entire globe on longer timescales, <a href=\"http://www.usaid.gov/what-we-do/environment-and-global-climate-change\">climate</a> time scales. I attended graduate school at the University of Massachusetts and worked on projects that linked Central Asia climate to the tropical Indian and Pacific Oceans. The regional atmospheric circulations of Central <a href=\"http://www.usaid.gov/where-we-work/asia\">Asia</a>, the <a href=\"http://www.usaid.gov/where-we-work/middle-east\">Middle East</a> and <a href=\"http://www.usaid.gov/east-africa-regional\">East Africa</a> are intertwined, so those are now my regions of focus.</p>\n<p><strong>Can you talk a little bit about how UC Santa Barbara and FEWS NET work together to explain the broader concept of food security?</strong></p>\n<p>I can only speak to the climate side at UC Santa Barbara. At UC Santa Barbara, we’re interested in how rainfall has recently changed over East Africa, the Middle East and Central Asia and what climate features have forced those changes. We take the lessons that we’ve learned from the recent changes and we draw conclusions about how the <a href=\"http://www.usaid.gov/climate\">climate</a> will change in the future.</p>\n<p><strong>When you first began researching climatic weather patterns in the Western Pacific Ocean, did you have any idea that your work would help guide future international development decision making?</strong></p>\n<p>I’ve been researching the links between the tropical western Pacific Ocean and the global climate since about 2006, my first year of graduate school. Initially, graduate students, including me, are usually focused on learning or pleasing their advisor. In 2008, I met Chris Funk of the Climate Hazards Group at UCSB, and we collaborated on a paper that investigated the links between the Indian Ocean sea surface temperatures and East African climate and how those links influence <a href=\"http://www.usaid.gov/what-we-do/agriculture-and-food-security\">food security</a>. This was the first time I considered that my work might guide international development and decision making.</p>\n<p><strong>What was the motivation for writing about drying conditions in the East Africa Horn? What did you and your team seek to explain?</strong></p>\n<p>Our overarching goal is to understand how climate variability influences East Africa. This paper is a very brief review that links recent changes in East African climate (since the late 1990s) to an abrupt warming in west Pacific sea surface temperatures. The video below explains more.</p>\n<video-here kind=\"youtube\" id=\"J14_dLPeEPE\"></video-here>\n<p><strong>What sorts of technology and techniques did you use in this study?</strong></p>\n<p>In the beginning of our study, we show how the climate from 1999 until recently has behaved in terms of East African rainfall and tropical Indo-Pacific Ocean sea surface temperatures. From this, we were able to show that (at least) superficially that East Africa rainfall and tropical Indo-west Pacific Ocean sea surface temperatures could be related.</p>\n<p>In the second part of our study, we use an atmospheric model forced by observed sea surface temperatures to confirm that west Pacific sea surface temperature changes were influencing East African rainfall. The study can be found here (<a href=\"http://www.ametsoc.org/2012extremeeventsclimate.pdf\">Article 15</a>).</p>\n<p><strong>What’s next for you and your team? How will you continue to work with FEWS NET to explain climate patterns and its effects on food security?</strong></p>\n<p>Our team will continue to investigate what factors influence climate variability over East Africa, the Middle East (specifically <a href=\"http://www.usaid.gov/yemen\">Yemen</a>) and Central Asia. We focus on a wide variety of time scales, from individual seasons to multiple decades. We are most concerned with changes on decadal time scales because they are most important to long-term food and <a href=\"http://www.usaid.gov/what-we-do/water-and-sanitation\">water</a> security. However, our understanding of climate variability for individual seasons is also very important because it is this climate variability that primarily forces short-term droughts and famines (e.g. 2010/2011 over East Africa).</p>\n<p><em>Interested in learning more about one of USAID’s programs or want to hear from one of USAID’s leaders? We want to know! Please provide your suggestions below.</em></p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "J14_dLPeEPE"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "central-asia",
+   "name": "Central Asia"
+  },
+  {
+   "slug": "climate-change",
+   "name": "climate change"
+  },
+  {
+   "slug": "climate",
+   "name": "climate change"
+  },
+  {
+   "slug": "climate-research",
+   "name": "climate research"
+  },
+  {
+   "slug": "drought",
+   "name": "Drought"
+  },
+  {
+   "slug": "east-africa",
+   "name": "East Africa"
+  },
+  {
+   "slug": "emergency-assistance",
+   "name": "Emergency assistance"
+  },
+  {
+   "slug": "famine",
+   "name": "Famine"
+  },
+  {
+   "slug": "famine-early-warning-systems-network",
+   "name": "Famine Early Warning Systems Network"
+  },
+  {
+   "slug": "fewsnet",
+   "name": "FEWSNET"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "horn-of-africa",
+   "name": "Horn of Africa"
+  },
+  {
+   "slug": "indian-ocean",
+   "name": "Indian Ocean"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "pacific-ocean",
+   "name": "Pacific Ocean"
+  },
+  {
+   "slug": "rainfall",
+   "name": "rainfall"
+  },
+  {
+   "slug": "science",
+   "name": "Science"
+  },
+  {
+   "slug": "sea-surface-temperature",
+   "name": "sea surface temperature"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "water",
+   "name": "Water"
+  },
+  {
+   "slug": "water-security",
+   "name": "Water Security"
+  },
+  {
+   "slug": "weather-patterns",
+   "name": "weather patterns"
+  }
+ ],
+ "words": 703,
+ "key": "/2013/10/behind-the-scenes-andrew-hoell-climate-change-east-africa",
+ "year": "2013",
+ "month": "10",
+ "slug": "behind-the-scenes-andrew-hoell-climate-change-east-africa",
+ "original": "https://blog.usaid.gov/2013/10/behind-the-scenes-andrew-hoell-climate-change-east-africa/",
+ "capture": "20230321084639",
+ "listed": true,
+ "first_good": "20131020131745",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20240527012259"
+}

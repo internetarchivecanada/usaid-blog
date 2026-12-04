@@ -1,0 +1,91 @@
+{
+ "title": "USAID Responds to Massive Flooding in Benin",
+ "design": "later",
+ "author": "André Roussel, USAID/Benin",
+ "author_slug": "lpa-admin",
+ "date": "2010-10-27",
+ "html": "<p>More than 100,000 Beninese have been made homeless due to massive flooding caused by the country’s worst rains in a half century. <a href=\"http://www.un.org/apps/news/story.asp?NewsID=36572&amp;Cr=africa&amp;Cr1=flood\">According to the United Nations</a>, 360,000 people have been affected, while 50,000 homes and 276 schools have been flooded or destroyed. In this Pennsylvania-sized <a href=\"http://www.state.gov/r/pa/ei/bgn/6761.htm\">west African country</a> of 9 million people, the effects have been devastating.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/10/BENIN-JPEG.jpg\"><img-here n=\"0\"></a><figcaption>On October 26, flood victims from Vekky village in Sô Ava county are transported to a safe site on the premises of the county council, where they can receive USAID-funded relief. Photo Credit: Simplice Takoubo/USAID</figcaption></figure>\n<p>After the <a href=\"http://cotonou.usembassy.gov/\">U.S. Embassy</a> declared a disaster, USAID responded immediately, granting Catholic Relief Services $50,000 to purchase and distribute water storage units and water purification kits to flood victims in Sô Ava county—one of the worst affected areas that has been under water since the beginning of September. This assistance will provide 3,000 people with clean drinking water for three months, a crucial step in preventing the emergence and spread of disease.</p>\n<p>USAID also donated plastic sheeting that will be used to construct 1,700 emergency family shelters and will soon provide an additional grant of $1.5 million to assist families in resuming their livelihoods and to help communities rehabilitate their infrastructure.</p>\n<p>Throughout the disaster, USAID has been closely coordinating with the United Nations and the Government of Benin to ensure that aid is coordinated and reaches those most in need.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/10/BENIN-JPEG-300x225.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/BENIN-JPEG-300x225.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/BENIN-JPEG-1024x768.jpg"
+    ],
+    [
+     2048,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/BENIN-JPEG.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/10/BENIN-JPEG.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "benin",
+   "name": "Benin"
+  },
+  {
+   "slug": "catholic-relief-services",
+   "name": "Catholic Relief Services"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "floods",
+   "name": "Floods"
+  },
+  {
+   "slug": "united-nations",
+   "name": "United Nations"
+  },
+  {
+   "slug": "water",
+   "name": "Water"
+  }
+ ],
+ "words": 234,
+ "key": "/2010/10/usaid-responds-to-massive-flooding-in-benin",
+ "year": "2010",
+ "month": "10",
+ "slug": "usaid-responds-to-massive-flooding-in-benin",
+ "original": "https://blog.usaid.gov/2010/10/usaid-responds-to-massive-flooding-in-benin/",
+ "capture": "20230321021158",
+ "listed": true,
+ "first_good": "20111018103331",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240624203841"
+}

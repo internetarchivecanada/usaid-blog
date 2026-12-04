@@ -1,0 +1,264 @@
+{
+ "title": "Mapping Change in the Amazon: How Satellite Images are Halting Deforestation",
+ "design": "later",
+ "author": "Rachel Huguet",
+ "author_slug": "sgruber",
+ "date": "2014-06-11",
+ "html": "<p><em>This blog post originally appeared on the <a href=\"http://www.globalenvision.org/2014/06/04/mapping-change-amazon-how-satellite-images-are-halting-deforestation\">Global Envision blog</a> published by Mercy Corps.</em></p>\n<p>In the heart of the Brazilian Amazon, a group of scientists have become unconventional crusaders in the battle to <a href=\"http://www.globalenvision.org/2013/06/10/how-better-trained-farmers-are-slowing-brazils-deforestation\">halt deforestation</a>. They are the engine behind <a href=\"http://www.imazon.org.br/pagina-inicial-en?set_language=en&amp;cl=en\">Imazon</a>, one of the most prolific research groups based in the Amazon. Imazon is now collaborating with the government of the Brazilian state of Pará to combine real time satellite imagery and advanced mapping techniques with a system of incentives and penalties to embolden indigenous communities, local governments, and farmers to protect the rainforest.</p>\n<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>The Skoll Foundation</figcaption></figure><br>\nUntil recently, Pará was the epicenter of unchecked rainforest devastation. Known locally for its rural corruption and banditry, the region had been losing 6,255 square kilometers of rich biodiversity annually – an area roughly the size of Delaware. The assault threatened the territory of some of the last untouched tribes in the world, and chipped away at the Amazon’s ability to absorb 1.5 billion tons of carbon dioxide from the atmosphere each year, a critical factor in regulating the earth’s climate cycle.\n<p>But the Brazilian Amazon is vast. Patrol vehicles can’t monitor the entire region from the ground. This is particularly true for indigenous communities trying to oversee their protected lands with limited resources.</p>\n<figure class=\"aligncenter\"><img-here n=\"1\"><figcaption>Imazon</figcaption></figure><br>\nAnd without accurate and timely information about illegal logging and sawmills, authorities and community members are helpless to stop the destruction before it it’s too late.\n<p>That’s why Carlos Souza Jr., a native of Pará’s capital of Belem, got involved. Souza earned a doctoral degree in advanced image processing techniques from the University of California-Santa Barbara and recognized that this technology could be the crucial missing link to address deforestation in his home country. Souza and a small team of researchers at Imazon developed detailed maps using free satellite imagery from the NASA sensor MODIS.</p><figure class=\"aligncenter\"><img-here n=\"2\"><figcaption>The Skoll Foundation</figcaption></figure><br>\nBut the end goal was not just to produce beautiful maps.\n<p>Souza and his team began tracking changes in deforestation. They used the information to spark frank discussions about the future of the Amazon and to push for informed action on the issue. In some cases this meant cracking down on illegal operations, and in others it meant training farmers in improved farming techniques to enable higher incomes.</p><figure class=\"aligncenter\"><img-here n=\"3\"><figcaption>Imazon</figcaption></figure><br>\n“Using scientific methods to approach sustainable development puts Imazon in a very good position to host dialogues with different stakeholders because the information we produce is neutral,” Souza explains. “They may not agree with the results, but they know there is no bias.”\n<p>For Souza and the Imazon team, this is the real value of their program: putting detailed scientific data in the hands of the people who can create positive change.</p><figure class=\"aligncenter\"><img-here n=\"4\"><figcaption>Photo: Skoll / Map: Imazon</figcaption></figure><br>\nAnd it’s started to work.\n<p>In early 2013, the Brazilian police and army from the community of Nova Esperança do Piria used Imazon’s satellite images to conduct large scale raids on unlicensed sawmills that were infringing on the Alto Guáma Indigenous Reserve, situated within the Amazon.</p><figure class=\"aligncenter\"><img-here n=\"5\"><figcaption>Imazon</figcaption></figure><br>\nLast year, Imazon expanded its work with support from the <a href=\"http://www.mercycorps.org/sites/default/files/MercyCorps_USAID_SkollInnovation_FactSheet_May2014.pdf\">Investment Innovations Alliance</a>, a joint venture fund between USAID and the Skoll Foundation, in collaboration with Mercy Corps. The Alliance invested $6 million, which allowed Imazon to grow and institutionalize its cartographic monitoring system and support the expansion of the <a href=\"http://municipiosverdes.com.br/files/999816d7a617e650c796109566e1337c/c20ad4d76fe97759aa27a0c99bff6710/versao-ingles%20(1).pdf\">Green Municipalities Program</a>.\n<figure class=\"aligncenter\"><img-here n=\"6\"><figcaption>Map: Imazon, ISA, and IPAM  Photo: The Skoll Foundation</figcaption></figure><br>\nDeforestation is already on the decline: after rising in the first half of 2013, the deforestation rate between August and December decreased by 70% compared to the same period the year before.\n<p>Now Imazon wants to take this movement beyond Brazil’s borders.</p><figure class=\"aligncenter\"><img-here n=\"7\"><figcaption>M24instudio</figcaption></figure><br>\nThe launch of <a href=\"https://earthengine.google.org/#intro\">Google Earth Engine</a> has allowed Imazon to share their pioneering maps with the global community and they are connecting with leading organizations throughout the region that want to integrate Imazon’s approach.\n<p>Souza is optimistic about the organization’s ability to adapt their strategies and burgeon their impact as they continue in the battle to preserve the world’s most pristine rainforests.</p>\n\n<h3>ABOUT THE AUTHOR</h3>\n<p>Rachel Huguet is the Assistant Program Officer of the Investment Innovations Alliance</p>\n\n<h3>Related Links</h3>\n<ul>\n<li><a href=\"http://www.usaid.gov/what-we-do/democracy-human-rights-and-governance\">USAID’s Democracy, Human Rights, and Governance programs</a></li>\n<li><a href=\"http://www.ilo.org/ipec/Campaignandadvocacy/wdacl/2014/lang--en/index.htm\"> World Day Against Child Labour, 12 June 2014</a></li>\n<li><a href=\"http://www.dol.gov/ilab/issues/child-labor/\">Child Labor: U.S. Department of Labor</a></li>\n</ul>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/06/1.InsidetheAmazon-690x388.jpg",
+   "alt": "Amazon rain forest. Credit: The Skoll Foundation",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/1.InsidetheAmazon-150x84.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/1.InsidetheAmazon-300x168.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/1.InsidetheAmazon-600x337.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/1.InsidetheAmazon-690x388.jpg"
+    ],
+    [
+     800,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/1.InsidetheAmazon.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/06/2.-On-the-Ground-690x457.jpg",
+   "alt": "Imazon",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/2.-On-the-Ground-150x99.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/2.-On-the-Ground-300x199.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/2.-On-the-Ground-600x398.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/2.-On-the-Ground-690x457.jpg"
+    ],
+    [
+     1200,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/2.-On-the-Ground.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/06/3.-Devestation-690x388.png",
+   "alt": "The Skoll Foundation",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/3.-Devestation-150x84.png"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/3.-Devestation-300x168.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/3.-Devestation-600x337.png"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/3.-Devestation-690x388.png"
+    ],
+    [
+     1200,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/3.-Devestation.png"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/06/4.-Map-1-690x475.jpg",
+   "alt": "Imazon",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/4.-Map-1-150x103.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/4.-Map-1-300x206.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/4.-Map-1-600x413.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/4.-Map-1-690x475.jpg"
+    ],
+    [
+     1200,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/4.-Map-1.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/06/5.-Carlos-and-Map-690x345.jpg",
+   "alt": "Photo: Skoll / Map: Imazon",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/5.-Carlos-and-Map-150x75.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/5.-Carlos-and-Map-300x150.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/5.-Carlos-and-Map-600x300.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/5.-Carlos-and-Map-690x345.jpg"
+    ],
+    [
+     1200,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/5.-Carlos-and-Map.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/06/6.-Map-2-690x472.jpg",
+   "alt": "Imazon",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/6.-Map-2-150x102.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/6.-Map-2-300x205.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/6.-Map-2-600x411.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/6.-Map-2-690x472.jpg"
+    ],
+    [
+     1181,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/6.-Map-2.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/06/7.-Activism-690x463.png",
+   "alt": "Map: Imazon, ISA, and IPAM  Photo: The Skoll Foundation",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/7.-Activism-150x100.png"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/7.-Activism-300x201.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/7.-Activism-600x403.png"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/7.-Activism-690x463.png"
+    ],
+    [
+     1172,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/7.-Activism.png"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/06/8.-Amazon-Sunset-credit-M24inStudio-690x459.jpg",
+   "alt": "M24instudio",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/8.-Amazon-Sunset-credit-M24inStudio-150x99.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/8.-Amazon-Sunset-credit-M24inStudio-300x199.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/8.-Amazon-Sunset-credit-M24inStudio-600x399.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/8.-Amazon-Sunset-credit-M24inStudio-690x459.jpg"
+    ],
+    [
+     800,
+     "https://blog.usaid.gov/wp-content/uploads/2014/06/8.-Amazon-Sunset-credit-M24inStudio.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "amazon",
+   "name": "Amazon"
+  },
+  {
+   "slug": "brazil",
+   "name": "Brazil"
+  },
+  {
+   "slug": "forest-conservation",
+   "name": "Forest conservation"
+  },
+  {
+   "slug": "gis",
+   "name": "GIS"
+  },
+  {
+   "slug": "science-and-technology",
+   "name": "Science and Technology"
+  }
+ ],
+ "words": 712,
+ "key": "/2014/06/mapping-change-in-the-amazon-how-satellite-images-are-halting-deforestation",
+ "year": "2014",
+ "month": "06",
+ "slug": "mapping-change-in-the-amazon-how-satellite-images-are-halting-deforestation",
+ "original": "https://blog.usaid.gov/2014/06/mapping-change-in-the-amazon-how-satellite-images-are-halting-deforestation/",
+ "capture": "20230826200455",
+ "listed": true,
+ "first_good": "20140613233302",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240617194143"
+}

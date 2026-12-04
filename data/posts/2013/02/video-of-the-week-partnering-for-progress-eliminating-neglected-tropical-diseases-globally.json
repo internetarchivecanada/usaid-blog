@@ -1,0 +1,56 @@
+{
+ "title": "Video of the Week: “Partnering for Progress: Eliminating Neglected Tropical Diseases Globally”",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-02-11",
+ "html": "<video-here kind=\"youtube\" id=\"mAOYHaCPgRw\"></video-here>\n<p>USAID-funded projects <em>End in Africa</em> and <em>End in Asia</em> have partnered with global organizations to work towards eliminating neglected tropical diseases. Leaders in the field talk about the progress that has been made and their hopes for the future.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "mAOYHaCPgRw"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "neglected-tropical-diseases",
+   "name": "neglected tropical diseases"
+  }
+ ],
+ "words": 39,
+ "key": "/2013/02/video-of-the-week-partnering-for-progress-eliminating-neglected-tropical-diseases-globally",
+ "year": "2013",
+ "month": "02",
+ "slug": "video-of-the-week-partnering-for-progress-eliminating-neglected-tropical-diseases-globally",
+ "original": "https://blog.usaid.gov/2013/02/video-of-the-week-partnering-for-progress-eliminating-neglected-tropical-diseases-globally/",
+ "capture": "20230729132116",
+ "listed": true,
+ "first_good": "20130214091332",
+ "captures": 22,
+ "later_status": "",
+ "later_ts": ""
+}

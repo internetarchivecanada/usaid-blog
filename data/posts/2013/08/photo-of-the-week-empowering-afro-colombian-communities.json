@@ -1,0 +1,79 @@
+{
+ "title": "Photo of the Week: Empowering Afro-Colombian Communities",
+ "design": "later",
+ "author": "USAID/Colombia",
+ "author_slug": "lpa-admin",
+ "date": "2013-08-20",
+ "html": "<p><img-here n=\"0\"></p>\n<p>USAID works with the private sector in Cali, <a href=\"http://www.usaid.gov/colombia\">Colombia</a> to promote Afro-Colombian employment and inclusion. Photo is by Lawrency Rubey, Deputy Mission Director of USAID/Colombia.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/08/afro-colombian-240x320.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     112,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/afro-colombian-112x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/afro-colombian-240x320.jpg"
+    ],
+    [
+     345,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/afro-colombian-345x460.jpg"
+    ],
+    [
+     480,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/afro-colombian.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afro-colombian",
+   "name": "Afro-Colombian"
+  },
+  {
+   "slug": "colombia",
+   "name": "Colombia"
+  },
+  {
+   "slug": "employment",
+   "name": "Employment"
+  },
+  {
+   "slug": "inclusion",
+   "name": "Inclusion"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  }
+ ],
+ "words": 25,
+ "key": "/2013/08/photo-of-the-week-empowering-afro-colombian-communities",
+ "year": "2013",
+ "month": "08",
+ "slug": "photo-of-the-week-empowering-afro-colombian-communities",
+ "original": "https://blog.usaid.gov/2013/08/photo-of-the-week-empowering-afro-colombian-communities/",
+ "capture": "20230530054721",
+ "listed": true,
+ "first_good": "20130823034457",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240520132427"
+}

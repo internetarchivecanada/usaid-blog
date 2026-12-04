@@ -1,0 +1,44 @@
+{
+ "title": "Video of the Week: “Artisans in El Salvador Flourish”",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-09-30",
+ "html": "<video-here kind=\"youtube\" id=\"4U-Bug3nSuk\"></video-here>\n<p>USAID Small and Medium Enterprises Development Program, in alliance with SIMAN Stores, recently launched “ARTEC.A.”, a Central America-wide brand to distribute handicraft products by Salvadoran artisans in SIMAN department stores throughout the region. During the months of August and September, 30 artisans will be selling their products at the 12 SIMAN stores in El Salvador, Costa Rica, Nicaragua and Guatemala. The products include decorative handicrafts, toys, jewelry and clothing items, among others.</p>\n<p>The USAID’s program has contributed with technical assistance to help the artisans secure sales with SIMAN, as well as innovating and improving their design, production and distribution processes. Through these initiatives, USAID/El Salvador fulfills some of the commitments made by the governments of the United States and El Salvador in the “Partnership for Growth,” specifically those related to solving the factors that cause lower productivity of tradables.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "4U-Bug3nSuk"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "el-salvador",
+   "name": "El Salvador"
+  }
+ ],
+ "words": 139,
+ "key": "/2013/09/video-of-the-week-artisans-in-el-salvador-flourish",
+ "year": "2013",
+ "month": "09",
+ "slug": "video-of-the-week-artisans-in-el-salvador-flourish",
+ "original": "https://blog.usaid.gov/2013/09/video-of-the-week-artisans-in-el-salvador-flourish/",
+ "capture": "20230325043625",
+ "listed": true,
+ "first_good": "20131010044400",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20231210003508"
+}

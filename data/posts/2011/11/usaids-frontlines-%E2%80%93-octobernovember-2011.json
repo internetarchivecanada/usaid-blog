@@ -1,0 +1,72 @@
+{
+ "title": "USAID’s Frontlines – October/November 2011",
+ "design": "later",
+ "author": "Angela Rucker, FrontLines",
+ "author_slug": "lpa-admin",
+ "date": "2011-11-10",
+ "html": "<p><a href=\"http://blog.usaid.gov/2011/01/usaids-january-frontlines/frontlines-header/\"><img-here n=\"0\"></a></p>\n<p>Read the latest edition of USAID’s premier publication, <em><a href=\"http://www.usaid.gov/frontlines\">FrontLines</a></em> to learn more about the Agency’s 50th anniversary as well as its work in food security.</p>\n<p>Some highlights:</p>\n<figure class=\"alignright\"><img-here n=\"1\"><figcaption> This photo tied for second place in the FrontLines USAID 50th anniversary photo contest. Local community members from outside of Dalanzadgad, Mongolia, often travel into town to join in USAID’s entrepreneurial activities, including craft and furniture production. Camels are the preferred mode of travel because they are able to carry many items. 2007. Photo credit: James Orlando </figcaption></figure>\n<ul>\n<li><a href=\"http://www.usaid.gov/press/frontlines/fl_nov11/FL_nov11_50_GEORGIA_POLAND.html\">Decades-old  projects in former Soviet bloc countries show how USAID investments</a> can nudge countries on the path to political, social and economic reward</li>\n</ul>\n<ul>\n<li>Before-and-after      satellite imagery proves <a href=\"http://www.usaid.gov/press/frontlines/fl_nov11/FL_nov11_50_GUINEA.html\">40      years of conservation efforts in Guinea’s forests</a> have      produced densely covered forests, smartly managed agriculture and      untouched wildlife habitats</li>\n</ul>\n<ul>\n<li>The Agency’s <a href=\"http://www.usaid.gov/press/frontlines/fl_nov11/FL_nov11_FOOD_AFRICA.html\">Horn      of Africa aid</a> delivers a one-two punch of emergency      assistance and long-term support</li>\n</ul>\n<ul>\n<li>In developing      countries, increasing food security also means <a href=\"http://www.usaid.gov/press/frontlines/fl_nov11/FL_nov11_FOOD_GENDER.html\">increasing      “girl power”</a> as the majority of farmers are women</li>\n</ul>\n<ul>\n<li>And, check out      photos that illustrate the best of USAID’s past and present from the      latest <em><a href=\"http://www.usaid.gov/press/frontlines/fl_nov11/FL_PhotoArchive.html\">FrontLines photo contest</a></em>, where readers were asked to      send in pictures to mark the Agency’s five decades (If you want in on the      action, go to the <a href=\"http://50.usaid.gov/50-years-of-impact-in-images-viewer%e2%80%99s-choice-photo-contest/\">Viewer’s      Choice</a> page before Nov. 18 and cast a vote for your      favorite image among the official judges’ top-five picks)</li>\n</ul>\n<p>If you want an e-mail reminder in your inbox when the latest issue of <em><a href=\"http://www.usaid.gov/frontlines\">FrontLines</a></em> has been posted online, subscribe <a href=\"http://www.usaid.gov/frontlines/subscribe\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/Frontlines-header.png",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/Frontlines-header-300x69.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/Frontlines-header.png"
+    ]
+   ],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://50.usaid.gov/wp-content/uploads/2011/11/Mongolia-698x523.jpg",
+   "alt": "This photo tied for second place in the FrontLines USAID 50th anniversary photo contest. Local community members from outside of Dalanzadgad, Mongolia, often travel into town to join in USAID’s entrepreneurial activities, including craft and furniture production. Camels are the preferred mode of travel because they are able to carry many items. 2007. Photo credit: James Orlando",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  }
+ ],
+ "words": 251,
+ "key": "/2011/11/usaids-frontlines-–-octobernovember-2011",
+ "year": "2011",
+ "month": "11",
+ "slug": "usaids-frontlines-–-octobernovember-2011",
+ "original": "https://blog.usaid.gov/2011/11/usaids-frontlines-%E2%80%93-octobernovember-2011/",
+ "capture": "20230329165043",
+ "listed": true,
+ "first_good": "20120307025627",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240523003407"
+}

@@ -1,0 +1,47 @@
+{
+ "title": "Mapping the Famine with Open Data and Open Source Tools",
+ "design": "later",
+ "author": "Kate Gage, USAID Public Affairs",
+ "author_slug": "lpa-admin",
+ "date": "2011-09-21",
+ "html": "<p>Check out USAID’s new <a href=\"http://action.usaid.gov/\">FWD campaign</a> and you will find something that you haven’t seen a lot of on USAID.gov in the past—a suite of interactive maps designed to tell the story of the crisis and the response.</p>\n\n<p>The <a href=\"http://www.usaid.gov/fwd/crisis.html\">six maps available</a> now show food insecurity, drought, affected populations, refugee and IDP movements and USAID’s response- all with interactive layers that let you see the details of the crisis. And we are developing more to be released over coming weeks.</p>\n<p>The FWD campaign—which stands for Famine, War and Drought—was launched Monday to increase awareness about the devastating drought that has taken hold of the Horn of Africa and is pushing over 13.3 million people into crisis.</p>\n<p>This campaign is different than anything USAID has done in the past. With its launch comes a shift in the way that USAID communicates with the American public, and the way we share information.</p>\n<p>Through this campaign we are using data as a communications tool—using interactive maps and infographics to visualize the story behind the data. Explaining the crisis in easy to understand ways brings further meaning to the powerful information the humanitarian community collects every day.</p>\n<p>But this isn’t just about making maps. It’s also about making data social and making data open.</p>\n<p>Which is why we are working to unlock the <a href=\"http://www.usaid.gov/data\">underlying data sets</a> we used to build the maps and release them in accessible formats, some of which you can find featured on data.gov. It’s also why we built these maps using open source tools and made them as easy to share or embed.</p>\n<p>Our challenge now is to enable as many people as possible to leverage this information as we come together to solve these global challenges.</p>\n<p>As Administrator Shah said at the <a href=\"http://blog.usaid.gov/2011/09/streaming-now-administrator-shah-at-the-social-good-summit/\">Social Good Summit</a>, “By making this story and making the all the data we have accessible, live, and real time that we will unlock a great deal of ingenuity and enterprise in trying to address these problems…. to solve this problem we need more of you engaged. We need you to make this visible.”</p>\n<p>Stay tuned as we release more maps and data sets on <a href=\"http://www.data.gov\">data.gov</a> in coming weeks. Feel free to embed these on your blog or website. And if you have feedback on stories you would like to see told or data you would like to see shared, email us at <a href=\"mailto:fwd@usaid.gov?Subject=OpenDataFWD\">FWD@usaid.gov</a></p>\n\n<p>Learn more at <a href=\"http://action.usaid.gov/\">usaid.gov/FWD</a> and <a href=\"http://www.usaid.gov/data\">usaid.gov/data</a>.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "unga",
+   "name": "UNGA"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "fwd",
+   "name": "FWD"
+  },
+  {
+   "slug": "horn-of-africa",
+   "name": "Horn of Africa"
+  },
+  {
+   "slug": "unga",
+   "name": "UNGA"
+  }
+ ],
+ "words": 405,
+ "key": "/2011/09/mapping-the-famine-with-open-data-and-open-source-tools",
+ "year": "2011",
+ "month": "09",
+ "slug": "mapping-the-famine-with-open-data-and-open-source-tools",
+ "original": "https://blog.usaid.gov/2011/09/mapping-the-famine-with-open-data-and-open-source-tools/",
+ "capture": "20230130234709",
+ "listed": true,
+ "first_good": "20110924020312",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20230930021723"
+}

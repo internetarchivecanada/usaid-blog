@@ -1,0 +1,91 @@
+{
+ "title": "Photo of the Week: Saving Children in India",
+ "design": "later",
+ "author": "Kristen Byrne",
+ "author_slug": "kristenb",
+ "date": "2013-02-06",
+ "html": "<p><img-here n=\"0\"></p>\n<p>Did you know that almost 7 million children under five died in 2011 from largely preventable diseases? In <a href=\"http://www.usaid.gov/india\">India</a>, 1.7 million children under five died in 2011. February 7 marks the start of the the National Summit on “<a href=\"http://www.usaid.gov/news-information/press-releases/national-summit-call-action-child-survival-and-development\">Call to Action for Child Survival and Development</a>“, to be held in Mahabalipuram, Tamil Nadu.</p>\n<p>Organized in partnership with UNICEF and USAID, the Summit is a critical platform that will strategically engage over 200 delegates including 27 international and 35 national experts, key policy makers, planners and implementers from the health sector representing all states of India, representatives and heads of UN and development agencies, global health experts and practitioners, civil society members and private sector, to discuss and debate on child survival and development in India. The Summit will be an opportunity for sharing experiences and challenges; celebrate successes in maternal, newborn, child survival &amp; development programmes; and pledge to meet India’s child survival and development goals. Photo is from UNICEF.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/02/unicef-india-photo-of-week-460x307.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/unicef-india-photo-of-week-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/unicef-india-photo-of-week-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/unicef-india-photo-of-week-460x307.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/unicef-india-photo-of-week-600x401.jpg"
+    ],
+    [
+     960,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/unicef-india-photo-of-week.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "child-development",
+   "name": "Child development"
+  },
+  {
+   "slug": "child-survival",
+   "name": "Child survival"
+  },
+  {
+   "slug": "child-survival-call-to-action",
+   "name": "Child Survival Call to Action"
+  },
+  {
+   "slug": "india",
+   "name": "India"
+  },
+  {
+   "slug": "neonatal",
+   "name": "Neonatal"
+  },
+  {
+   "slug": "unicef",
+   "name": "UNICEF"
+  }
+ ],
+ "words": 163,
+ "key": "/2013/02/photo-of-the-week-saving-children-in-india",
+ "year": "2013",
+ "month": "02",
+ "slug": "photo-of-the-week-saving-children-in-india",
+ "original": "https://blog.usaid.gov/2013/02/photo-of-the-week-saving-children-in-india/",
+ "capture": "20230323030438",
+ "listed": true,
+ "first_good": "20130210040602",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20231002191620"
+}

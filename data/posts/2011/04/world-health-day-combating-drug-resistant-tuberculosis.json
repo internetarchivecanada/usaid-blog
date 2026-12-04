@@ -1,0 +1,63 @@
+{
+ "title": "World Health Day: Combating Drug-Resistant Tuberculosis",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-04-07",
+ "html": "<p>By: <a href=\"http://www.tballiance.org\">TB Alliance</a></p>\n<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/04/TB-John.jpg\"><img-here n=\"0\"></a><figcaption>MDR-TB can be transmitted through the air, and therefore patients like John are advised to wear masks at all times. Photo Credit: TB Alliance</figcaption></figure>\n<p>John* can’t remember the names of all the medications he takes—there are just too many. In the morning, nurses watch him swallow 10 pills and give him an injection, and in the evening, they stop by with another two tablets. The regimen is tiresome, says John, but he is sick and has no other options. John is a multi<a href=\"https://www.usaid.gov/what-we-do/global-health/tuberculosis/antimicrobial-resistance-and-threat-multidrug-resistant-tb\">drug-resistant tuberculosis</a> (MDR-TB) patient at Kibo’ngoto National TB Hospital in Tanzania, one of few local facilities equipped to handle TB patients that have grown resistant two or more of the four drugs that comprise the standard treatment for TB.</p>\n<p>John is only partially through his expected six-month stay at Kibo’ngoto, but even when he returns home, many more months of daily treatment await. John says it’s easy for patients to become depressed and despondent—and give up hope that they will ever get better.</p>\n<p>Today, on World Heath Day, it is important to remember that John is just one of the many people suffering from the epidemic of drug resistance, which has created exceptional global health challenges, particularly in the treatment of TB.</p>\n<p><a href=\"https://www.usaid.gov/what-we-do/global-health/tuberculosis\">Tuberculosis</a> is an ancient disease and continues to be one of the world’s leading killers, with more than 9 million new cases of TB emerging each year. The current treatment consists of 4 drugs that must be taken for 6 months or longer. The difficulties in adhering to such a regimen have resulted in the emergence of <a href=\"http://www.tballiance.org/why/mdr-tb.php\">MDR-TB and extensively drug-resistant tuberculosis (XDR-TB)</a> .</p>\n<p>Without effective treatment, TB is deadly. Treatment for so-called “drug-sensitive” TB is already difficult to administer; almost 2 million die from TB each year. The near half a million annual drug-resistant TB cases are even more complicated and costly to treat and are fatal in a third of cases or more. Treatment of MDR-TB or XDR-TB commonly takes two years or longer, and involves daily injectables for six months. The cost of treating a single case of MDR- or MDR-TB can be literally hundreds to thousands of times that of treating a case of drug-sensitive TB.</p>\n<p>New drugs for TB—and other infectious diseases—are desperately needed as part of any global plan to fight infectious diseases. Fortunately, today’s public and private TB drug developers are harnessing the power of scientific innovation and are on the verge of breakthroughs that hold the potential to treat drug-resistant TB, and to improve treatment of drug-sensitive TB, which will, in turn, stem the subsequent development of new TB drug resistance. These new TB treatment regimens have the potential to be better, safer, faster-acting, and more affordable, which will enable the global scale up of MDR-TB treatment. Today, given the complexity and cost of MDR-TB treatment, that is simply not possible.</p>\n<p>The global <a href=\"http://www.newtbdrugs.org/pipeline.php\">TB drug pipeline</a> has several promising candidates and regimens currently in late stage research.</p>\n<p>The <a href=\"http://www.tballiance.org/home/home.php\">TB Alliance</a> is working with the help of USAID to improve the treatment of drug-resistant TB and shorten and simplify the treatment of drug-sensitive TB. These initiatives include:</p>\n<p>•\tREMOX TB –A Phase III study evaluating whether substituting moxifloxacin for one of the existing drugs in the current TB regimen could reduce treatment time by two months without compromising efficacy.</p>\n<p>•\t<a href=\"http://www.nejm.org/doi/full/10.1056/NEJMoa0808427#t=articleTop\">TMC207</a> – In partnership with Johnson &amp; Johnson/Tibotec, the TB Alliance is developing TMC207 , a Phase II compound in parallel development for use against drug-sensitive and drug-resistant TB.</p>\n<p>•\tNC001 –The TB Alliance launched the <a href=\"http://www.tballiance.org/newscenter/view-brief.php?id=942\">first clinical trial of a novel TB</a> treatment regimen  containing multiple new TB drug candidates. This combination, which includes PA-824, moxifloxacin, and the established TB treatment  pyrazinamide, has the potential to reduce the duration of treatment for both drug-sensitive and drug-resistant TB to 4 months or shorter, as well to tremendously reduce the cost of MDR-TB treatment.</p>\n<p>*Patient’s name has been changed to protect his privacy</p>\n<p>Other resources:<br>\n<a href=\"http://msf.ca/blogs/tb/ MDR &amp; XDR-TB Fact sheet – http://www.who.int/tb/challenges/mdr/factsheet_mdr_progress_march2011.pdf\">Real stories of people living with TB</a></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/04/TB-John-300x200.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/04/TB-John-300x200.jpg"
+    ],
+    [
+     694,
+     "https://blog.usaid.gov/wp-content/uploads/2011/04/TB-John.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/04/TB-John.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "tb",
+   "name": "TB"
+  },
+  {
+   "slug": "tb-alliance",
+   "name": "TB Alliance"
+  },
+  {
+   "slug": "world-health-day",
+   "name": "World Health Day"
+  }
+ ],
+ "words": 666,
+ "key": "/2011/04/world-health-day-combating-drug-resistant-tuberculosis",
+ "year": "2011",
+ "month": "04",
+ "slug": "world-health-day-combating-drug-resistant-tuberculosis",
+ "original": "https://blog.usaid.gov/2011/04/world-health-day-combating-drug-resistant-tuberculosis/",
+ "capture": "20230327163909",
+ "listed": true,
+ "first_good": "20110409123845",
+ "captures": 32,
+ "later_status": "200",
+ "later_ts": "20240612192044"
+}

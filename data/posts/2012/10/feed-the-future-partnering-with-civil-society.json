@@ -1,0 +1,52 @@
+{
+ "title": "Feed the Future: Partnering with Civil Society",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-10-15",
+ "html": "<video-here kind=\"youtube\" id=\"-6tz0CTC-HA\"></video-here>\n<p>New video from last month’s <a href=\"http://www.feedthefuture.gov\">Feed the Future</a>: Partnering with Civil Society event featuring Secretary of State Hillary Clinton, President Joyce Banda of Malawi, and journalist Nicholas Kristof.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "-6tz0CTC-HA"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  },
+  {
+   "slug": "secretary-clinton",
+   "name": "Secretary Clinton"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 29,
+ "key": "/2012/10/feed-the-future-partnering-with-civil-society",
+ "year": "2012",
+ "month": "10",
+ "slug": "feed-the-future-partnering-with-civil-society",
+ "original": "https://blog.usaid.gov/2012/10/feed-the-future-partnering-with-civil-society/",
+ "capture": "20230330090250",
+ "listed": true,
+ "first_good": "20121204195247",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240527011136"
+}

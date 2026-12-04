@@ -1,0 +1,71 @@
+{
+ "title": "Memories of Schooldays in Panama…",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-07-08",
+ "html": "<p>USAID will mark its 50th anniversary in November and as part of the commemoration USAID’s news publication FrontLines will dedicate its next photo contest to a celebration of the Agency’s history.</p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/07/50th.Photo_.jpg\"><img-here n=\"0\"></a><figcaption>School children in Anton, Province of Cocle’ Panama dash to their classrooms in the newly inaugurated school. Photo Credit: USAID</figcaption></figure>\n<p>FrontLines is looking for photos that illustrate USAID’s development activities and the people who carried them out over the decades.</p>\n<p>The contest is open to any FrontLines reader, including USAID employees and alumni; employees of NGOs and contractors; and representatives from universities, foundations and other organizations that have partnered with the Agency over the decades.</p>\n<p>The deadline for photos is Aug. 15. More information and guidelines for submission available in Frontlines. The above photo is from Panama. The date is unknown.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/07/50th.Photo_-300x246.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/07/50th.Photo_-300x246.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2011/07/50th.Photo_-1024x840.jpg"
+    ],
+    [
+     1807,
+     "https://blog.usaid.gov/wp-content/uploads/2011/07/50th.Photo_.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/07/50th.Photo_.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "panama",
+   "name": "Panama"
+  }
+ ],
+ "words": 132,
+ "key": "/2011/07/memories-of-schooldays-in-panama",
+ "year": "2011",
+ "month": "07",
+ "slug": "memories-of-schooldays-in-panama",
+ "original": "https://blog.usaid.gov/2011/07/memories-of-schooldays-in-panama/",
+ "capture": "20230401040353",
+ "listed": true,
+ "first_good": "20110719063544",
+ "captures": 27,
+ "later_status": "-",
+ "later_ts": "20231011110054"
+}

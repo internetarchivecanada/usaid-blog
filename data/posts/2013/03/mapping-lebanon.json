@@ -1,0 +1,98 @@
+{
+ "title": "Mapping Lebanon",
+ "design": "later",
+ "author": "Grace Abou-Jaoude Estephan, Assistant Professor, Civil Engineering, Lebanese American University",
+ "author_slug": "lpa-admin",
+ "date": "2013-03-30",
+ "html": "<p><em>This year’s Women’s History Month theme is “Women Inspiring Innovation Through Imagination: Celebrating Women in Science, Technology, Engineering and Mathematics”. In observance, USAID is spotlighting innovative women working in these fields. Below is an interview with Grace Abou-Jaoude Estephan, Assistant Professor in Civil Engineering at the Lebanese American University.</em></p>\n<p><strong>Your work entails putting together a hazard map of Lebanon for earthquake-induced landslides. Why is this work important?</strong></p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Grace Abou-Jaoude Estephan, Assistant Professor in Civil Engineering at the Lebanese American University. Photo credit: Grace Abou-Jaoude</figcaption></figure>\n<p><a href=\"http://www.usaid.gov/lebanon\">Lebanon</a> is a country that is located in a relatively active seismic zone. Its rugged topography makes it vulnerable to earthquake and landslide hazards. Astonishingly, records from 303AD describe the destruction of houses, cities, and monuments. Although Lebanon has not experienced any major earthquake since 1956, the recent discovery of an active thrusting fault close to its coastline has significantly raised its risk of being hit by a high magnitude earthquake. Unfortunately, no effort has been done to assess the impact of a seismic event on the risks of triggering landslide hazards in the country.</p>\n<p>The goal of my project is to produce an earthquake-induced landslide hazard map of Lebanon that clearly shows the critical areas prone to earthquake-induced landslides. The map will be used as a reference for anyone concerned with public safety, urban planning, and disaster management.</p>\n<p><strong>Describe your own career path – how did you first get involved in science? What obstacles did you face along the way?</strong></p>\n<p>Science and math were the main topics that interested me during my school years. There was one particular female math teacher who highly influenced my interest in mathematics through her teaching style and devotion to her mission. I knew I wanted to become a civil engineer help design and construct the amazing structures I’d long admired.</p>\n<p>After receiving my Bachelor’s in Civil Engineering (with distinction) from the American University of Beirut in 2001, I worked at one of the largest consulting companies in Lebanon. I found myself eager to learn more about design, construction, and geology. I pursued my graduate studies in geotechnical engineering at Purdue University in Lafayette, Indiana in 2002, where I obtained an M.S. and Ph.D in Civil Engineering from there in 2003 and 2006, respectively.</p>\n<p>I returned to Lebanon in 2007 and took a faculty position at the Lebanese American University (LAU), in Byblos, where I have been an assistant professor since 2007. Today, I’m a registered member of the Order of Engineers in Lebanon, an associate member of the American Society of Civil Engineering, and a member of the International Society of Soil Mechanics and Geotechnical Engineering.</p>\n<p><strong>Why do you think it is important for women across the world to be involved in science?</strong></p>\n<p>Women across the world have a great potential to excel in science and there are many examples of the contributions females have made to science throughout history. Women have surely faced many obstacles and barriers along the way, but that never discouraged the female achievers from reaching their goals. I believe it is very important to maintain constant support and provide encouragement to female students interested in pursuing careers in science and engineering.</p>\n<p>Cultural expectations and social restrictions on women, combined with outdated stereotypes of women’s roles and abilities, often dissuade girls from considering careers in science, technology, engineering, and mathematics as professional options. Challenges of combining responsibilities for a household and family with a professional career also present a major constraint. Women who keep challenging these long-held stereotypes by holding careers in fields of science and technology are vital to encourage the new generation of female students to be involved in fields of science and engineering.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/03/Grace-Abou-Jaoude-Pic.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     99,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/Grace-Abou-Jaoude-Pic-99x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/Grace-Abou-Jaoude-Pic-240x360.jpg"
+    ],
+    [
+     284,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/Grace-Abou-Jaoude-Pic.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "civil-engineering",
+   "name": "civil engineering"
+  },
+  {
+   "slug": "earthquake",
+   "name": "Earthquake"
+  },
+  {
+   "slug": "landslide",
+   "name": "landslide"
+  },
+  {
+   "slug": "lebanese-american-university",
+   "name": "Lebanese American University"
+  },
+  {
+   "slug": "lebanon",
+   "name": "Lebanon"
+  },
+  {
+   "slug": "mathematics",
+   "name": "Mathematics"
+  },
+  {
+   "slug": "science",
+   "name": "Science"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 611,
+ "key": "/2013/03/mapping-lebanon",
+ "year": "2013",
+ "month": "03",
+ "slug": "mapping-lebanon",
+ "original": "https://blog.usaid.gov/2013/03/mapping-lebanon/",
+ "capture": "20230323011038",
+ "listed": true,
+ "first_good": "20130404065348",
+ "captures": 37,
+ "later_status": "200",
+ "later_ts": "20250113064623"
+}

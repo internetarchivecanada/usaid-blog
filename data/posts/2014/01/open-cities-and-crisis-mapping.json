@@ -1,0 +1,92 @@
+{
+ "title": "Open Cities and Crisis Mapping",
+ "design": "later",
+ "author": "Shadrock Roberts, Principal GIS Analyst, USAID",
+ "author_slug": "lpa-admin",
+ "date": "2014-01-02",
+ "html": "<p>The devastating effects of Typhoon Haiyan—known as Typhoon Yolanda in the Philippines— have sparked a worldwide humanitarian effort that is notable for the work of “digital volunteers” who are finding ways to help contribute to the humanitarian effort online by <a href=\"http://www.theatlantic.com/technology/archive/2013/11/how-online-mapmakers-are-helping-the-red-cross-save-lives-in-the-philippines/281366/\">providing updated, publicly available, maps for responders like the American Red Cross</a> and identify <a href=\"http://blog.standbytaskforce.com/2012/12/06/summary-digital-disaster-response-to-philippine-typhoon/\">social media data that could be used by the UN for rapid situational awareness</a>. One common way volunteers help is by tracing over online satellite imagery to create data about the location and shape of objects such as buildings, roads, and bridges. This data can, in turn, be used to perform different types of analysis such as finding the most efficient route between two points, or assessing infrastructure damage. Throughout the last year, USAID’s GeoCenter has worked closely with humanitarian organizations, universities, student groups, and volunteers <a href=\"http://digitalhumanitarians.com/materials\">to better understand and leverage this public engagement, sometimes called “crisis mapping”, in humanitarian response</a>. Our investment in becoming part of the crisis mapping community is yielding some exciting results, including building capacity for online mapping projects that support the current humanitarian response in the Philippines.</p>\n<p>This past fall, USAID’s GeoCenter, in the Office of Science and Technology, partnered with the World Bank’s Global Facility for Disaster Risk Reduction (GFDRR) to participate in the <a href=\"http://opencitiesproject.com/cities/kathmandu/\">“Open Cities” project in Kathmandu, Nepal</a>. The rapid rate of population growth in Kathmandu, coupled with sub-standard building construction in an active seismic zone, exposes Kathmandu to significant risk for disaster from Earthquakes. The creation of disaster plans and mitigation policies requires geographic data to answer questions like, “Where are the buildings the most susceptible to risk? Where is the greatest concentration of population? Where are the resources that can be used to respond in a disaster?” To provide these data, GFDRR has funded <a href=\"http://kathmandulivinglabs.org/\">Kathmandu Living Labs</a>, a Nepali organization, which is mapping infrastructure, conducting field-surveys, and publishing these data via an open platform, online. The project has already created the first comprehensive map of schools in the Kathmandu valley and provided extensive maps of health facilities. To help with the effort, in November 2013, the <a href=\"http://gwtoday.gwu.edu/students-help-map-nepal%E2%80%99s-kathmandu\">GeoCenter organized a mapping party in collaboration with George Washington University (GWU)</a> in Washington, DC, in which ninety students and faculty spent a Friday evening mapping more than fifteen thousand buildings in Kathmandu. This remote mapping assistance provided by students in the US allows Kathmandu Living Labs to focus more on important field surveys that, when combined with the map data, will provide an open dataset that can be used to model urban areas, analyze infrastructure, and plan for disaster response in the event of an earthquake. The map below highlights the contribution of GWU students: each yellow dot is a data point added during the mapping party to areas that needed to be mapped according to Kathmandu Living Labs.</p>\n<frame-here src=\"https://a.tiles.mapbox.com/v3/villeda.gifbcdjm/mm/zoompan,zoomwheel,share.html?secure=1#12/27.6870/85.3178\"></frame-here>\n<p><strong>Map of OpenStreetMap contributions by GWU students courtesy of <a href=\"http://www.mapbox.com\">Mapbox</a></strong></p>\n<p>The impact of our work with the Open Cities project continues to multiply. For example, the <a href=\"http://www.nset.org.np/nset2012/\">National Society for Earthquake Technology</a> in Nepal has recently determined to share its own information, offering new data that will soon be available for public use on the Open Cities website. Just one week after the mapping party at GWU, Typhon Haiyan struck, and <a href=\"http://www.gwhatchet.com/2013/11/15/online-mapmakers/\">many of the students involved in Open Cities immediately offered their newly minted skills to the Red Cross</a> in an effort to provide rapid geographic data to the Philippines. By working as part of this community, we are finding ways to support innovative solutions that we might not have imagined before. Open geographic data are now becoming a convening point for a wide range of stakeholders and the <a href=\"http://www.usaid.gov/sites/default/files/documents/15396/USAID_OpenCities_schools%20-open-spaces-analysis.pdf\">GeoCenter and USAID’s Office of Foreign Disaster Assistance are evaluating ways to leverage this data for response planning and programmatic decision-making</a> [PDF, 4mb].</p>\n<figure class=\"alignright\"><a href=\"http://www.flickr.com/photos/usaid_images/sets/72157639313523596/\"><img-here n=\"0\"></a><figcaption>Large screen displays show live edits to OpenStreetMap as George Washington University geography students, USAID, and the World Bank map Kathmandu by tracing satellite imagery using online tools for the Open Cities project on November 1, 2013. <a href=\"http://www.flickr.com/photos/usaid_images/sets/72157639313523596/\">View more photos from the event on our Flickr site.</a><br>Credit: Chad Blevins</figcaption></figure>\n<p>Our partnerships with the crisis mapping community and our colleagues in the U.S. Government make this innovation possible: we could not do it on our own. The GWU <a href=\"http://departments.columbian.gwu.edu/geography/\">Department of Geography</a> was a key partner in organizing the Kathmandu mapping party with their students and our colleagues at <a href=\"http://www.mapbox.com\">MapBox</a> provided generous technical support. The faculty at GWU are also creating a curriculum for teaching open-source tools like <a href=\"http://www.openstreetmap.org/#map=8/10.936/124.308&amp;layers=H\">OpenStreetMap</a> that will be available to anyone to replicate the process. The <a href=\"https://hiu.state.gov/Pages/Home.aspx\">Department of State’s Humanitarian Information Unit</a> made valuable high-resolution satellite imagery available in OpenStreetMap for both the Open Cities project and to the entire community of crisis mappers for response to Haiyan. Their <a href=\"https://hiu.state.gov/ittc/ittc.aspx\">“Imagery to the Crowd”</a> allows digital volunteers to trace satellite imagery and create valuable data about roads, buildings, and other physical features that can be used to support humanitarian and development projects.</p>\n<p>Moving forward, USAID and the GeoCenter look forward to being a part of the crisis mapping community. It is clear that many amazing volunteers, entrepreneurs, and students around the world are becoming part of a growing community with important capacity and innovative ideas. Together, we can meet the challenges of the future.</p>\n<p><em>For more information on USAID’s response to Typhoon Haiyan, please visit <a href=\"http://www.usaid.gov/haiyan\">www.usaid.gov/haiyan</a>.</em></p>\n<p>For more information about the Open Cities Project, please visit <a href=\"http://www.opencitiesproject.org\">www.opencitiesproject.org</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/01/OpenCities_mapathon_4_CBlevins-240x180.jpg",
+   "alt": "Large screen displays show live edits to OpenStreetMap as George Washington University geography students, USAID, and the World Bank map Kathmandu by tracing satellite imagery using online tools for the Open Cities project on November 1, 2013. Click to view photo set on Flickr. Credit: Chad Blevins",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/OpenCities_mapathon_4_CBlevins-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/OpenCities_mapathon_4_CBlevins-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/OpenCities_mapathon_4_CBlevins-240x180.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/OpenCities_mapathon_4_CBlevins-460x345.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/OpenCities_mapathon_4_CBlevins-600x450.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/OpenCities_mapathon_4_CBlevins.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [
+  "https://a.tiles.mapbox.com/v3/villeda.gifbcdjm/mm/zoompan,zoomwheel,share.html?secure=1#12/27.6870/85.3178"
+ ],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "geographic-information-systems",
+   "name": "geographic information systems"
+  },
+  {
+   "slug": "gis",
+   "name": "GIS"
+  },
+  {
+   "slug": "nepal",
+   "name": "Nepal"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "typhoon-haiyan",
+   "name": "Typhoon Haiyan"
+  },
+  {
+   "slug": "typhoon-yolanda",
+   "name": "Typhoon Yolanda"
+  }
+ ],
+ "words": 906,
+ "key": "/2014/01/open-cities-and-crisis-mapping",
+ "year": "2014",
+ "month": "01",
+ "slug": "open-cities-and-crisis-mapping",
+ "original": "https://blog.usaid.gov/2014/01/open-cities-and-crisis-mapping/",
+ "capture": "20230510122232",
+ "listed": true,
+ "first_good": "20140316121102",
+ "captures": 39,
+ "later_status": "200",
+ "later_ts": "20230929191647"
+}

@@ -1,0 +1,87 @@
+{
+ "title": "Picture of the Week: Women Increasing Incomes in Guatemala",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-10-20",
+ "html": "<p><img-here n=\"0\">Women preparing vegetables at San Judas packing plant to sell to grocery stores in <a href=\"http://www.usaid.gov/guatemala\">Guatemala</a>. The San Judas company is participating in a USAID Global Development Alliance program with partners Wal-Mart, Mercy Corps, and Fundación AGIL. Photo is from Eduardo Smith/ PrensaLibre 2008.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/10/Women-preparing-vegetables-at-San-Judas-packing-plant-in-Guatemala.Veggies-sold-to-WalMart-food-stores.ESmith.PrensaLibre.2008-1024x768.png",
+   "alt": "Women preparing vegetables at San Judas, Guatemala.",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/Women-preparing-vegetables-at-San-Judas-packing-plant-in-Guatemala.Veggies-sold-to-WalMart-food-stores.ESmith.PrensaLibre.2008-300x224.png"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/Women-preparing-vegetables-at-San-Judas-packing-plant-in-Guatemala.Veggies-sold-to-WalMart-food-stores.ESmith.PrensaLibre.2008-1024x768.png"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "guatemala",
+   "name": "Guatemala"
+  },
+  {
+   "slug": "partnerships",
+   "name": "Partnerships"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 44,
+ "key": "/2010/10/photol-women-increasing-incomes-in-guatemala",
+ "year": "2010",
+ "month": "10",
+ "slug": "photol-women-increasing-incomes-in-guatemala",
+ "original": "https://blog.usaid.gov/2010/10/photol-women-increasing-incomes-in-guatemala/",
+ "capture": "20230324221301",
+ "listed": true,
+ "first_good": "20170102115833",
+ "captures": 19,
+ "later_status": "200",
+ "later_ts": "20231003171357"
+}

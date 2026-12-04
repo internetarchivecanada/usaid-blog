@@ -1,0 +1,82 @@
+{
+ "title": "Administrator’s Note: Welcome to IMPACTblog!",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-05-11",
+ "html": "<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Administrator Shah visits Haitian Earthquake Survivor</figcaption></figure>\n<p>Hi everyone! Thanks for visiting IMPACTblog, USAID’s new blog. We’re excited about this project and I hope you’ll find it interesting. Every day, I’m told of the fantastic projects USAID is working on throughout the world, and I wanted to create a space where we could share those stories with you in an interactive way.</p>\n<p>USAID should seize every chance we get to be more transparent–you may have seen that we <a href=\"http://www.usaid.gov/news-information/speeches/remarks-usaid-administrator-dr-rajiv-shah-town-hall-us-global-leadership\">renewed this commitment just last week</a>. We want to let people know about the work we do…our successes, our failures, and how we learn always to do better. I hope this will be a place where you can get to know the thousands of development entrepreneurs who make up USAID’s talented staff, the work of our partners, and the<br>\n beneficiaries of America’s support around the world.</p>\n<p>I’ll be sharing my thoughts and experiences here as well. I’m traveling to Africa this week, and will be posting updates from my trip.</p>\n<p>I hope you’ll check back with us often and let us know your thoughts. If you aren’t already following us on <a href=\"http://twitter.com/usaid\">Twitter</a> and Facebook, we hope you’ll sign up.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/4300960487_b7f84fa99a_b-300x212.jpg",
+   "alt": "Administrator Shah visits Haitian Earthquake Survivor",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/4300960487_b7f84fa99a_b-300x212.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/4300960487_b7f84fa99a_b.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "climate-change",
+   "name": "climate change"
+  },
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  },
+  {
+   "slug": "transparency",
+   "name": "Transparency"
+  }
+ ],
+ "words": 197,
+ "key": "/2010/05/administrators-note-welcome-to-impactblog",
+ "year": "2010",
+ "month": "05",
+ "slug": "administrators-note-welcome-to-impactblog",
+ "original": "https://blog.usaid.gov/2010/05/administrators-note-welcome-to-impactblog/",
+ "capture": "20230323182143",
+ "listed": true,
+ "first_good": "20110109074148",
+ "captures": 22,
+ "later_status": "-",
+ "later_ts": "20231002125948"
+}

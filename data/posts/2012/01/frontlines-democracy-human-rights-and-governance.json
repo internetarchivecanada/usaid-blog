@@ -1,0 +1,68 @@
+{
+ "title": "FrontLines: Democracy, Human Rights, and Governance",
+ "design": "later",
+ "author": "Angela Rucker, FrontLines",
+ "author_slug": "sgruber",
+ "date": "2012-01-13",
+ "html": "<p><a href=\"http://blog.usaid.gov/2012/01/frontlines-democracy-human-rights-and-governance/newfronlinesheader50th-2/\"><img-here n=\"0\"></a><br>\nRead the latest edition of USAID’s premier publication, <a href=\"http://www.usaid.gov/frontlines\">FrontLines</a>, to learn more about the Agency’s work in democracy, human rights and governance.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/2012/01/frontlines-democracy-human-rights-and-governance/timor-leste_salvador-and-old-stl-printing-press/\"><img-here n=\"1\"></a><figcaption>This Timor-Leste printing press was destroyed in 1999 during violence following a referendum on independence. Today, the artifact remains near the current press at Suara Timor Lorosae – the first independent newspaper in Timor-Leste – to remind people of the importance of a free and independent media. Salvador J. Ximenes Soares, shown here beside the press, is the newspaper’s editor. USAID funded the destroyed press and the one that replaced it. Photo credit: Mauricio Borges, USAID</figcaption></figure>\n<p>Some highlights:</p>\n<ul>\n<li>Last year’s Arab Spring protests are this year’s stepped up <a href=\"http://www.usaid.gov/press/frontlines/fl_jan12/FL_jan12_DRG_ARAB_SPRING.html\">march toward democracy</a> for Egyptian and Tunisian citizens</li>\n<li>Says Youk Chhang, a <a href=\"http://www.usaid.gov/press/frontlines/fl_jan12/FL_jan12_DRG_CAMBODIA.html\">survivor of Cambodia’s genocide</a> under the Khmer Rouge: “[W]e need to make sense of our history before we can heal and move on.”</li>\n<li>Democracy is on the airwaves as the <a href=\"http://www.usaid.gov/press/frontlines/fl_jan12/FL_jan12_DRG_SUDAN_RADIO.html\">Sudan Radio Service</a> provides an independent voice for national and community news in the new nation of South Sudan</li>\n<li>USAID is helping some of the 1 billion people on the planet who have <a href=\"http://www.usaid.gov/press/frontlines/fl_jan12/FL_jan12_DRG_DISABILITIES.html\">disabilities</a> secure the tools they need to lead full and independent lives</li>\n<li><a href=\"http://www.usaid.gov/press/frontlines/fl_jan12/FL_jan12_DRG_PARAGUAY.html\">Progress is taking hold</a> in a post-dictator Paraguay as government and civil society embrace reforms</li>\n</ul>\n<p><a href=\"http://www.usaid.gov/frontlines/subscribe\">Subscribe to FrontLines</a> for an e-mail reminder when the latest issue of FrontLines has been posted online.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/01/NewFronlinesHeader50th.jpg",
+   "alt": "",
+   "srcset": [],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/01/Timor-Leste_Salvador-and-old-STL-printing-press-300x200.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Timor-Leste_Salvador-and-old-STL-printing-press-300x200.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Timor-Leste_Salvador-and-old-STL-printing-press-550x366.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "democracy",
+   "name": "Democracy"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "governance",
+   "name": "Governance"
+  },
+  {
+   "slug": "human-rights",
+   "name": "Human Rights"
+  }
+ ],
+ "words": 230,
+ "key": "/2012/01/frontlines-democracy-human-rights-and-governance",
+ "year": "2012",
+ "month": "01",
+ "slug": "frontlines-democracy-human-rights-and-governance",
+ "original": "https://blog.usaid.gov/2012/01/frontlines-democracy-human-rights-and-governance/",
+ "capture": "20230329170508",
+ "listed": true,
+ "first_good": "20120128221122",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240615032523"
+}

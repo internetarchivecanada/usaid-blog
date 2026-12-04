@@ -1,0 +1,59 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2011-02-15",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/02/Goat-2.jpg\"><img-here n=\"0\"></a><figcaption>Small grants from USAID helped equip about 7,200 people from villages in conflict-affected Northern Pakistan with the tools they needed to re-start their livelihoods, like livestock, seeds, and fertilizers for farmers, and tool kits for plumbers and carpenters, and sewing machines for tailors and seamstresses. Photo Credit: Usman Ghani/USAID</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/02/Goat-2-247x300.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     247,
+     "https://blog.usaid.gov/wp-content/uploads/2011/02/Goat-2-247x300.jpg"
+    ],
+    [
+     845,
+     "https://blog.usaid.gov/wp-content/uploads/2011/02/Goat-2-845x1024.jpg"
+    ],
+    [
+     1806,
+     "https://blog.usaid.gov/wp-content/uploads/2011/02/Goat-2.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/02/Goat-2.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "farmers",
+   "name": "Farmers"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  }
+ ],
+ "words": 49,
+ "key": "/2011/02/picture-of-the-week-11",
+ "year": "2011",
+ "month": "02",
+ "slug": "picture-of-the-week-11",
+ "original": "https://blog.usaid.gov/2011/02/picture-of-the-week-11/",
+ "capture": "20230327162521",
+ "listed": true,
+ "first_good": "20110219034801",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240417082637"
+}

@@ -1,0 +1,67 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-01-19",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/01/sudan-results3.jpg\"><img-here n=\"0\"></a><figcaption>Observers with the Carter Center confer as voting results forms from two locations arrive at the Southern Sudan Referendum Bureau Data Center in Juba January 19, 2011, and a policeman deployed to provide security looks on. USAID is among a community of donors supporting the Carter Center’s independent international observation of the southern Sudan self-determination referendum. Photo: Angela Stephens/USAID</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/sudan-results3-300x199.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/sudan-results3-300x199.jpg"
+    ],
+    [
+     720,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/sudan-results3.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/01/sudan-results3.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "democracy",
+   "name": "Democracy"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  }
+ ],
+ "words": 59,
+ "key": "/2011/01/picture-of-the-week-9",
+ "year": "2011",
+ "month": "01",
+ "slug": "picture-of-the-week-9",
+ "original": "https://blog.usaid.gov/2011/01/picture-of-the-week-9/",
+ "capture": "20230328153241",
+ "listed": true,
+ "first_good": "20110120220519",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240610053302"
+}

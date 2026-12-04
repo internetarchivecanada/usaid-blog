@@ -1,0 +1,51 @@
+{
+ "title": "USAID Administrator’s speech to the AAPI",
+ "design": "later",
+ "author": "Rob Noyes",
+ "author_slug": "rnoyes",
+ "date": "2010-06-28",
+ "html": "<p><a href=\"http://www.usaid.gov/news-information/speeches/remarks-usaid-administrator-dr-rajiv-shah-american-association-physicians\">Check out the transcript</a> of Dr. Rajiv Shah’s speech at the American Association of Physicians of Indian Origin Annual Convention.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "aapi",
+   "name": "AAPI"
+  },
+  {
+   "slug": "india",
+   "name": "India"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  }
+ ],
+ "words": 20,
+ "key": "/2010/06/usaid-administrators-speech-to-the-aapi",
+ "year": "2010",
+ "month": "06",
+ "slug": "usaid-administrators-speech-to-the-aapi",
+ "original": "https://blog.usaid.gov/2010/06/usaid-administrators-speech-to-the-aapi/",
+ "capture": "20230320084745",
+ "listed": true,
+ "first_good": "20100906153056",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20231203000209"
+}

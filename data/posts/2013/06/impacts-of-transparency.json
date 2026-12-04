@@ -1,0 +1,106 @@
+{
+ "title": "The Positive Impacts of Transparency",
+ "design": "later",
+ "author": "Shadrock Roberts, Principal GIS Analyst, Office of Science and Technology, GeoCenter",
+ "author_slug": "lpa-admin",
+ "date": "2013-06-12",
+ "html": "<p>At USAID, we feel fortunate to work on an incredible Mission to achieve results for the poorest  and most vulnerable around the world and to be transparent in the process. We are propelled by the belief that <a href=\"http://www.whitehouse.gov/blog/2012/03/15/effective-aid-transparent-and-accountable-aid\">transparent aid is effective aid</a> and the <a href=\"http://blog.usaid.gov/2013/04/video-of-the-week-delivering-results/\">necessity of delivering “clear, compelling and measurable results</a>.” The importance of making governmental and aid data open is underscored by the <a href=\"http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-\">President’s Executive Order</a> to make open and machine readable the new default for government information.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Shadrock Roberts talks about crowdsourcing in June 2012. Photo credit: USAID</figcaption></figure>\n<p>The GeoCenter, in the Office of Science and Technology, takes this commitment to heart when evaluating projects, such as our collaboration with the Development Credit Authority for the Agency’s <a href=\"http://blog.usaid.gov/2012/06/with-a-little-help-from-the-crowd-usaid-increases-government-transparency/\">first-ever crowdsourcing event to open and map loan guarantee data</a>. Crowdsourcing is a distributed problem-solving process whereby tasks are outsourced to a network of people known as “the crowd.” Without the staff or resources to pinpoint the geographic location of thousands of loan records on our own, we turned to a crowd of volunteers to help. The resulting maps, data, and methodology are available <a href=\"http://www.usaid.gov/results-and-data/progress-data/data/dca\">on the USAID website</a>. While the crowdsourcing event clearly succeeded in creating an open data set and maps about where USAID is promoting economic growth, we wanted to know more. Did we catalyze a public discussion about USAID? Is our data really usable? Does the public really care about accessing our data?</p>\n<p>We’ve recently compared conversations about the event on Twitter to web page visits and <a href=\"http://www.usaid.gov/sites/default/files/documents/15396/USAID_GeoCenter_social_media_impact_brief.pdf\">found that we </a><a href=\"http://www.usaid.gov/sites/default/files/documents/15396/USAID_GeoCenter_social_media_impact_brief.pdf\"><em>did</em></a><a href=\"http://www.usaid.gov/sites/default/files/documents/15396/USAID_GeoCenter_social_media_impact_brief.pdf\"> catalyze discussion and that the public </a><a href=\"http://www.usaid.gov/sites/default/files/documents/15396/USAID_GeoCenter_social_media_impact_brief.pdf\"><em>is</em></a><a href=\"http://www.usaid.gov/sites/default/files/documents/15396/USAID_GeoCenter_social_media_impact_brief.pdf\"> eager to engage with USAID’s data: see our analysis here</a> (PDF). Our web page is in the top 3 percent of the most viewed web pages on the entire <a href=\"http://www.usaid.gov/results-and-data/progress-data/data/dca\">USAID.gov site</a>. On average, our viewers spend almost four times as long viewing our page than any other. Almost 3,500 tweets from 80 countries demonstrate global enthusiasm for open data. The reverberations of this enthusiasm positively impacted the dialogue around aid transparency: <a href=\"http://iatistandard.org/changelog/\">the International Aid Transparency Initiative expanded their data schema to account for loan guarantees</a> and the event was recognized in the <a href=\"http://www.publishwhatyoufund.org/files/PWYF_ONE_US-Aid-Transparency-Report-Card-2012_single-page-web.pdf\">Publish What you Fund’s Aid Transparency Report Card for 2012</a> (PDF).</p>\n<p>These impacts are the results of public participation in USAID’s programs and the public’s desire for open government data. We’re thankful for the outpouring of support that the event received: private companies donated time to develop online tools so volunteers could donate their time to process the data, which is now one of the most popular features of the USAID web site.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/01/crisismappers-240x146.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/crisismappers-150x91.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/crisismappers-240x146.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/crisismappers-460x281.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/crisismappers-600x366.jpg"
+    ],
+    [
+     638,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/crisismappers.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "crowdsourcing",
+   "name": "Crowdsourcing"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "development-credit-authority",
+   "name": "Development Credit Authority"
+  },
+  {
+   "slug": "geocenter",
+   "name": "GeoCenter"
+  },
+  {
+   "slug": "international-aid-transparency-initiative",
+   "name": "International Aid Transparency Initiative"
+  },
+  {
+   "slug": "loan-guarantees",
+   "name": "loan guarantees"
+  },
+  {
+   "slug": "loan-records",
+   "name": "loan records"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "publish-what-you-fund",
+   "name": "Publish What You Fund"
+  },
+  {
+   "slug": "results",
+   "name": "Results"
+  },
+  {
+   "slug": "transparency",
+   "name": "Transparency"
+  }
+ ],
+ "words": 430,
+ "key": "/2013/06/impacts-of-transparency",
+ "year": "2013",
+ "month": "06",
+ "slug": "impacts-of-transparency",
+ "original": "https://blog.usaid.gov/2013/06/impacts-of-transparency/",
+ "capture": "20230324222018",
+ "listed": true,
+ "first_good": "20130625020332",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20231002180320"
+}

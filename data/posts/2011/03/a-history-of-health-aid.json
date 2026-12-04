@@ -1,0 +1,70 @@
+{
+ "title": "A History of Health Aid",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-03-18",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg\"><img-here n=\"0\"></a></p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/03/Chad.jpg\"><img-here n=\"1\"></a><figcaption>Some of the villagers in Dourbali line up at the \"fair\" table, where mobile health team aides dispense medicines.</figcaption></figure>\n<p>In the 1970’s, there was an international effort that sought to provide relief and development assistance to the victims of the savage drought that has brought distress to the Sub-Sahara countries of Africa. The United States, through USAID participated in a Recovery and Rehabilitation program aimed at providing the basis for social and economic development of the area, known as Sahel. AID’s assistance included health and nutrition projects; agriculture and livestock production; water management; transportation and reforestation activities, as well as emergency relief.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "alt": "USAID 50th anniversary banner",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "align": "alignleft"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/03/Chad-237x300.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     237,
+     "https://blog.usaid.gov/wp-content/uploads/2011/03/Chad-237x300.jpg"
+    ],
+    [
+     811,
+     "https://blog.usaid.gov/wp-content/uploads/2011/03/Chad-811x1024.jpg"
+    ],
+    [
+     1571,
+     "https://blog.usaid.gov/wp-content/uploads/2011/03/Chad.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/03/Chad.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "chad",
+   "name": "Chad"
+  },
+  {
+   "slug": "drought",
+   "name": "Drought"
+  }
+ ],
+ "words": 102,
+ "key": "/2011/03/a-history-of-health-aid",
+ "year": "2011",
+ "month": "03",
+ "slug": "a-history-of-health-aid",
+ "original": "https://blog.usaid.gov/2011/03/a-history-of-health-aid/",
+ "capture": "20230530045018",
+ "listed": true,
+ "first_good": "20110320081048",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20231128195126"
+}

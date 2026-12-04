@@ -1,0 +1,72 @@
+{
+ "title": "Picture of the Week: In the Spirit of Election Day",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-11-02",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/11/Iraq-elections.jpg\"><img-here n=\"0\"></a></p>\n<p>Iraqis count votes at the Independent High Electoral Commission (IHEC) headquarters in Baghdad on March 12, 2010, following the country’s second general elections since the U.S.-led invasion in 2003. With assistance from the USAID Elections Support Program, the IHEC successfully administered five major electoral events between 2004 and the March elections in <a href=\"http://www.usaid.gov/iraq\">Iraq</a>. Photo is from Ahmad Al-Rubaye / AFP.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/11/Iraq-elections2-1024x683.jpg",
+   "alt": "Iraq elections",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/11/Iraq-elections2-300x200.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/11/Iraq-elections2-1024x683.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/11/Iraq-elections.jpg",
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "democracy",
+   "name": "Democracy"
+  },
+  {
+   "slug": "elections",
+   "name": "Elections"
+  },
+  {
+   "slug": "governance",
+   "name": "Governance"
+  },
+  {
+   "slug": "iraq",
+   "name": "Iraq"
+  }
+ ],
+ "words": 61,
+ "key": "/2010/11/in-the-spirit-of-election-day",
+ "year": "2010",
+ "month": "11",
+ "slug": "in-the-spirit-of-election-day",
+ "original": "https://blog.usaid.gov/2010/11/in-the-spirit-of-election-day/",
+ "capture": "20230324233256",
+ "listed": true,
+ "first_good": "20101109194004",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240615065018"
+}

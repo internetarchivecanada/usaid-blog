@@ -1,0 +1,71 @@
+{
+ "title": "Pic of the Week: U.S. Congratulates Winner of Charming Plus Pageant",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-12-10",
+ "html": "<p><img-here n=\"0\">U.S. Ambassador to <a href=\"http://www.usaid.gov/vietnam\">Vietnam</a> Michael W. Michalak congratulates Ms. Tran Thi Hue, winner of Charming Plus 2010 — the first pageant for <a href=\"http://www.usaid.gov/what-we-do/global-health/hiv-and-aids\">HIV</a> positive women in Vietnam. Tran Thi Hue, a 27-year-old HIV outreach worker from Ha Nam province, was crowned on November 14.  Photo is from Richard Nyberg/USAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/winner-hiv-1024x765.jpg",
+   "alt": "winner hiv",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/winner-hiv-300x224.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/winner-hiv-1024x765.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "pageant",
+   "name": "pageant"
+  },
+  {
+   "slug": "vietnam",
+   "name": "Vietnam"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 49,
+ "key": "/2010/12/us-congratulates-winner-of-charming-plus",
+ "year": "2010",
+ "month": "12",
+ "slug": "us-congratulates-winner-of-charming-plus",
+ "original": "https://blog.usaid.gov/2010/12/us-congratulates-winner-of-charming-plus/",
+ "capture": "20230131002147",
+ "listed": true,
+ "first_good": "20150919110015",
+ "captures": 21,
+ "later_status": "-",
+ "later_ts": "20231007104335"
+}

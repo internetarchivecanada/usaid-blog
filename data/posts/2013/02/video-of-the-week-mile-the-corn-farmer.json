@@ -1,0 +1,56 @@
+{
+ "title": "Video of the Week: Mile the Corn Farmer",
+ "design": "later",
+ "author": "Kristen Byrne",
+ "author_slug": "kristenb",
+ "date": "2013-02-05",
+ "html": "<video-here kind=\"youtube\" id=\"8y_XJyhyJh8\"></video-here>\n<p>In <a href=\"http://www.usaid.gov/macedonia\">Macedonia</a>, the <a href=\"http://macedonia.usaid.gov/en/sectors/economic/RSMDP.html\">USAID Small Business Expansion Project</a> is working with corn farmers on growing their businesses through increasing corn yields and connecting them with regional dairy industry leaders, who have agreed to buy livestock feed locally. The project is introducing drip irrigation on several demonstration farms as tried and tested methods of increasing production, and is also providing farmers with seeds that will produce a corn/silage ratio that both meets the needs of the dairy industry and maximize the profits of the farmers.</p>\nThe Small Business Expansion Project will use these demonstration farms in its campaign to assist and encourage other corn growers in Macedonia to invest in new technology to double or triple their yields, and by doing so, grow their businesses and create new jobs.\n\nLearn <a href=\"http://macedonia.usaid.gov/en/sectors/economic/RSMDP.html\">more</a> about the Small Business Expansion Project.",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "8y_XJyhyJh8"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "europe-and-eurasia",
+   "name": "Europe and Eurasia"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "macedonia",
+   "name": "Macedonia"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 137,
+ "key": "/2013/02/video-of-the-week-mile-the-corn-farmer",
+ "year": "2013",
+ "month": "02",
+ "slug": "video-of-the-week-mile-the-corn-farmer",
+ "original": "https://blog.usaid.gov/2013/02/video-of-the-week-mile-the-corn-farmer/",
+ "capture": "20230131013311",
+ "listed": true,
+ "first_good": "20130301150754",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240417101454"
+}

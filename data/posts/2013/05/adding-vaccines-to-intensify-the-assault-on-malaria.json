@@ -1,0 +1,142 @@
+{
+ "title": "Adding Vaccines to Intensify the Assault on Malaria",
+ "design": "later",
+ "author": "David C. Kaslow, MD, Director, PATH Malaria Vaccine Initiative",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-09",
+ "html": "<figure class=\"alignright\"><img-here n=\"0\"><figcaption>David Kaslow, MD, serves as Director of the PATH Malaria Vaccine Initiative. Photo credit: David Kaslow</figcaption></figure>\n<p><em>During the month of May, IMPACT will be highlighting USAID’s work in Global Health. From May 1-10, we will be featuring the role that Science, Technology &amp; Innovation plays in <a href=\"https://www.usaid.gov/what-we-do/global-health\">Global Health</a>.</em></p>\n<p>At the turn of the last century, the call to action to bring to bear tools such as insecticide-treated bed nets, malaria rapid diagnostic tests and artemisinin-based combination therapies, was heard. Governments, foundations, non-profit groups, and the commercial sector mobilized to stem the tide against an ancient scourge—the result has been an estimated 274 million malaria cases and 1.1 million deaths averted between 2001 and 2010.</p>\n<p>And yet, the fight against malaria is far from over and new tools will be needed to continue to build on these initial impressive gains.</p>\n<p>Given these gains the World Health Organization (WHO) has undertaken an update of the 2006 Malaria Vaccine Technology Roadmap—a document developed through a consultative process to align the malaria vaccine development community toward common goals. In 2006, the Roadmap set a shorter-term goal—by 2015, develop and license a first-generation <a href=\"https://www.usaid.gov/what-we-do/global-health/malaria\">malaria vaccine</a> that has a protective efficacy of more than 50% against severe disease and death and lasts longer than one year—which is expected not to change. However, the long-term goal will be updated to better reflect the global health community’s desire to eradicate malaria altogether and targets vaccines that interrupt malaria transmission (VIMTs) and that support the elimination/eradication agenda, including transmission-blocking vaccines (TBV). TBVs are designed to break the cycle of transmission, preventing the malaria parasite from passing from humans to mosquitoes. When used in conjunction with other technologies, a transmission-blocking vaccine could help a country push across the threshold from control to elimination and ultimately help achieve global eradication.</p>\n<p>Although there is not an approved malaria vaccine today, several lines of evidence indicate that it is biologically feasible to develop one. A recent update by the WHO of the global malaria vaccine pipeline identified more than two dozen active vaccine candidates in clinical development. This list includes the most clinically advanced candidate, GlaxoSmithKline’s RTS,S, which is in the midst of late-stage Phase 3 trials in Africa. Results to date show that RTS,S cuts cases of malaria in half in toddlers and by one-third in infants, on top of the protection provided by bed nets.</p>\n<p>The final set of data from the Phase 3 efficacy trial is expected in 2014, and will provide decision-makers with important information about RTS,S, including vaccine effect in different malaria endemic settings and the impact of a booster dose. And anticipated modeling outputs will illustrate how the vaccine candidate’s efficacy may translate into public health impact—another important input for decisions about the possible role of RTS,S in the future. Experience from vaccines to combat other diseases, such as rotavirus, has shown that the relationship between vaccine efficacy and public health impact is not always straight forward. Rotavirus vaccine efficacy is higher in <a href=\"https://www.usaid.gov/south-africa\">South Africa</a> than in <a href=\"https://www.usaid.gov/malawi\">Malawi</a> (77 percent versus 49 percent – 60 percent greater in South Africa), but the vaccine’s impact in terms of cases averted is actually 60 percent greater in Malawi.</p>\n<p>Building on the key learnings from RTS,S, and using unique tools, such as the malaria “human challenge model”, revolutionary new ways to accelerate vaccine development are being used to hunt for additional vaccine targets. The US Government, through multiple cross-sector collaborations, is at the center of much of this research. Initial breakthroughs in malaria vaccine science came from the Department of Defense and the National Institutes of Health—often with the support of USAID. And key elements of the global malaria vaccine pipeline are supported by USAID’s Malaria Vaccine Development Program, which, along with the <a href=\"http://www.pmi.gov/\">President’s Malaria Initiative</a>, has been integral to the successes made to date in the fight against malaria. Indeed, it is only through strong partnerships that the overall battle against this disease will be won.</p>\n<p>The international community has made phenomenal progress against malaria, but the gains are fragile. More than 650,000 people still die from malaria each year, almost all of them young African children, and history tells us that when support for control programs wanes, the parasite resurges with a vengeance. Over the years, malaria vaccine development has progressed from a pipe dream to a pipeline, and adding a vaccine to the arsenal is more important than ever to vanquish this parasite. At the turn of the next century, malaria should exist only in the annals of eradicated infectious diseases.</p>\n<p><em>Follow USAID for Global Health (<a href=\"https://twitter.com/USAIDGH\">@USAIDGH</a>) on Twitter and use #GHMatters to join in the conversation.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/Kaslow_David_2009-shirt-107x150.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     107,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Kaslow_David_2009-shirt-107x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Kaslow_David_2009-shirt-240x336.jpg"
+    ],
+    [
+     328,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Kaslow_David_2009-shirt-328x460.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Kaslow_David_2009-shirt-600x840.jpg"
+    ],
+    [
+     1200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Kaslow_David_2009-shirt.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "gh-matters",
+   "name": "GH Matters"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "infectious-disease",
+   "name": "Infectious disease"
+  },
+  {
+   "slug": "malaria",
+   "name": "Malaria"
+  },
+  {
+   "slug": "malaria-nets",
+   "name": "malaria nets"
+  },
+  {
+   "slug": "malaria-transmission",
+   "name": "malaria transmission"
+  },
+  {
+   "slug": "malaria-vaccine-development-program",
+   "name": "Malaria Vaccine Development Program"
+  },
+  {
+   "slug": "malawi",
+   "name": "malawi"
+  },
+  {
+   "slug": "national-institutes-of-health",
+   "name": "National Institutes of Health"
+  },
+  {
+   "slug": "pmi",
+   "name": "PMI"
+  },
+  {
+   "slug": "president",
+   "name": "President"
+  },
+  {
+   "slug": "presidents-malaria-initiative",
+   "name": "President's Malaria Initiative"
+  },
+  {
+   "slug": "south-africa",
+   "name": "South Africa"
+  },
+  {
+   "slug": "transmission-blocking-vaccines",
+   "name": "transmission blocking vaccines"
+  },
+  {
+   "slug": "vaccines",
+   "name": "Vaccines"
+  },
+  {
+   "slug": "who",
+   "name": "WHO"
+  },
+  {
+   "slug": "world-health-organization",
+   "name": "World Health Organization"
+  }
+ ],
+ "words": 774,
+ "key": "/2013/05/adding-vaccines-to-intensify-the-assault-on-malaria",
+ "year": "2013",
+ "month": "05",
+ "slug": "adding-vaccines-to-intensify-the-assault-on-malaria",
+ "original": "https://blog.usaid.gov/2013/05/adding-vaccines-to-intensify-the-assault-on-malaria/",
+ "capture": "20230327204200",
+ "listed": true,
+ "first_good": "20140212111112",
+ "captures": 27,
+ "later_status": "301",
+ "later_ts": "20241218163223"
+}

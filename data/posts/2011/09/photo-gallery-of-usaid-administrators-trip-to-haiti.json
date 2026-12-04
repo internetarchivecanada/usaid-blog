@@ -1,0 +1,41 @@
+{
+ "title": "Photo Gallery of USAID Administrator’s Trip to Haiti",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2011-09-16",
+ "html": "<frame-here src=\"http://www.flickr.com/apps/slideshow/show.swf?v=107931\"></frame-here>\n<p>USAID Administrator Dr. Rajiv Shah traveled to Haiti on Sept. 15, 2011, to discuss USAID’s long-term strategy for helping the nation recover from its devastating January 2010 earthquake.  Check out the photo gallery.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [
+  "http://www.flickr.com/apps/slideshow/show.swf?v=107931"
+ ],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "dr-shah",
+   "name": "Dr. Shah"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  }
+ ],
+ "words": 33,
+ "key": "/2011/09/photo-gallery-of-usaid-administrators-trip-to-haiti",
+ "year": "2011",
+ "month": "09",
+ "slug": "photo-gallery-of-usaid-administrators-trip-to-haiti",
+ "original": "https://blog.usaid.gov/2011/09/photo-gallery-of-usaid-administrators-trip-to-haiti/",
+ "capture": "20230329071111",
+ "listed": true,
+ "first_good": "20111016151445",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20230929202849"
+}

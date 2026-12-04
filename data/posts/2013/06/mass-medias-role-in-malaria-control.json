@@ -1,0 +1,103 @@
+{
+ "title": "Mass Media’s Role in Malaria Control",
+ "design": "later",
+ "author": "Hannah Bowen, Malaria No More",
+ "author_slug": "lpa-admin",
+ "date": "2013-06-05",
+ "html": "<p><em><strong>This originally appeared on the <a href=\"http://www.malarianomore.org/news/blog/over-500k-cameroonians-use-nets-thanks-to-nightwatch\">Malaria No More Blog</a>.</strong></em></p>\n<p>As researchers and policymakers gather in Washington, D.C. this week to evaluate how population-level behavior change communications (BCC) can dramatically improve child survival, Malaria No More is working to keep up the momentum of BCC for malaria control in Africa.</p>\n<figure class=\"alignright\"><a href=\"http://dnwssx4l7gl7s.cloudfront.net/malaria/default/page/-/img/KO-Malaria-Cameroon.jpg\"><img-here n=\"0\"></a><figcaption>Infographic for Knock Out Malaria In Cameroon campaign. Photo credit: Malaria No More</figcaption></figure>\n<p>Though it is hard to measure the impact of our mass media communication campaigns, there is already evidence that they are helping to change the culture of <a href=\"http://www.usaid.gov/what-we-do/global-health/malaria\">malaria control</a> in places like Cameroon. Through a combination of nightly reminders via SMS, radio and television ads, plus a hit song about malaria by the country’s biggest pop stars, the Cameroon campaign produced a 6.6 percentage point increase in nightly mosquito net use among adults and a 12 percentage point increase in net use among their children under 5. That’s over half a million people now sleeping under nets that otherwise wouldn’t have been because of the knowledge, motivation, and/or timely reminder provided by the campaign.</p>\n<p>The NightWatch program – Malaria No More’s model of multimedia, national-scale BCC for malaria – was supported by ExxonMobil and COTCO, and embedded in a national campaign with strong support from the Cameroonian government (Ministry of Health and National Malaria Control Program), health partners UNICEF, Plan International, IRESCO, CHAI, CCAM, ACMS-PSI, Lalela Project and United Against Malaria, and corporate partners such as MTN. NightWatch has also been rolled out within national campaigns in Chad, Senegal, and Tanzania.</p>\n<p><strong>Findings</strong></p>\n<p>The results of a program evaluation were published earlier this year in the peer-reviewed Malaria Journal. The evaluation was based on national survey results from 2011 and 2012, and estimated the impact of NightWatch malaria communications that were part of Cameroon’s national K.O. Palu campaign. Using a propensity score matching model, the analysis estimated that among Cameroonians with at least one net at  home, exposure to NightWatch was associated with a 6.6 percentage point increase in last-night net use among adults (65.7% vs 59.1%) and a 12.0 percentage point increase in last-night net use among their children under five (79.6% vs 67.6%).</p>\n<p>The program cost less than $0.16 per adult reached, and less than $1.62 per additional person protected by a net. The results suggest a strong role for mass media communication interventions in support of investments in malaria control commodities such as LLINs.</p>\n<p>To read the study in full, click <a href=\"http://www.malariajournal.com/content/12/1/36\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/06/malaria_infographic-240x197.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/malaria_infographic-150x123.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/malaria_infographic-240x197.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/malaria_infographic-460x379.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/malaria_infographic-600x494.jpg"
+    ],
+    [
+     1201,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/malaria_infographic.jpg"
+    ]
+   ],
+   "full": "http://dnwssx4l7gl7s.cloudfront.net/malaria/default/page/-/img/KO-Malaria-Cameroon.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "behavior-change-communications",
+   "name": "behavior change communications"
+  },
+  {
+   "slug": "cameroon",
+   "name": "Cameroon"
+  },
+  {
+   "slug": "child-survival",
+   "name": "Child survival"
+  },
+  {
+   "slug": "communications",
+   "name": "Communications"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "malaria",
+   "name": "Malaria"
+  },
+  {
+   "slug": "malaria-no-more",
+   "name": "Malaria No More"
+  },
+  {
+   "slug": "mass-media",
+   "name": "mass media"
+  },
+  {
+   "slug": "mosquito",
+   "name": "mosquito"
+  },
+  {
+   "slug": "mosquito-net",
+   "name": "mosquito net"
+  }
+ ],
+ "words": 408,
+ "key": "/2013/06/mass-medias-role-in-malaria-control",
+ "year": "2013",
+ "month": "06",
+ "slug": "mass-medias-role-in-malaria-control",
+ "original": "https://blog.usaid.gov/2013/06/mass-medias-role-in-malaria-control/",
+ "capture": "20230609015335",
+ "listed": true,
+ "first_good": "20130927234221",
+ "captures": 32,
+ "later_status": "200",
+ "later_ts": "20240527102322"
+}

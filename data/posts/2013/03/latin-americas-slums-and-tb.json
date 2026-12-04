@@ -1,0 +1,86 @@
+{
+ "title": "Latin America’s Slums and TB",
+ "design": "later",
+ "author": "Natalia Machuca, Infectious Disease Advisor for Latin America and the Caribbean",
+ "author_slug": "lpa-admin",
+ "date": "2013-03-24",
+ "html": "<p>In the slums of <a href=\"http://www.usaid.gov/where-we-work/latin-american-and-caribbean\">Latin America</a>, 117 million people live in poverty. The region’s megacities, including Mexico City, Sao Paulo, Bogota, Rio de Janeiro, and Lima, generate over-crowded living conditions without access to clean water or electricity, poor nutritional status, and often lack of basic health services.  These marginalized populations are made up of the poor, the homeless, and vulnerable indigenous groups that have migrated to the city in search of a better life; they are the urban poor of Latin America.</p>\n<p>The combination of these social determinants generates a breeding ground for <a href=\"http://www.usaid.gov/what-we-do/global-health/tuberculosis\">tuberculosis</a> (TB).</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>A woman and child receive TB treatment. Photo credit: USAID</figcaption></figure>\n<p>Around the world, tuberculosis rates are often high in urban areas and in the Americas it is no exception. Twenty-five percent of Peru’s urban poor live in Lima-Callao, which reports 60% of the tuberculosis cases for the entire country and 85% of drug-resistant tuberculosis cases which is difficult and costly to treat.</p>\n<p>As populations continue to explode throughout the region, health conditions will continue to worsen if they are not addressed, particularly in slums.  In 2011, 30,000 people died of tuberculosis in the Americas and there were 268,000 new reported cases. Worldwide, 1.4 million lost their fight against the disease. Tuberculosis, once thought an old disease, is the new emerging problem for the most vulnerable.</p>\n<p>Tuberculosis has been used as a prime example of a “social disease” because it finds its nest among the poor and marginalized. The control of tuberculosis in cities requires social, economic, and environmental interventions to improve living conditions and increase access to health services. USAID has funded the Pan American Health Organization (PAHO) to tackle this concentrated epidemic in key cities across the Americas.</p>\n<p>PAHO currently works with municipalities in Sao Paulo, Brazil; Bogota, Colombia; and Lima, Peru to improve their tuberculosis programs that service the urban poor. The successes from these cities will be shared with Mexico City, Guayaquil, and other megacities in Latin America and around the world.</p>\n<p>As urbanization rates continue to increase, so are the chances of tuberculosis among the urban poor. Tuberculosis is contagious but also curable; acting now while the epidemic is concentrated will help avoid astronomical costs for treatment and keep the region healthy.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/03/tb2013_carousel_316-460x268.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/tb2013_carousel_316-150x87.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/tb2013_carousel_316-240x140.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/tb2013_carousel_316-460x268.jpg"
+    ],
+    [
+     534,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/tb2013_carousel_316.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "latin-america",
+   "name": "Latin America"
+  },
+  {
+   "slug": "slums",
+   "name": "slums"
+  },
+  {
+   "slug": "tb",
+   "name": "TB"
+  },
+  {
+   "slug": "tuberculosis",
+   "name": "Tuberculosis"
+  },
+  {
+   "slug": "world-tuberculosis-day",
+   "name": "World Tuberculosis Day"
+  }
+ ],
+ "words": 372,
+ "key": "/2013/03/latin-americas-slums-and-tb",
+ "year": "2013",
+ "month": "03",
+ "slug": "latin-americas-slums-and-tb",
+ "original": "https://blog.usaid.gov/2013/03/latin-americas-slums-and-tb/",
+ "capture": "20230609020633",
+ "listed": true,
+ "first_good": "20130425050505",
+ "captures": 36,
+ "later_status": "200",
+ "later_ts": "20240228203101"
+}

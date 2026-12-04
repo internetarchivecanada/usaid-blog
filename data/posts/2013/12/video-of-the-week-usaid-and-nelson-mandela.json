@@ -1,0 +1,88 @@
+{
+ "title": "Video of the Week: USAID and Nelson Mandela",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-12-10",
+ "html": "<video-here kind=\"youtube\" id=\"1cimcaNwKj0\"></video-here>\n<p>This is a video of Nelson Mandela announcing a partnership with USAID on the AIDS Response Partnership in Durban, 2000. We continue to <a href=\"http://www.usaid.gov/news-information/press-releases/dec-6-2013-statement-administrator-death-nelson-mandela\">join with the world</a> as it mourns the loss of Nelson Mandela.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "1cimcaNwKj0"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "aids",
+   "name": "AIDS"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  },
+  {
+   "slug": "nelson-mandela",
+   "name": "Nelson Mandela"
+  },
+  {
+   "slug": "south-africa",
+   "name": "South Africa"
+  },
+  {
+   "slug": "video",
+   "name": "Video"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 35,
+ "key": "/2013/12/video-of-the-week-usaid-and-nelson-mandela",
+ "year": "2013",
+ "month": "12",
+ "slug": "video-of-the-week-usaid-and-nelson-mandela",
+ "original": "https://blog.usaid.gov/2013/12/video-of-the-week-usaid-and-nelson-mandela/",
+ "capture": "20230325041124",
+ "listed": true,
+ "first_good": "20131217043647",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20241211205922"
+}

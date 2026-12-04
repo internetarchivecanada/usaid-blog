@@ -1,0 +1,78 @@
+{
+ "title": "Human-Centered Design and the Last Mile",
+ "design": "later",
+ "author": "Robert Fabricant, David Milestone, and Claire Qureshi",
+ "author_slug": "sgruber",
+ "date": "2014-03-05",
+ "html": "<p><em>This is an excerpt from a blog post that originally appeared on <a href=\"http://www.ssireview.org/blog/entry/human_centered_design_and_the_last_mile\">Stanford Social Innovation Review</a>.</em></p>\n<figure><img-here n=\"0\"><figcaption>Community health workers demonstrate a storage and inventory management system for commodities, diagnostic tools, and medicines. <br><em>Image courtesy of frog design</em></figcaption></figure>\n<p>Despite many challenges, Uganda’s village health teams deliver care to some of the nearly 85 percent of Ugandans who live in remote, hard-to-reach corners of the country, or the “last mile.” During some months, these committed volunteers know that they will have the medicines necessary to treat children dying of pneumonia, malaria, and diarrhea. But during others, the teams are less sure. They’ve also come to expect inconsistent supervision and training.</p>\n<p>The situation in <a href=\"http://www.usaid.gov/uganda\">Uganda</a> is not unique—community health worker (CHW) programs throughout the world struggle from limited resources and sub-optimal design, often devolving from a national strategy into a patchwork of nonprofit programs and activity.</p>\n<p>Why is this? The global health community understands that these same programs are important for reaching <a href=\"http://www.usaid.gov/unga/mdg-countdown-2013/mdg-4\">Millennium Development Goal 4 (MDG 4)</a>—to reduce mortality among children under five from the current level of 6.6 million deaths per year to 4.3 million by the end of 2015. Yet many perceive CHWs as inadequate replacements for trained health professionals such as doctors and nurses.</p>\n<p>We can flip this logic on its head and take a new approach by placing these workers at the center of our design strategies, recognizing that they provide a vital link between communities and the health system. We need a holistic framework that motivates and empowers them.</p>\n<p>At the core of this framework, we would need <a href=\"http://www.mchip.net/node/39\">integrated community case management</a> (iCCM), which offers a systematic approach to delivering and expanding access to life-saving medicines. CHWs form the backbone of this approach; they can ensure that sick and vulnerable populations are correctly diagnosed and treated. If fully funded and implemented, it is estimated that iCCM delivered through CHWs could save up to 250,000 lives by the end of 2015. Accomplishing this would require a few important tools:</p>\n<ol>\n<li>Increased access to commodities, diagnostic tools, and medicines. Specifically, this would need to include malaria rapid diagnostic tests and respiratory timers for pneumonia, artemisinin-based combination therapies to treat malaria, antibiotics such as amoxicillin dispersible tablets for pneumonia, and ORS/Zinc to treat diarrhea.</li>\n<li>A solid community-based service delivery platform. The platform would have front-line CHWs at the center, with the necessary systems support for them to function effectively and efficiently. Support would include training and deployment (including retention and incentives), an effective supply chain that reaches the most peripheral levels, supportive supervision, and monitoring to maintain quality and skills.</li>\n</ol>\n<p>With this in mind, in 2012, UNICEF, MDG Health Alliance, and Save the Children reached out to several other partner organizations, including USAID, with the goal of developing a holistic CHW system that could:</p>\n<ul>\n<li>Serve as an assessment tool for existing country-level CHW programs</li>\n<li>Outline a menu of best practices and innovations from across the globe while encouraging idea-sharing</li>\n<li>Empower, recognize, and motivate CHW programs to serve as platforms for programs beyond iCCM—including newborn and maternal health programs</li>\n</ul>\n<p>The team partnered with the innovation consulting firm frog design, which engaged more than 60 organizations—including global health experts, private sector corporations, and program implementers across Africa and Asia—and led the team through sessions and immersion exercises in Uganda and Senegal over 12 weeks…</p>\n<p>To continue, please see the full blog post at <a href=\"http://www.ssireview.org/blog/entry/human_centered_design_and_the_last_mile\">Stanford Social Innovation Review. </a></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/03/chw_frog_design-460x306.jpg",
+   "alt": "Community health workers demonstrate a storage and inventory management system for commodities, diagnostic tools, and medicines. (Image courtesy of frog design</em>",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/chw_frog_design-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/chw_frog_design-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/chw_frog_design-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/chw_frog_design-600x400.jpg"
+    ],
+    [
+     640,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/chw_frog_design.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "community-health-workers",
+   "name": "Community Health Workers"
+  },
+  {
+   "slug": "mdgs",
+   "name": "MDGs"
+  },
+  {
+   "slug": "millennium-development-goals",
+   "name": "Millennium Development Goals"
+  },
+  {
+   "slug": "uganda",
+   "name": "Uganda"
+  }
+ ],
+ "words": 566,
+ "key": "/2014/03/human-centered-design-and-the-last-mile",
+ "year": "2014",
+ "month": "03",
+ "slug": "human-centered-design-and-the-last-mile",
+ "original": "https://blog.usaid.gov/2014/03/human-centered-design-and-the-last-mile/",
+ "capture": "20230402064645",
+ "listed": true,
+ "first_good": "20140311032750",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240611071138"
+}

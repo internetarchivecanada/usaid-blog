@@ -1,0 +1,54 @@
+{
+ "title": "Doing More for Development through Inclusivity",
+ "design": "later",
+ "author": "Shadrock Roberts, GIS Senior Analyst, USAID GeoCenter",
+ "author_slug": "sgruber",
+ "date": "2012-06-01",
+ "html": "<p><a href=\"http://blog.usaid.gov/2012/06/doing-more-for-development-through-inclusivity/crowdsource_partner_banner_horiz_180dpi/\"><img-here n=\"0\"></a></p>\n<p>This weekend, volunteers will virtually collaborate with USAID staff during the Agency’s first crowdsourcing effort. Volunteers will work online to review Agency data on specific USAID economic growth activities, and help code that data with geographic information to help the Agency map its impact. This type of public engagement builds upon new developments at the cross section of new technology and efforts to make aid data more transparent.</p>\n<p>These new developments appeared during the 2010 Haiti where volunteer technical communities (VTC) that were empowered by <a href=\"http://en.wikipedia.org/wiki/Web_2.0\">Web 2.0</a> technologies to engage with the response effort. The World Bank noted that these VTC <a href=\"http://www.gfdrr.org/gfdrr/volunteer-technology-communities-open-development\">present a “fundamental shift” for disaster intervention that holds “great promise.”</a>  Though the UN Foundation found that the international humanitarian system was <a href=\"http://www.unfoundation.org/what-we-do/legacy-of-impact/technology/disaster-report.html\">not prepared to handle a “firehose” of data from new sources</a>, over the last two years, the information landscape has continued to evolve. The humanitarian and development sector has identified innovative ways to incorporate new data and methods into well-established work flows. VTC’s, for their part, have continued to refine their tools, their methods, and collaborate with humanitarian and development agencies to take full advantage of a wide range of data. By working together, they are creating new approaches to some of the most daunting challenges.</p>\n<p>It is in this spirit that USAID is partnering with two volunteer technical communities for the Agency’s first crowdsourcing project: the <a href=\"http://blog.standbytaskforce.com/sbtf-usaid-partnership-on-poverty-alleviation-and-smarter-development/\">Standby Task Force</a>  and <a href=\"http://giscorps.org/index.php\">GISCorps</a>, winner of a 2012 President’s Volunteer Service Award. Both groups are composed of exceptionally motivated and highly skilled people from all walks of life, including: students, geographers, development and humanitarian professionals, transparency advocates, and data-hounds.</p>\n<p>Starting <strong>Friday June 1<sup>st</sup> at noon</strong> volunteers and the public will mine data with partial or non-standard geographic information to correctly identify the appropriate location for each record. This will enable us to map and share our data. Aside from the substantive value of the data, this pilot is an example of how large development agencies can utilize crowdsourcing to open data and become more transparent.  By enhancing the ways we engage with the interested public, we are suddenly able to do more and do more better.</p>\n<p>Once our work is completed, all maps and data will be released publicly. We will also publish a case study documenting the project for interested federal agencies, humanitarian, and development organizations.  We hope that by becoming more transparent in our work we will gain feedback and ideas on how to do things in new ways.</p>\n<p>Join the crowd by signing up at <a href=\"http://tinyurl.com/USAIDCrowdSource\">http://tinyurl.com/USAIDCrowdSource</a>. For live updates, follow <a href=\"http://twitter.com/#!/usaid_credit\">@USAID_Credit</a> on Twitter.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/06/Crowdsource_partner_banner_horiz_180dpi-550x195.png",
+   "alt": "Crowdsource Partners: USAID, Data.gov, TF, GISC RPS/URISA",
+   "srcset": [],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "crowdsourcing",
+   "name": "Crowdsourcing"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "digital-engagement",
+   "name": "Digital Engagement"
+  },
+  {
+   "slug": "gis",
+   "name": "GIS"
+  }
+ ],
+ "words": 431,
+ "key": "/2012/06/doing-more-for-development-through-inclusivity",
+ "year": "2012",
+ "month": "06",
+ "slug": "doing-more-for-development-through-inclusivity",
+ "original": "https://blog.usaid.gov/2012/06/doing-more-for-development-through-inclusivity/",
+ "capture": "20230329171709",
+ "listed": true,
+ "first_good": "20120604021028",
+ "captures": 33,
+ "later_status": "403",
+ "later_ts": "20241215173645"
+}

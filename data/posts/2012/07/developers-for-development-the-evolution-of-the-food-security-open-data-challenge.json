@@ -1,0 +1,89 @@
+{
+ "title": "Developers for Development: The Evolution of the Food Security Open Data Challenge",
+ "design": "later",
+ "author": "Kat Townsend, Special Assistant for Engagement, Innovation & Development Alliances",
+ "author_slug": "sgruber",
+ "date": "2012-07-22",
+ "html": "<p>Geeks, Coders, Hackers, Developers, Computer Scientists, Technologists- whichever term you choose, people with technical acumen have proven to be some of the most prolific volunteers for social good.  It is not hyperbole to state that on any given weekend, in nearly every major city around the world, volunteers can be found gathering together to create products that benefit education, security, economic, and other social interests. Participants cobble together the vision, team, the code, and the experts over 48 hours, and present themselves for judging by Sunday evening.  These gatherings are dubbed “hackathons,” “codeathons” or “codesprints” and they have found success: out of the <a href=\"http://techcrunch.com/events/disrupt-sf-2012/\">Disrupt Hackathon</a>, which is hosted by <a href=\"http://www.techcrunch.com/\">TechCrunch</a> and connects developers and entrepreneurs, the <a href=\"http://www.docracy.com/\">Docracy</a> team formed to make legal and business documents more free and accessible, and went on to raise $650,000 over the next year to expand its operations.  <a href=\"http://startupweekend.org/\">StartupWeekend</a>, a hackathon targeting entrepreneurs, claims hundreds of new startups including <a href=\"http://www.reddit.com/\">Reddit</a>, a widely popular user-generated news aggregator.  In 2010, the State Department and <a href=\"http://www.ihub.co.ke/pages/home.php\">iHub</a> launched the <a href=\"http://apps4africa.org/\">Apps4Africa</a> challenge  to connect local developers and global mentors to local NGOs to learn and solve local problems.  The winner, <a href=\"http://www.icow.co.ke/\">iCow,</a>  is a successful mobile-phone application that tracks cows’ hormone cycles to inform better breeding, milk production, and nutrition information to Kenyan dairy farmers.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/2012/07/developers-for-development-the-evolution-of-the-food-security-open-data-challenge/india-economy-agriculture/\"><img-here n=\"0\"></a><figcaption>Indian woman arranges a display of grains and seeds at Millet Fest 2012, in Hyderabad on March 24, 2012. The three day event aims to promote use and increase knowledge of the nutritional benefits of millet seeds when used as part of a daily diet. Photo Credit: AFP</figcaption></figure>\n<p>If you’re not familiar with the hackathon model, you’re not alone.  Government engagement with the tech community, though expanding, is limited.  And though hackathons bring together widely diverse communities to contribute their time and expertise to solve problems, they are not a flawless solution.  Rare is the startup that can convene and be commercially viable in 48 hours.  To increase the impact of the products of these hackathons, and ensure that those volunteering their time are doing so wisely, we have to improve on the existing model.</p>\n<p>Enter White House <a href=\"http://www.whitehouse.gov/the-press-office/2012/03/09/white-house-announces-new-chief-technology-officer\">Chief Technology Officer Todd Park</a>, and his bold concept for public sector improvement of the hackathon model to connect developers directly to the people who will ultimately use their product, and to incubate solutions to be attractive to investors.  Under his model, weekend sessions are stretched across at least ninety days and buttress the hackathon with brainstorming and planning session weeks prior and an incubation period of the successful products for weeks following.  He outlines this model as an endeavor of the White House’s “<a href=\"http://www.whitehouse.gov/innovationfellows/opendata\">Open Data Initiative”</a> and, following on the successful implementation at HHS, has taken it to various other agencies including the Department of Energy, Department of Veterans Affairs, Department of Education, and USAID. Through his leadership, each agency has taken up the mantle of instituting their own open data initiatives.</p>\n<p>USAID is  building its first data initiative around food security, and I encourage anyone who is curious to get involved.  All backgrounds and interests are welcome; participants need not be an expert in food security nor in software, a willingness to contribute to the efforts of innovative solutions and commercially viable products is all that’s required.  Writers, designers, networkers, and creative thinkers from all walks are welcome.  As access to information increases globally, so does the potential for innovation and great ideas to be borne and fomented across borders.  USAID is convening a global community to engage more directly with those who are willing to volunteer their time and expertise to the cause of development, and who want to work together to “hack” new and creative solutions to long-standing development priorities.  Just yesterday, Secretary Clinton observed “Data not only measures progress, it inspires it.” At USAID we want to build and support the platform for those who are inspired to create and sustain lasting progress.</p>\n<p><em>For more information and to participate, visit agrilinks.org/openagdata and contact OpenAgData@USAID.Gov</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/08/000_Del6106881-240x153.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "hackathon",
+   "name": "hackathon"
+  },
+  {
+   "slug": "icow",
+   "name": "iCow"
+  },
+  {
+   "slug": "open-data-initiative",
+   "name": "Open Data Initiative"
+  },
+  {
+   "slug": "open-government",
+   "name": "Open Government"
+  },
+  {
+   "slug": "secretary-clinton",
+   "name": "Secretary Clinton"
+  },
+  {
+   "slug": "todd-park",
+   "name": "Todd Park"
+  },
+  {
+   "slug": "white-house",
+   "name": "White House"
+  }
+ ],
+ "words": 666,
+ "key": "/2012/07/developers-for-development-the-evolution-of-the-food-security-open-data-challenge",
+ "year": "2012",
+ "month": "07",
+ "slug": "developers-for-development-the-evolution-of-the-food-security-open-data-challenge",
+ "original": "https://blog.usaid.gov/2012/07/developers-for-development-the-evolution-of-the-food-security-open-data-challenge/",
+ "capture": "20230323022100",
+ "listed": true,
+ "first_good": "20120724074151",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20241230000137"
+}

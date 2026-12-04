@@ -1,0 +1,106 @@
+{
+ "title": "Resilience: Safety Net for Reducing Hunger and Malnutrition",
+ "design": "later",
+ "author": "David Beckmann, President, Bread for the World",
+ "author_slug": "sgruber",
+ "date": "2012-12-04",
+ "html": "<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/2012/12/resilience-safety-net-for-reducing-hunger-and-malnutrition/david-beckmann-2010/\"><img-here n=\"0\"></a><figcaption>David Beckmann is President of Bread for the World. Photo Credit: Bread for the World</figcaption></figure>\n<p>Over the last month, we have watched communities along the New York and New Jersey coastline begin to rebuild from the devastating impact of Hurricane Sandy. It is a reminder that we are all vulnerable to natural disasters that can happen at any time. How communities survive and recover from these shocks depends very much on their <a href=\"http://www.usaid.gov/resilience\">resilience</a> – their ability to cope and their systems for preparing, responding and rebuilding. In the United States, these systems are already in place and, for the most part, function well. This is not the case in many low-income countries.</p>\n<p>Year after year, we see poor communities in developing countries deal with the effects of floods and droughts. Many of these weather-related problems are predictable, and so is the recurring “hunger season”—the period before the main harvest is ready—in parts of <a href=\"http://www.usaid.gov/where-we-work/africa\">sub-Saharan Africa</a>. All of these cause a great deal of suffering, including severe malnutrition which threatens the lives of the most vulnerable. In fragile states, vulnerability to shocks is even higher. Each year, humanitarian agencies mobilize relief efforts to save lives. Once the crisis is over, we go back to business as usual.</p>\n<p>It shouldn’t be this way. People in the affected communities know all too well that every year the rainy season or monsoon cuts off their contact with nearby towns, or that every year the dry season leaves many families without access to enough food. With the right support, countries and local communities can build systems and develop responses that help people get through these difficult seasons. This way, they are not stuck in the powerless position of hoping, year after year, that emergency assistance will arrive in time.</p>\n<p>In 2007 and 2008, many millions of poor people suffered because of a dramatic rise in global food prices, particularly for basic grains such as rice and wheat. They had no control over the causes of the price hikes, and they had very few coping mechanisms. Poor families spend a large percentage of their income on food, so when prices soared, they had to cut back on more nutritious foods, eat fewer meals, and go without other basic needs such as health care. The World Bank estimated that the food price crisis pushed more than 100 million people deeper into poverty.</p>\n<p>The crisis served as a wake-up call — it risked reversing the tremendous progress the world had made in reducing extreme poverty and hunger. In fact, according to the <a href=\"http://www.fao.org/publications/sofi/en/\">U.N. Food and Agriculture Organization</a> (FAO), progress against hunger stalled due to high and volatile food prices.</p>\n<p>As a result, there has been a greater focus on the concept of resilience since 2008. It is very important that USAID now has its first <a href=\"http://www.usaid.gov/news-information/press-releases/usaid-launches-policy-and-program-guidance-building-resilience-0\">policy and program guidance</a> (PDF) on building resilience. Through <a href=\"http://www.feedthefuture.gov/\">Feed the Future</a> and <a href=\"http://www.usaid.gov/who-we-are/organization/bureaus/bureau-democracy-conflict-and-humanitarian-assistance/office-food\">Food for Peace</a>, USAID has already acted on important components of such an undertaking, with the focus on reducing malnutrition in the 1,000 days between pregnancy and age 2 and helping smallholder farmers improve their livelihoods and diversify diets in their families and communities. Social safety nets are also essential. With dramatic weather events and food price volatility only likely to continue and intensify due to climate change, the need to build resilience has never been greater.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/12/David-Beckmann-2010-240x241.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/David-Beckmann-2010-150x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/David-Beckmann-2010-240x241.jpg"
+    ],
+    [
+     456,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/David-Beckmann-2010-456x460.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/David-Beckmann-2010-600x604.jpg"
+    ],
+    [
+     1200,
+     "https://blog.usaid.gov/wp-content/uploads/2012/12/David-Beckmann-2010.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bread-for-the-world",
+   "name": "Bread for the World"
+  },
+  {
+   "slug": "david-beckmann",
+   "name": "David Beckmann"
+  },
+  {
+   "slug": "fao",
+   "name": "FAO"
+  },
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  },
+  {
+   "slug": "food-for-peace",
+   "name": "Food for Peace"
+  },
+  {
+   "slug": "hunger",
+   "name": "Hunger"
+  },
+  {
+   "slug": "hunger-games",
+   "name": "Hunger Games"
+  },
+  {
+   "slug": "poverty",
+   "name": "Poverty"
+  },
+  {
+   "slug": "resilience",
+   "name": "Resilience"
+  },
+  {
+   "slug": "resilience-policy",
+   "name": "Resilience Policy"
+  }
+ ],
+ "words": 559,
+ "key": "/2012/12/resilience-safety-net-for-reducing-hunger-and-malnutrition",
+ "year": "2012",
+ "month": "12",
+ "slug": "resilience-safety-net-for-reducing-hunger-and-malnutrition",
+ "original": "https://blog.usaid.gov/2012/12/resilience-safety-net-for-reducing-hunger-and-malnutrition/",
+ "capture": "20230609004041",
+ "listed": true,
+ "first_good": "20121212004925",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20250114095434"
+}

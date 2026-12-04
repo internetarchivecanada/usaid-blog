@@ -1,0 +1,64 @@
+{
+ "title": "USAID’s Frontlines – October 2010",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-11-02",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/11/Frontlines.jpg\"><img-here n=\"0\"></a><br>\nRead the latest edition of USAID’s premier publication, <a href=\"http://www.usaid.gov/news-information/frontlines\">FrontLines</a> for these stories:</p>\n<p>President Barack Obama calls international developmenta moral imperative and a key element in U.S. national security policy during a landmark United Nations speech</p>\n<p>Tech innovators and grown-up science fair fans test drive innovative devices on the fast track to production and deployment in poor countries struggling with development challenges</p>\n<p>After 60 years in <a href=\"http://www.usaid.gov/press/frontlines/fl_oct10/p07_aid101011.html\">Indonesia,</a> USAID looks back at its successes and ahead to what is shaping up as a precedent-setting relationship between country and mission</p>\n<p>Talk of <a href=\"http://www.usaid.gov/press/frontlines/fl_oct10/p16_microfinance101022.html\">microfinance </a>and opening small businesses replaces talk of entrenched fighting in Iraq’s once notorious Falluja</p>\n<p>A product that measures the size of a mothball is having an outsized impact on <a href=\"http://www.usaid.gov/press/frontlines/fl_oct10/p12_fertilizer101017.html\">Bangladeshi rice farms</a> – and the incomes of the rice farmers</p>\n<p>Read these stories and more in the new issue of <a href=\"http://www.usaid.gov/news-information/frontlines\">FrontLines</a>. If you would like to automatically receive FrontLines every month, you can subscribe <a href=\"http://www.usaid.gov/frontlines/subscribe/\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/11/Frontlines-300x101.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/11/Frontlines-300x101.jpg"
+    ],
+    [
+     853,
+     "https://blog.usaid.gov/wp-content/uploads/2010/11/Frontlines.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/11/Frontlines.jpg",
+   "align": "alignleft"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "frontlines-2",
+   "name": "FrontLines"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bangladesh",
+   "name": "Bangladesh"
+  },
+  {
+   "slug": "indonesia",
+   "name": "Indonesia"
+  },
+  {
+   "slug": "microfinance",
+   "name": "Microfinance"
+  }
+ ],
+ "words": 157,
+ "key": "/2010/11/usaid’s-frontlines-–-october-2010",
+ "year": "2010",
+ "month": "11",
+ "slug": "usaid’s-frontlines-–-october-2010",
+ "original": "https://blog.usaid.gov/2010/11/usaid%E2%80%99s-frontlines-%E2%80%93-october-2010/",
+ "capture": "20230328142006",
+ "listed": true,
+ "first_good": "20101109194033",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240610112146"
+}

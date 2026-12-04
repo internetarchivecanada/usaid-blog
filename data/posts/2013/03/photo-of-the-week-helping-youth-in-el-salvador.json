@@ -1,0 +1,86 @@
+{
+ "title": "Photo of the Week: Helping Youth in El Salvador",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-03-12",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2013/03/photo-of-the-week-helping-youth-in-el-salvador/san-martin-2_sm-2/\"><img-here n=\"0\"></a><figcaption>Assistant Administrator for Latin America and the Caribbean Mark Feierstein with youth in El Salvador. Photo Credit: Juan Quintero, U.S. Embassy Public Affairs </figcaption></figure>\n<p>USAID Assistant Administrator for Latin America and the Caribbean Mark Feierstein joins youth from San Martin in sports activities organized in their municipalities as part of their crime prevention projects. <a href=\"http://www.usaid.gov/elsalvador\">USAID/El Salvador</a> recently launched a $42 million public-private alliance called “SolucionES” (“Solutions”) to help local governments and citizens to prevent crime at the municipal level.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/03/San-Martin-2_sm-2-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/San-Martin-2_sm-2-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/San-Martin-2_sm-2-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/San-Martin-2_sm-2-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/San-Martin-2_sm-2-600x400.jpg"
+    ],
+    [
+     640,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/San-Martin-2_sm-2.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "crime-prevention",
+   "name": "Crime Prevention"
+  },
+  {
+   "slug": "el-salvador",
+   "name": "El Salvador"
+  },
+  {
+   "slug": "mark-feierstein",
+   "name": "Mark Feierstein"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "words": 78,
+ "key": "/2013/03/photo-of-the-week-helping-youth-in-el-salvador",
+ "year": "2013",
+ "month": "03",
+ "slug": "photo-of-the-week-helping-youth-in-el-salvador",
+ "original": "https://blog.usaid.gov/2013/03/photo-of-the-week-helping-youth-in-el-salvador/",
+ "capture": "20230325115910",
+ "listed": true,
+ "first_good": "20130425022624",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20230926170301"
+}

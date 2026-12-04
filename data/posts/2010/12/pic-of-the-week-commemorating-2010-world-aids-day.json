@@ -1,0 +1,79 @@
+{
+ "title": "Pic of the Week: Commemorating 2010 World AIDS Day",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-12-01",
+ "html": "<p><img-here n=\"0\">Eighty percent of <a href=\"http://www.usaid.gov/mozambique\">Mozambique</a>‘s people live in villages and must walk on an average 12 kilometers to reach a health clinic. Here, a woman and her daughter hold the anti-<a href=\"http://www.usaid.gov/what-we-do/global-health/hiv-and-aids\">AIDS</a> medicine that keeps them alive. They worried that neighbors would see the medicine and know they had the disease. Photo is from Ben Barber/USAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/AIDS-1006x1024.jpg",
+   "alt": "Woman and boy in Mozambique",
+   "srcset": [
+    [
+     294,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/AIDS-294x300.jpg"
+    ],
+    [
+     1006,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/AIDS-1006x1024.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "aids",
+   "name": "AIDS"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "medicine",
+   "name": "medicine"
+  },
+  {
+   "slug": "world-aids-day",
+   "name": "World AIDS Day"
+  }
+ ],
+ "words": 56,
+ "key": "/2010/12/pic-of-the-week-commemorating-2010-world-aids-day",
+ "year": "2010",
+ "month": "12",
+ "slug": "pic-of-the-week-commemorating-2010-world-aids-day",
+ "original": "https://blog.usaid.gov/2010/12/pic-of-the-week-commemorating-2010-world-aids-day/",
+ "capture": "20230330074641",
+ "listed": true,
+ "first_good": "20110219034856",
+ "captures": 22,
+ "later_status": "-",
+ "later_ts": "20231007030725"
+}

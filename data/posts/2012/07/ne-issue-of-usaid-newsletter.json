@@ -1,0 +1,50 @@
+{
+ "title": "Latest Issue of USAID Newsletter",
+ "design": "later",
+ "author": "Jacob Kriss",
+ "author_slug": "jkriss",
+ "date": "2012-07-30",
+ "html": "<p><a href=\"http://blog.usaid.gov/2012/07/ne-issue-of-usaid-newsletter/impact-news-header-n2-652-wide/\"><img-here n=\"0\"></a></p>\n<p>This week’s <a href=\"http://campaign.r20.constantcontact.com/render?llr=8nnazqdab&amp;v=0013FxZ1gY3q2uvUc2PbMFPlrSUU5yYkPvx1YCLhRFC9lQ2n98YPtrwleQMqing-PmPj9PhNifhEDAAJbJpqo2ClGftiUC_6Shk6_huDQdJvY4%3D\">Impact newsletter</a> features coverage of USAID participation in the <a href=\"http://transition.usaid.gov/our_work/global_health/aids2012/\">International AIDS Conference</a> in Washington, D.C., the <a href=\"http://diasporaalliance.org/featured/global-diaspora-forum\">2012 Global Diaspora Forum</a>, the response to famine in the Horn of Africa, and a link to the latest issue of <em><a href=\"http://transition.usaid.gov/press/frontlines/fl_jul12/FL_jul12.html\">FrontLines</a></em>.  You can also see recent media coverage in the USAID in the News section.</p>\n<p>Stay connected with USAID by signing up for the <a href=\"http://www.usaid.gov/stayconnected\">Impact Newsletter</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/07/Impact-News-header-N2-652-wide-460x86.jpg",
+   "alt": "USAID logo and Impact Newsletter header",
+   "srcset": [],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "aids",
+   "name": "AIDS"
+  },
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "impact-newsletter",
+   "name": "Impact newsletter"
+  }
+ ],
+ "words": 68,
+ "key": "/2012/07/ne-issue-of-usaid-newsletter",
+ "year": "2012",
+ "month": "07",
+ "slug": "ne-issue-of-usaid-newsletter",
+ "original": "https://blog.usaid.gov/2012/07/ne-issue-of-usaid-newsletter/",
+ "capture": "20230402061720",
+ "listed": true,
+ "first_good": "20130209040202",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240221020726"
+}

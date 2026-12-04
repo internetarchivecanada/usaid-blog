@@ -1,0 +1,86 @@
+{
+ "title": "USAID’s January Frontlines",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-01-21",
+ "html": "<p><img-here n=\"0\">Read the latest edition of USAID’s premier publication, <em><a href=\"http://www.usaid.gov/frontlines\">FrontLines</a></em> for these stories:</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/01/pakistan-green.jpg\"><img-here n=\"1\"></a><figcaption>A farmer in Balochistan, Pakistan, displays wheat affected by wheat stem rust, a disease that can destroy a significant amount of crops. USAID is working in the agriculture sector here and in other parts of Pakistan to prevent the damage caused by the rust. Photo credit: USAID</figcaption></figure>\n<ul>\n<li>Military troops and civilians <a href=\"http://www.usaid.gov/press/frontlines/fl_jan11/FL_jan11_AFfuture.html\">work together to fulfill U.S. President Barack Obama’s pledge</a> of U.S. support to a renewed Afghanistan</li>\n</ul>\n<ul>\n<li><a href=\"http://www.usaid.gov/press/frontlines/fl_jan11/FL_jan11_AFmothers.html\">Newborns and their mothers in Afghanistan are the winners</a> after a concerted effort to knock down the nation’s abysmal infant and maternal death rates</li>\n</ul>\n<ul>\n<li>USAID Afghanistan-Pakistan chief talks about <a href=\"http://www.usaid.gov/press/frontlines/fl_jan11/FL_jan11_ATInterview.html\">the benefits of the United States’ $5 billion investment</a> in both countries</li>\n</ul>\n<ul>\n<li>Responding to <a href=\"http://www.usaid.gov/press/frontlines/fl_jan11/FL_jan11_PAKthorny.html\">devastating flooding in Pakistan</a> joins list of U.S. development priorities in the country</li>\n</ul>\n<ul>\n<li>A USAID/Pakistan staffer <a href=\"http://www.usaid.gov/press/frontlines/fl_jan11/FL_jan11_PAKhope.html\">finds hope in the midst of the deluge</a></li>\n</ul>\n<p>Read these stories and more in the new issue of <em><a href=\"http://www.usaid.gov/frontlines\">FrontLines</a></em>. If you would like to automatically receive <em>FrontLines</em> every month, you can subscribe <a href=\"http://www.usaid.gov/frontlines/subscribe\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-460x70.png",
+   "alt": "FrontLines",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-150x23.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-240x36.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-460x70.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-600x92.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD.png"
+    ]
+   ],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/pakistan-green-300x224.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/pakistan-green-300x224.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/pakistan-green-1024x766.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/01/pakistan-green.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  }
+ ],
+ "words": 173,
+ "key": "/2011/01/usaids-january-frontlines",
+ "year": "2011",
+ "month": "01",
+ "slug": "usaids-january-frontlines",
+ "original": "https://blog.usaid.gov/2011/01/usaids-january-frontlines/",
+ "capture": "20210614063744",
+ "listed": false,
+ "first_good": "20110126054428",
+ "captures": 14,
+ "later_status": "",
+ "later_ts": ""
+}

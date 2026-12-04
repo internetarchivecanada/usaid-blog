@@ -1,0 +1,90 @@
+{
+ "title": "Mobile Games Bring Social Change to Developing Worlds",
+ "design": "later",
+ "author": "Emily Treat, Senior Producer, Games for Change",
+ "author_slug": "sgruber",
+ "date": "2012-11-16",
+ "html": "<p>The <a href=\"http://www.halftheskymovement.org/\">Half the Sky Movement</a> is excited to announce the <a href=\"http://www.usaid.gov/news-information/press-releases/usaid-promotes-gender-equality-and-improved-health-through-half-sky\">release</a> of three mobile phone games in <a href=\"http://www.usaid.gov/india\">India</a> and <a href=\"http://www.usaid.gov/kenya\">Kenya</a>. These <a href=\"http://www.usaid.gov/halfthesky/mobile-games\">new games</a> are designed to educate women and girls about essential health issues, increase awareness about gender equality, and empower them to bring about social change in these areas. <strong>Family Choices</strong> game aims to increase the perception of girls’ place in and value to families, with a focus on keeping girls in schools; <strong>9-Minutes</strong> introduces players to the key do’s and don’ts of having a healthy pregnancy; and in <strong>Worm Attack</strong>!, players work to rid themselves and their communities of intestinal worms.</p>\n<p><strong>Can games on mobile devices create impact in the developing world?<br>\n</strong>With support from USAID, <a href=\"http://www.gamesforchange.org/\">Games for Change</a> (G4C) set out to answer this question with a seemingly simple goal: to produce free, high-quality mobile games that reach and educate women and girls about critical social, economic, and health issues. Looking back, we couldn’t have imagined the challenges we would encounter and the many lessons that we would learn. Here are a few tips to other “game changers” out there with similar aspirations.</p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/11/mobile-games-bring-social-change/kenya_mobile_phone/\"><img-here n=\"0\"></a><figcaption>Children play the Half the Sky mobile games in Kenya. Photo credit: Ed Owles, Worldview</figcaption></figure>\n<p><strong>1. </strong><strong>Involve audience and content partners to inform and iterate on design.<br>\n</strong>Early on, G4C and publishing partner E-Line Media reached out to a handful of NGOs, seeking partners who would mutually benefit from the use of these games. We worked to integrate the NGOs into the development process. Each group assisted with the game conceptualization and helped define the goals of the game. NGOs were also enlisted for their content expertise –  to align the game content with their existing programs.</p>\n<p>Our NGO partners also connected us with local communities to solicit feedback on art, gameplay, language and instructional content. We strengthened relationships with each NGO and used their valuable feedback to enhance the games. One local partner was so enthusiastic about helping that we decided to name a game character after her.</p>\n<p><strong>2. Design with the technology platform in mind.<br>\n</strong>Next we explored how to get the games into the hands of our hard-to-reach audiences. Just how does someone living in a rural village access digital technology?</p>\n<p>Recognizing this problem from the outset, we looked to mobile technology as a gaming platform. Feature phones (J2ME) offered an opportunity to reach a much broader audience and offered media consumption to communities who might not otherwise see any other form of interactive media.</p>\n<p><strong>3. Penetrate the market with multiple distribution channels and consider how each will impact game use.<br>\n</strong>Upon release, G4C and E-Line Media will launch the games for free on local mobile operators’ and handset providers’ app stores in India and East Africa. However, no access to mobile Internet would mean that the games would never be seen by the hardest-to-reach audiences.</p>\n<p>To address this problem, we worked with our NGO partners to leverage existing infrastructure and distribute the games through their programs on the ground. E-Line Media developed a multi-pronged strategy, with several NGOs in both India and Kenya, to create a variety of additional channels for distribution.</p>\n<p><strong>Conclusions<br>\n</strong>For everyone involved, this has been an incredible journey that has created a foundation for mobile game development and distribution that we hope to build on and bring to scale in the coming years. As mobile technologies continue to penetrate and dominate emerging markets, we will continue to shape and build the infrastructure and methodology for game design and development.</p>\n<p>We are pleased to announce that starting today and in the following weeks, the three mobile games will be made available for free download from local app stores. They will be featured on the Nokia, Safaricom, GetJar and Appia app stores for a range of operators and devices in both Hindi and Swahili.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/11/Kenya_Mobile_Phone-460x258.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/Kenya_Mobile_Phone-150x84.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/Kenya_Mobile_Phone-240x135.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/Kenya_Mobile_Phone-460x258.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/Kenya_Mobile_Phone-600x337.jpg"
+    ],
+    [
+     1920,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/Kenya_Mobile_Phone.jpeg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "games-for-change",
+   "name": "Games for Change"
+  },
+  {
+   "slug": "half-the-sky",
+   "name": "Half the Sky"
+  },
+  {
+   "slug": "india",
+   "name": "India"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "mobile-game-development",
+   "name": "mobile game development"
+  },
+  {
+   "slug": "mobile-games",
+   "name": "Mobile Games"
+  }
+ ],
+ "words": 638,
+ "key": "/2012/11/mobile-games-bring-social-change",
+ "year": "2012",
+ "month": "11",
+ "slug": "mobile-games-bring-social-change",
+ "original": "https://blog.usaid.gov/2012/11/mobile-games-bring-social-change/",
+ "capture": "20230602211635",
+ "listed": true,
+ "first_good": "20121119233442",
+ "captures": 32,
+ "later_status": "200",
+ "later_ts": "20250118184213"
+}

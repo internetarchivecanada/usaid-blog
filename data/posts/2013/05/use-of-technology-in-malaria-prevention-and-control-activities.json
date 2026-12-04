@@ -1,0 +1,160 @@
+{
+ "title": "Use of Technology in Malaria Prevention and Control Activities",
+ "design": "later",
+ "author": "Lenna S. Neat, MPH, Technical Program Manager, RTI International",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-03",
+ "html": "<p><em>During the month of May, IMPACT will be highlighting USAID’s work in Global Health. From May 1-10, we will be featuring the role that Science, Technology &amp; Innovation plays in <a href=\"https://www.usaid.gov/what-we-do/global-health\">Global Health</a>.</em></p>\n<p>More than ever, the world relies on technology for everyday activities in the work place. Technology brings us a host of efficiencies – saving us time, resources, and providing real-time response capabilities. Within the realm of <a href=\"https://www.usaid.gov/what-we-do/global-health\">global health</a>, programs in the field are finding ways to use new technology for monitoring and evaluation, rapid exchanges of critical data and information, and general logistical purposes. Such efficiencies can equate to lives saved and reduced morbidity, drastically increasing the impact programs have on populations in need.</p>\n<p><a href=\"http://www.rti.org/page.cfm/Malaria_Programs\">RTI</a> has implemented a number of technology-based solutions to support the U.S. <a href=\"http://www.pmi.gov/\">President’s Malaria Initiative</a> (PMI) malaria prevention and control efforts throughout Africa.</p>\n<figure class=\"alignleft\"><img-here n=\"0\"><figcaption>Zanzibar District Malaria Surveillance staff visiting malaria positive households during a training session, June 2012. Photo credit: Mike McKay, RTI</figcaption></figure>\n<p>Funding by PMI and other stakeholders, together with the leadership of the Zanzibar Malaria Control Program (ZMCP), has resulted in a dramatic decrease in malaria prevalence in Zanzibar. However, persistence of malaria transmission in surrounding areas (Tanzania mainland and Kenya) leaves the island vulnerable to sudden outbreaks and the re-establishment of ongoing, perennial <a href=\"https://www.usaid.gov/what-we-do/global-health/malaria\">malaria transmission</a>. Through the USAID-funded Tanzania Vector Control Scale-Up Program, RTI International has worked closely with the ZMCP and PMI to develop Coconut Surveillance, a mobile application that builds on the Malaria Early Epidemic Detection System (MEEDS). MEEDS is an innovative mHealth system used by health facilities to report new malaria cases via simple-feature phone handsets, which ensures that epidemic outbreaks are identified within two weeks of their onset. Coconut Surveillance works through the MEED system by alerting district malaria officers to new local case reports. ZMCP district malaria officers are then guided through an active case detection protocol by Coconut Surveillance, which includes the following steps:</p>\n<ol>\n<li>Collect additional case data at reporting health facility,</li>\n<li>Visit household to collect family member data and test for malaria infection, and</li>\n<li>Record GPS-based household location.</li>\n</ol>\n<figure class=\"alignright\"><img-here n=\"1\"><figcaption>Malaria surveillance officer interviewing woman from malaria positive household in Zanzibar, June 2012. Photo credit: Mike McKay, RTI</figcaption></figure>\n<p>The accumulated data are synchronized with a shared database, enabling program officials to monitor results in real time, detecting cases, identifying localized outbreaks, responding within two weeks of case detection, and developing better strategies for disease elimination. ZMCP officers equipped with Coconut Surveillance on tablet computers receive new case alerts from MEEDS, and use Coconut Surveillance to collect additional data as they follow up on each new case.</p>\n<p>MEEDS is currently used by all of Zanzibar’s 150 health facilities. From July to December 2012, Coconut Surveillance <a href=\"http://zmcp.go.tz/docs/surveillance-report2_14apr1.pdf\">followed-up</a> (PDF) on 980 newly reported cases, tested 3,228 household members, and identified 223 previously unidentified malaria cases in Zanzibar. <a href=\"http://www.ictedge.org/node/957\">MEEDS and Coconut Surveillance</a> are helping Zanzibar to identify and treat many otherwise undiagnosed malaria cases, identifying hot spots and transmission patterns, and responding rapidly to new outbreaks.<sup> </sup>These mHealth applications are helping Zanzibar to sustain the remarkable gains it has made against this dangerous and debilitating disease.</p>\n<p>Opportunities exist to expand on the lessons learned from these technology-based activities in malaria programs and introduce them as solutions to other global health projects that encounter similar challenges. The value added by these tools offers the opportunity to greatly increase efficiency, accuracy, and impact across the global health spectrum.</p>\n<p><a href=\"http://www.youtube.com/watch?v=HfBhMKSHTgI\">Watch</a> MEEDS in action.</p>\nFollow USAID for Global Health (<a href=\"https://twitter.com/USAIDGH\">@USAIDGH</a>) on Twitter and use #GHMatters to join in the conversation.",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-Zanzibar-460x259.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-Zanzibar-150x84.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-Zanzibar-240x135.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-Zanzibar-460x259.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-Zanzibar-600x338.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-2-460x297.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-2-150x97.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-2-240x155.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-2-460x297.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/MEEDS-2-600x388.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "coconut-surveillance",
+   "name": "Coconut Surveillance"
+  },
+  {
+   "slug": "ghmatters",
+   "name": "GHMatters"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "malaria",
+   "name": "Malaria"
+  },
+  {
+   "slug": "malaria-early-epidemic-detection-system",
+   "name": "Malaria Early Epidemic Detection System"
+  },
+  {
+   "slug": "meeds",
+   "name": "MEEDS"
+  },
+  {
+   "slug": "mhealth",
+   "name": "mHealth"
+  },
+  {
+   "slug": "pmi",
+   "name": "PMI"
+  },
+  {
+   "slug": "presidents-malaria-initiative",
+   "name": "President's Malaria Initiative"
+  },
+  {
+   "slug": "rti-international",
+   "name": "RTI International"
+  },
+  {
+   "slug": "science",
+   "name": "Science"
+  },
+  {
+   "slug": "science-and-technology",
+   "name": "Science and Technology"
+  },
+  {
+   "slug": "tanzania",
+   "name": "Tanzania"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "usaidgh",
+   "name": "USAIDGH"
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar"
+  },
+  {
+   "slug": "zanzibar-malaria-control-program",
+   "name": "Zanzibar Malaria Control Program"
+  },
+  {
+   "slug": "zmcp",
+   "name": "ZMCP"
+  }
+ ],
+ "words": 591,
+ "key": "/2013/05/use-of-technology-in-malaria-prevention-and-control-activities",
+ "year": "2013",
+ "month": "05",
+ "slug": "use-of-technology-in-malaria-prevention-and-control-activities",
+ "original": "https://blog.usaid.gov/2013/05/use-of-technology-in-malaria-prevention-and-control-activities/",
+ "capture": "20220926230519",
+ "listed": true,
+ "first_good": "20130510154116",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20240810141757"
+}

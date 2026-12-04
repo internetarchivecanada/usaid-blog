@@ -1,0 +1,82 @@
+{
+ "title": "Pic of the Week: “A Historical Look Back”",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-12-23",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg\"><img-here n=\"0\"></a></p>\n<p><img-here n=\"1\">The work of USAID has been far-reaching and long-standing as evidenced by this photo of a Peace Corps volunteer working in the ORT center funded by USAID. In the mid 1970’s Joan Wadelton, a Peace Corps Volunteer from Princeton, New Jersey, holds one of the children she helps at a maternal and child health center in Niger. The center is operated by ORT, a voluntary agency, and the Nigerienne Ministry of Health, is financed by USAID. Photo is from USAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "alt": "USAID 50th Anniversary Logo",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/Peace-Corps1-814x1024.jpg",
+   "alt": "Peace Corps",
+   "srcset": [
+    [
+     238,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/Peace-Corps1-238x300.jpg"
+    ],
+    [
+     814,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/Peace-Corps1-814x1024.jpg"
+    ],
+    [
+     1576,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/Peace-Corps1.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "peace-corps",
+   "name": "Peace Corps"
+  },
+  {
+   "slug": "volunteering",
+   "name": "Volunteering"
+  }
+ ],
+ "words": 80,
+ "key": "/2010/12/pic-of-the-week-a-historical-look-back",
+ "year": "2010",
+ "month": "12",
+ "slug": "pic-of-the-week-a-historical-look-back",
+ "original": "https://blog.usaid.gov/2010/12/pic-of-the-week-a-historical-look-back/",
+ "capture": "20230530082748",
+ "listed": true,
+ "first_good": "20101227084652",
+ "captures": 40,
+ "later_status": "200",
+ "later_ts": "20240615043554"
+}

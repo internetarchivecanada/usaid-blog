@@ -1,0 +1,75 @@
+{
+ "title": "Picture of the Week: Agricultural Boost in Vietnam",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-01-04",
+ "html": "<p><img-here n=\"0\">Agricultural research helps farmers in Vietnam grow more rice and counteract the impacts of climate change on food security. Photo is from Philippe Berry/USAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/vietnam2.jpg",
+   "alt": "vietnam",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/vietnam2-300x180.jpg"
+    ],
+    [
+     400,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/vietnam2.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agricultural",
+   "name": "Agricultural"
+  },
+  {
+   "slug": "climate-change",
+   "name": "climate change"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "vietnam",
+   "name": "Vietnam"
+  }
+ ],
+ "words": 24,
+ "key": "/2011/01/agricultural-boost-in-vietnam",
+ "year": "2011",
+ "month": "01",
+ "slug": "agricultural-boost-in-vietnam",
+ "original": "https://blog.usaid.gov/2011/01/agricultural-boost-in-vietnam/",
+ "capture": "20230321071227",
+ "listed": true,
+ "first_good": "20150915105820",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20231211022607"
+}

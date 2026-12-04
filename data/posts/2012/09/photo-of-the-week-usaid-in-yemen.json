@@ -1,0 +1,78 @@
+{
+ "title": "Photo of the Week: USAID in Yemen",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-09-04",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/09/photo-of-the-week-usaid-in-yemen/yemen/\"><img-here n=\"0\"></a><figcaption>Yemeni school girls wave the Yemen flag last autumn after USAID efforts helped return children to classes following the 2011 Yemen uprising. Photo Credit: USAID</figcaption></figure>\n<p>This week, Administrator Shah is in Riyadh, Saudi Arabia for the Yemen Donor Conference. Learn about the work USAID is already doing in <a href=\"http://ow.ly/ds3ys\">Yemen</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/09/yemen-460x345.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/yemen-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/yemen-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/yemen-240x180.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/yemen-460x345.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/yemen-600x450.jpg"
+    ],
+    [
+     1600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/yemen.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "photof-of-the-week",
+   "name": "Photof of the Week"
+  },
+  {
+   "slug": "yemen",
+   "name": "Yemen"
+  }
+ ],
+ "words": 50,
+ "key": "/2012/09/photo-of-the-week-usaid-in-yemen",
+ "year": "2012",
+ "month": "09",
+ "slug": "photo-of-the-week-usaid-in-yemen",
+ "original": "https://blog.usaid.gov/2012/09/photo-of-the-week-usaid-in-yemen/",
+ "capture": "20230325164140",
+ "listed": true,
+ "first_good": "20120908032733",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20240416100738"
+}

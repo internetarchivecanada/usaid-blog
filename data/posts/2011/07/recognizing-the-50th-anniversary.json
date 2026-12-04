@@ -1,0 +1,45 @@
+{
+ "title": "Recognizing the 50th Anniversary",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2011-07-21",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg\"><img-here n=\"0\"></a></p>\n<frame-here src=\"http://www.flickr.com/apps/slideshow/show.swf?v=104087\"></frame-here>\n<p>Last September USAID staff members decided to put up a 50th anniversary banner outside the building.  We talked excitedly about size, shape, colors, style, and placement.  We were kids again, planning what we thought would be an easy deliverable to honor 50 years of service around the world.  Ten months later we watched excitedly, emotionally, and perhaps a little hysterically from the sidelines as USAID’s 50th anniversary banner went up right before our eyes.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "alt": "USAID 50th anniversary banner",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "align": "alignleft"
+  }
+ ],
+ "videos": [],
+ "frames": [
+  "http://www.flickr.com/apps/slideshow/show.swf?v=104087"
+ ],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  }
+ ],
+ "words": 74,
+ "key": "/2011/07/recognizing-the-50th-anniversary",
+ "year": "2011",
+ "month": "07",
+ "slug": "recognizing-the-50th-anniversary",
+ "original": "https://blog.usaid.gov/2011/07/recognizing-the-50th-anniversary/",
+ "capture": "20230327170856",
+ "listed": true,
+ "first_good": "20110930023700",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20231210171354"
+}

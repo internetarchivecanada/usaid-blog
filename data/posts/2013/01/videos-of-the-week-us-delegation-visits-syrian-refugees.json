@@ -1,0 +1,82 @@
+{
+ "title": "Videos of the Week: U.S. Delegation Visits Syrian Refugees at Camp Islahiye, Turkey",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-01-28",
+ "html": "<p><em><strong>These videos originally appeared on U.S. Department of State’s <a href=\"http://www.stateondemand.state.gov/Latest-Stories/s/ce90d44f-6fcc-4b41-8a6c-e80599c5b0c3/a/dfad6455-96a2-41c0-becd-668370c32d37?pgtype=m\">Dipnote</a>.</strong></em></p>\n<frame-here src=\"http://c.brightcove.com/services/viewer/federated_f9/1305591333001?isVid=1&amp;isUI=true\"></frame-here>\n<video-here kind=\"youtube\" id=\"_XCOOYDi3GQ\"></video-here>\n<video-here kind=\"youtube\" id=\"fkOWNnRbVVE\"></video-here>\n<p>On January 24, 2013, U.S. Ambassador to Syria Robert Ford, Assistant Secretary for Population, Refugees, and Migration Anne C. Richard, and USAID Assistant Administrator for Democracy, Conflict, and Humanitarian Assistance <a href=\"http://www.usaid.gov/who-we-are/organization/nancy-e-lindborg\">Nancy Lindborg</a> visited <a href=\"http://www.usaid.gov/what-we-do/working-crises-and-conflict/responding-times-crisis/where-we-work/syria\">Syrian refugees</a> in Turkey. While at the camp, the delegation had the opportunity to speak with those affected by the violence, to listen to their concerns, and to witness first-hand the ongoing humanitarian assistance efforts.</p>\n<p>On January 29, 2013, President Obama <a href=\"http://blog.usaid.gov/2013/01/president-obama-announces-additional-humanitarian-aid-for-the-syrian-people/\">announced</a> additional humanitarian aid for the Syrian people.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "_XCOOYDi3GQ"
+  },
+  {
+   "kind": "youtube",
+   "id": "fkOWNnRbVVE"
+  }
+ ],
+ "frames": [
+  "http://c.brightcove.com/services/viewer/federated_f9/1305591333001?isVid=1&isUI=true"
+ ],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "camp-islahiye",
+   "name": "Camp Islahiye"
+  },
+  {
+   "slug": "humanitarian-assistance-2",
+   "name": "humanitarian assistance"
+  },
+  {
+   "slug": "nancy-lindborg",
+   "name": "Nancy Lindborg"
+  },
+  {
+   "slug": "refugees",
+   "name": "Refugees"
+  },
+  {
+   "slug": "state-department",
+   "name": "State Department"
+  },
+  {
+   "slug": "syria",
+   "name": "Syria"
+  },
+  {
+   "slug": "turkey",
+   "name": "Turkey"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 93,
+ "key": "/2013/01/videos-of-the-week-us-delegation-visits-syrian-refugees",
+ "year": "2013",
+ "month": "01",
+ "slug": "videos-of-the-week-us-delegation-visits-syrian-refugees",
+ "original": "https://blog.usaid.gov/2013/01/videos-of-the-week-us-delegation-visits-syrian-refugees/",
+ "capture": "20230530114732",
+ "listed": true,
+ "first_good": "20130206163704",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240523004059"
+}

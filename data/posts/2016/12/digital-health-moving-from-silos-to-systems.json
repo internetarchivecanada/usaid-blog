@@ -1,0 +1,60 @@
+{
+ "title": "Digital Health: Moving from Silos to Systems",
+ "design": "later",
+ "author": "Ann Mei Chang and Jennifer Adams",
+ "author_slug": "rhohmann",
+ "date": "2016-12-13",
+ "html": "<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>Health officers use mobile phones to input data during a trachoma mapping project in Ethiopia. / Dominique Nahr, Sightsavers</figcaption></figure>\n<p>From health officers conducting contact tracing with mobile phones in Ebola-affected countries to TB patients using apps to fulfill their treatment regimen, digital technology is playing an increasingly central role in global health.</p>\n<p>In fact, over the past decade, the use of mobile and web-based technologies to improve health has grown significantly — not only in developed countries but in emerging economies as well.</p>\n<p>The field of digital health, as it is now known, has seen an uptake in financial investments and the projects launched around the world, according to a recent <a href=\"http://www.healthdatacollaborative.org/news/article/inter-country-conference-on-measurement-and-accountability-for-health-ma4health-68/\">study</a> by <a href=\"http://www.healthdatacollaborative.org/\">Health Data Collaborative</a>. Strong health systems are built around reliable data. As such, digital technologies are becoming an integral component of efforts to achieve and measure progress toward ensuring people have access to affordable and quality health care, a principle enshrined in the United Nations <a href=\"https://sustainabledevelopment.un.org/post2015/transformingourworld\">Sustainable Development Goals</a>.</p>\n<figure class=\"aligncenter\"><img-here n=\"1\"><figcaption>A woman holds a mobile phone in Ghana. /John O’Bryan, USAID</figcaption></figure>\n<p>In our time leading the USAID Global Development Lab and Global Health Bureau, respectively, we have witnessed key transformations in the way USAID invests in and uses digital technologies to improve global health programming and outcomes. The Agency is moving away from business as usual and supporting game-changing initiatives like the <a href=\"https://blog.usaid.gov/2016/09/tracking-rumors-to-contain-disease-the-case-of-deysay-in-liberias-ebola-outbreak/\">Rumor Tracker</a> in Liberia, which supported health workers to track and counter rumors on Ebola, and <a href=\"http://www.mhero.org/\">mHero</a>, a two-way, mobile phone communications system that can facilitate the exchange of real-time data between Ministries of Health and frontline health workers.</p>\n<p>The good news is that we are institutionalizing the best of what we have learned through years of project implementation, as captured in the <a href=\"http://www.digitalprinciples.org\">Principles for Digital Development</a>. In the past, digital health funding flows were driven by projects and programs in silos. We are gradually moving away from this, so we can make better-coordinated and aligned investments in scalable, sustainable and interoperable digital systems. Interoperability describes the extent to which systems and devices can exchange data and interpret shared information.</p>\n<figure class=\"aligncenter\"><img-here n=\"2\"><figcaption>In Haiti, USAID has supported delivery of vouchers that can be read by a simple barcode reading app. / Naomi Logan, USAID</figcaption></figure>\n<p>This past April, during a workshop organized by USAID, Dr. Sas Kargbo, director of the Department of Policy, Planning and Information at Sierra Leone’s health ministry spoke about his country’s experience in dealing with fragmented information during the Ebola crisis and how that impeded the ministry’s ability to have an accurate and reliable picture of what exactly was happening on the ground. His vision, he underscored, is to have an integrated health information system, down to the community level, to improve the coverage, quality and reporting of service delivery. His vision is our vision.</p>\n<p>Many promising open source technologies are showing the potential to scale in a sustainable manner, enabling country governments to manage the use of the technology over the long term. Yet these tools often suffer from a lack of core funding as they are largely driven by disease-specific problems whose interests lie only in finding disease-specific solutions.</p>\n<figure class=\"aligncenter\"><img-here n=\"3\"><figcaption>Health education efforts in Sierra Leone during the Ebola outbreak. / World Bank Group</figcaption></figure>\n<p>This is why in September of this year, the Lab and Global Health Bureau created a new funding mechanism that will bring funds together across disease-driven platforms to break down silos in health programming. Our new digital health mechanism will dedicate a portion of its funds to financing some of these most promising tools and help them transition to sustainable business models.</p>\n<p>Our bet is that by better aligning digital health investments and increasing adherence to best practice for digital health tools, we can accelerate global health outcomes and ultimately save more lives. As these digital systems grow, we expect to see a flourishing of best practice examples driven by an increased demand for data for decision-making at all levels of the health system, from central health ministries to remote health worker posts.</p>\n<p>But here is a word of caution. Experience has taught us that the effective use of digital technologies relies not just on connectivity, software and devices, but also on the capacity of individuals and institutions. This means that training is as important as hardware.</p>\n<figure class=\"aligncenter\"><img-here n=\"4\"><figcaption>This USAID project supports local manufacturing of smart phones and digital devices in Haiti. / Naomi Logan, USAID</figcaption></figure>\n<p>This lesson must permeate all of our future investments. Training will be a central activity of our new digital health funding mechanism as it supports digital health implementations in specific countries.</p>\n<p>Our vision for the future builds on these lessons to optimize our investments and increase global health returns. At the end of the day, we are accountable to two audiences: American taxpayers who are committed to ending extreme poverty and building resilient and democratic societies, and people in developing countries who measure returns in the number of lives saved.</p>\n<h3>ABOUT THE AUTHOR</h3>\nAnn Mei Chang, Chief Innovation Officer &amp; Executive Director at The Global Development Lab, and Jennifer Adams, Acting Assistant Administrator, Bureau for Global Health\n\n<h3>RELATED LINKS:</h3>\n<ul>\n<li>Find out how Nigeria is using health data to track<a href=\"http://www.healthdatacollaborative.org/news/article/nigeria-to-track-health-sector-performance-with-coordinated-partner-support-on-health-data-80/\"> performance</a></li>\n<li>Learn about mHealth, the provision of health services and information via mobile and wireless services through the <a href=\"https://www.mhealthworkinggroup.org/\">Digital Health Network</a>.</li>\n<li>Check out the <a href=\"http://www.africanstrategies4health.org/mhealth-database.html\">mHealth database</a> with 6 mHealth documents intended to strengthen USAID’s mHealth programs in Africa.</li>\n<li>Learn how USAID partners with <a href=\"https://www.usaid.gov/news-information/press-releases/dec-10-2014-usaid-and-orange-join-forces-boost-mhealth-innovations-across-africa\">telecom companies</a> to boost health impact in Africa</li>\n</ul>",
+ "images": [
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/12/Dominique_Nahr_-for_Sightsavers_-ETHIOPIA_2-e1481645918336.jpg",
+   "alt": "Health officers use mobile phones to input data during a trachoma mapping project in Ethiopia. / Dominique Nahr, Sightsavers",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/12/John_OBrian_The-Lab-e1481645987418.jpg",
+   "alt": "A woman holds a mobile phone in Ghana. /John O’Bryan, USAID",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/12/Scanning-voucher-e1481646002164.jpg",
+   "alt": "In Haiti, USAID has supported delivery of vouchers that can be read by a simple barcode reading app. / Naomi Logan, USAID",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/12/Sierra_Leone_World-Bank-e1481646047525.jpg",
+   "alt": "Health education efforts in Sierra Leone during the Ebola outbreak. / World Bank Group",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/12/Tablet-Factory-e1481646964476.jpg",
+   "alt": "This USAID project supports local manufacturing of smart phones and digital devices in Haiti. / Naomi Logan, USAID",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [],
+ "words": 909,
+ "key": "/2016/12/digital-health-moving-from-silos-to-systems",
+ "year": "2016",
+ "month": "12",
+ "slug": "digital-health-moving-from-silos-to-systems",
+ "original": "https://blog.usaid.gov/2016/12/digital-health-moving-from-silos-to-systems/",
+ "capture": "20230514173920",
+ "listed": true,
+ "first_good": "20161213202930",
+ "captures": 42,
+ "later_status": "403",
+ "later_ts": "20241211181211"
+}

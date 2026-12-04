@@ -1,0 +1,71 @@
+{
+ "title": "USAID @ the 10th Annual Mini University",
+ "design": "later",
+ "author": "Ryan Cherlin",
+ "author_slug": "lpa-admin",
+ "date": "2010-10-08",
+ "html": "<p>Over 1,100 people descended on George Washington University’s campus today for lessons on exciting developments in the field of <a href=\"http://www.usaid.gov/what-we-do/global-health\">global health</a>. Participants, including <a href=\"http://www.usaid.gov/\">USAID</a> and partner staff, students from 16 universities, government officials, and members from the five military branches, were able to choose from over 70 sessions highlighting state-of-the-art information from a variety of technical areas across the Global Health field.  Topics included: how mobile technology is transforming health programs, how health workers are able to reach populations in rural areas, and how offering family planning services can play a critical role in preventing further transmission of HIV.</p>\n<p>Health policy expert and special health advisor to the White House, <a href=\"http://en.wikipedia.org/wiki/Ezekiel_J._Emanuel\">Zeke Emanuel</a> attended the conference to highlight the importance of bringing together global health technical experts with the younger generation of leaders in the field.  He also highlighted the key role USAID will play in the implementation of President Obama’s <a href=\"http://www.usaid.gov/what-we-do/global-health/cross-cutting-areas/global-health-initiative\">Global Health Initiative</a> (GHI).  Under the GHI, the United States will invest $63 billion over six years to help partner countries improve health outcomes through strengthened health systems – with a particular focus on improving the health of women, newborns, and children through programs including infectious disease prevention, nutrition, maternal and child health, and safe water.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "cross-cutting-programs",
+   "name": "Cross-Cutting Programs"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "child-health",
+   "name": "Child health"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "global-health-initiative",
+   "name": "Global Health Initiative"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "infectious-disease",
+   "name": "Infectious disease"
+  },
+  {
+   "slug": "maternal-health",
+   "name": "Maternal Health"
+  },
+  {
+   "slug": "mobile-technology",
+   "name": "Mobile Technology"
+  }
+ ],
+ "words": 207,
+ "key": "/2010/10/usaid-the-10th-annual-mini-university",
+ "year": "2010",
+ "month": "10",
+ "slug": "usaid-the-10th-annual-mini-university",
+ "original": "https://blog.usaid.gov/2010/10/usaid-the-10th-annual-mini-university/",
+ "capture": "20230609011157",
+ "listed": true,
+ "first_good": "20101014021345",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240617195821"
+}

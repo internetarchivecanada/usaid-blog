@@ -1,0 +1,71 @@
+{
+ "title": "USAID Book Club: Millions Saved",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-09-28",
+ "html": "<p><a href=\"http://blog.usaid.gov/2012/09/usaid-book-club-book-one/fall_semester_featureimage_c/\"><img-here n=\"0\"></a></p>\n<p><strong>This week’s choice comes from:</strong> USAID Administrator Rajiv Shah</p>\n<p><strong>Book: <em><a href=\"http://www.jblearning.com/catalog/0763746207/\">Millions Saved</a>  </em></strong>by Ruth Levine and the <a href=\"http://www.cgdev.org/section/initiatives/_archive/millionssaved/about\">What Works Working Group</a></p>\n<p><strong>Synopsis: </strong> The second half of the 20<sup>th</sup> century saw unprecedented improvements in human health. While some can be tied to overall social and economic gains, specific efforts to address major causes of disease and disability—providing better and more accessible health services, introducing new medicines and other health technologies, and fostering healthier behaviors—were crucial to raising the bar on health for millions of people around the world.</p>\n<p>In <em><a href=\"http://www.jblearning.com/catalog/0763746207/\">Case Studies in Global Health: Millions Saved</a></em>, Ruth Levine and the Center for Global Development’s <em>What Works Working Group</em> identify, describe and analyze what has had demonstrable impact, proffering crucial lessons about how to tackle challenges of HIV/AIDS, child survival and global health inequities in the future.</p>\n<p><strong>Administrator Shah:</strong>  This one is personal for me. I participated in the working group that helped produce this publication. We received hundreds of examples of potential success stories, and chose those that were based on the most rigorous data and that succeeded at scale. These aren’t about saving two lives in one village somewhere, although that is important to do. These stories are about transforming the health of entire countries and reaching hundreds of thousands over time. All these projects also built institutional capacity that was sustained after the donors went away.</p>\n<p>This book demonstrates that smart, well-constructed investments in global health can achieve widespread impact on the way people live. Some of the big successes they discuss include iron and iodine fortification, which improved the overall level of human health and nutrition. And in the field of family planning, by reducing the population growth rate, development programs created the underlying basis for economic growth.</p>\n<p>USAID is putting some of those “lessons learned” to work in our <a href=\"http://www.feedthefuture.gov/\">Feed the Future</a> program. We have taken all of the best practices of this report and put that into how we design food security programs around the world. We build partnerships with local institutions, do rigorous reporting and evaluation, choose projects that are scalable, and design projects that can be sustained after our money ebbs away.</p>\n<p><strong>Discussion Questions</strong></p>\n<p>1. Which of these case studies surprised or impacted you the most?</p>\n<p>2. Which case best exemplifies the importance of countries building strong health systems?</p>\n<p>3.  What does sustainability mean to you? Why do you think it is important that health projects developed or implemented by outside donors be sustainable?</p>\n<p>4. In last week’s book club selection, <em>A Farewell to Alms,</em> Gregory Clark challenges the notion that outside intervention can truly help poor nations progress. Is there anything in <em>Millions Saved</em> that causes you to agree or disagree with Clark’s premise?</p>\n<p><strong>Get Involved:</strong> Use the comments section of this blog post to share your answers, or tweet them to us at #fallsemester.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-460x191.png",
+   "alt": "Fall semester @USAID banner image",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-150x62.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-240x100.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-460x191.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C-600x250.png"
+    ],
+    [
+     960,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/fall_semester_featureimage_C.png"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "fall-semester",
+   "name": "Fall Semester"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "book-club",
+   "name": "Book Club"
+  },
+  {
+   "slug": "fall-semester",
+   "name": "Fall Semester"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  }
+ ],
+ "words": 474,
+ "key": "/2012/09/usaid-book-club-millions-saved",
+ "year": "2012",
+ "month": "09",
+ "slug": "usaid-book-club-millions-saved",
+ "original": "https://blog.usaid.gov/2012/09/usaid-book-club-millions-saved/",
+ "capture": "20230327230512",
+ "listed": true,
+ "first_good": "20121002225742",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240416202325"
+}

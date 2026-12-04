@@ -1,0 +1,80 @@
+{
+ "title": "Video of the Week: Nancy Lindborg Speaks at InterAction Forum",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-30",
+ "html": "<video-here kind=\"vimeo\" id=\"65079081\"></video-here>\n<p>Yesterday, <a href=\"http://www.usaid.gov/who-we-are/organization/nancy-e-lindborg\">Nancy Lindborg</a>, Assistant Administrator, USAID <a href=\"http://www.usaid.gov/who-we-are/organization/bureaus/bureau-democracy-conflict-and-humanitarian-assistance\">Bureau for Democracy, Conflict and Humanitarian Assistance</a> joined the InterAction Forum’s opening plenary panel, “Facing Vulnerability in a Changing World,” to talk about the importance of resilience in addressing the current crises and challenges that we face.  Following the panel, Nancy sat down with Joel Charny of InterAction to discuss in greater detail USAID’s work to address some of the word’s humanitarian crises. Video is from <a href=\"http://www.interaction.org/video/five-minutes-forum-nancy-lindborg\">InterAction</a>.</p>\n<p>Learn more about how USAID works in <a href=\"http://www.usaid.gov/what-we-do/working-crises-and-conflict\">crises and conflict</a>.</p>\n<p>Follow Nancy Lindborg on Twitter <a href=\"https://twitter.com/nancylindborg\">@nancylindborg</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "vimeo",
+   "id": "65079081"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "conflict",
+   "name": "Conflict"
+  },
+  {
+   "slug": "crises",
+   "name": "crises"
+  },
+  {
+   "slug": "crisis",
+   "name": "crisis"
+  },
+  {
+   "slug": "humanitarian-assistance-2",
+   "name": "humanitarian assistance"
+  },
+  {
+   "slug": "interaction",
+   "name": "Interaction"
+  },
+  {
+   "slug": "interaction-forum",
+   "name": "Interaction Forum"
+  },
+  {
+   "slug": "nancy-lindborg",
+   "name": "Nancy Lindborg"
+  },
+  {
+   "slug": "nancylindborg",
+   "name": "nancylindborg"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 93,
+ "key": "/2013/04/nancy-lindborg-speaks-at-interaction-forum",
+ "year": "2013",
+ "month": "04",
+ "slug": "nancy-lindborg-speaks-at-interaction-forum",
+ "original": "https://blog.usaid.gov/2013/04/nancy-lindborg-speaks-at-interaction-forum/",
+ "capture": "20221209070535",
+ "listed": true,
+ "first_good": "20130602085039",
+ "captures": 29,
+ "later_status": "-",
+ "later_ts": "20230913104506"
+}

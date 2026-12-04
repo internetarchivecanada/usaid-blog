@@ -1,0 +1,43 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-08-09",
+ "html": "<p>Learn more about how <a href=\"http://www.usaid.gov/news-information/press-releases/usaid-announces-additional-25-million-pakistan-flood-relief\">USAID is assisting with flood relief for Pakistan.</a></p>\n<p>For individuals and organizations who wish to help those affected by the floods, USAID encourages cash donations be made to humanitarian organizations already working in the affected areas. Nothing will get there faster or help more. Working with mGive, Americans are contributing to Pakistan flood relief by texting the word “SWAT” to 50555. Each text will result in a donation of $10 to the UNHCR’s Pakistan Flood Relief Effort, helping to provide emergency aid to displaced families.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "flood",
+   "name": "Flood"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  }
+ ],
+ "words": 89,
+ "key": "/2010/08/picture-of-the-week",
+ "year": "2010",
+ "month": "08",
+ "slug": "picture-of-the-week",
+ "original": "https://blog.usaid.gov/2010/08/picture-of-the-week/",
+ "capture": "20230328001350",
+ "listed": true,
+ "first_good": "20100906155150",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240228041658"
+}

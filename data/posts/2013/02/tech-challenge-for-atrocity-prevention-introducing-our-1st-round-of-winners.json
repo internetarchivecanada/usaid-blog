@@ -1,0 +1,64 @@
+{
+ "title": "Tech Challenge for Atrocity Prevention: Introducing Our 1st Round of Winners",
+ "design": "later",
+ "author": "Michael Kleinman, director of Investments, Humanity United",
+ "author_slug": "lpa-admin",
+ "date": "2013-02-14",
+ "html": "<p><strong><em>This originally appeared on <a href=\"http://humanityunited.org/blog/tech-challenge-atrocity-prevention-introducing-our-1st-round-winners#.UR1caR2R-E5\">Humanity United</a>. </em></strong></p>\n<video-here kind=\"youtube\" id=\"6tGo867Qs2g\"></video-here>\n<p>In the fall, Humanity United partnered with USAID to launch the <a href=\"http://www.usaid.gov/atrocities\">Tech Challenge for Atrocity Prevention</a>. The goal of the Tech Challenge is to bring technologists and the human rights community together, to facilitate the development of new tools and technologies to help the human rights movement.</p>\n<p>The first round of the Challenge opened in late October, offering prizes for the most innovative solutions to two intractable problems: how better to document evidence of atrocities on the ground, and how better to identify third-party enablers of atrocities (i.e. those states, corporations or individuals that offer support to perpetrators).</p>\n<p>We are incredibly excited to announce the winners. The first place prize for $5,000 on the documentation challenge went to a partnership between <a href=\"http://physiciansforhumanrights.org/\">Physicians for Human Rights</a>, <a href=\"http://www.datadyne.org/\">DataDyne</a> and <a href=\"https://guardianproject.info/2012/01/20/introducing-informacam/\">InformaCam</a> for developing the Kivu Link. This mobile app will equip doctors and nurses with critical tools for collecting, documenting and preserving court-admissible forensic evidence of mass atrocities including sexual violence and torture.</p>\n<p>The second prize for $3,000 went to a mobile application that allows uses to covertly take pictures while simultaneously recording the location and time (EXIF) data during internet blackout situations in a hostile environment using an encrypted peer-to-peer Bluetooth network.</p>\n<p>The third prize for $2,000 was split between two entries. Bonnie Feudinger, Brian Laning and Heather Vernon from the <a href=\"http://bbc.mcw.edu/\">MCW Biotechnology and Bioengineering Center</a> proposed the International Evidence Locker app, designed to collect relevant evidence, maintain a clear chain of custody of the evidence so that it’s admissible in judicial proceedings, and protect the witnesses collecting the evidence. The <a href=\"http://hhi.harvard.edu/programs-and-research/crisis-mapping-and-early-warning/signal-program\">Signal Program Harvard Humanitarian Initiative</a> proposed AMALGAM: Automated Mass Atrocity Algorithmic Analysis Methodology. This is a open-source platform to allow analysts to easily and systematically process and share remote sensing data specific to predetermined geospatial phenomena.</p>\n<p>The first place prize for $5,000 for the enablers challenge went to Le-Marie Thompson of <a href=\"http://www.nettadonna.com/\">Nettadonna LLC</a>, for her proposal for an Electronic Component Validation Tool for New Product Development, which address the challenge of companies unintentionally sourcing microelectronic components from suppliers that produce components using conflict materials.</p>\n<p>The second prize for $3,000 went to Fiona Mati of Kenya for her app Conscious Vacations, which seeks to put pressure on state perpetrators (and those who commercial interests who support them) by helping tourists avoid countries whose leaders are implicated in human rights abuses.</p>\n<p>The third prize for $2,000 went to the <a href=\"http://www.enoughproject.org/\">The Enough Project</a>, for their proposal to combine front-line research with cutting-edge data mining technology to identify and stop enablers of mass atrocities.</p>\n<p>We’re also very excited to announce that the next round of the Tech Challenge will open in late February! Stay tuned.</p>\n<p><em><a href=\"http://www.humanityunited.org/meet/team/michael-kleinman\">Michael Kleinman</a> is a director of Investments, based in our San Francisco office.</em></p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "6tGo867Qs2g"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "atrocity-prevention",
+   "name": "Atrocity Prevention"
+  },
+  {
+   "slug": "humanity-united",
+   "name": "Humanity United"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "science",
+   "name": "Science"
+  },
+  {
+   "slug": "tech-challenge",
+   "name": "Tech Challenge"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  }
+ ],
+ "words": 464,
+ "key": "/2013/02/tech-challenge-for-atrocity-prevention-introducing-our-1st-round-of-winners",
+ "year": "2013",
+ "month": "02",
+ "slug": "tech-challenge-for-atrocity-prevention-introducing-our-1st-round-of-winners",
+ "original": "https://blog.usaid.gov/2013/02/tech-challenge-for-atrocity-prevention-introducing-our-1st-round-of-winners/",
+ "capture": "20230329133110",
+ "listed": true,
+ "first_good": "20130223021549",
+ "captures": 32,
+ "later_status": "200",
+ "later_ts": "20240714024712"
+}

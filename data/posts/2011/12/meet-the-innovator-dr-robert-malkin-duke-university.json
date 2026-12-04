@@ -1,0 +1,53 @@
+{
+ "title": "Meet the Innovator: Dr. Robert Malkin, Duke University",
+ "design": "earlier",
+ "author": "Karen Clune",
+ "author_slug": "mschneider",
+ "date": "2011-12-05",
+ "html": "<p><em>Dr. Robert Malkin is a Professor of the practice of biomedical engineering and Director of the Developing World Healthcare Technology laboratory at Duke University.</em></p>\n<p>Dr. Robert Malkin wanted to understand why previous attempts to develop an effective method to prevent mother-to-child-transmission of HIV had failed, and work to find a viable solution.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Caroline Gamache, a biomedical engineer at Duke University, holds a Pratt Pouch. She worked on the project, which was led by Robert Malkin (right).</figcaption></figure>\n<p>Without anti­retroviral drugs (ARVs) within 24 hours of birth, a baby born to an HIV positive mother has a much higher chance of becoming infected.   “Once HIV incorporates its RNA into a host cell, there is no way (currently) to clear the virus from the body,” explains Malkin in an interview with the <em>Charlotte Observer</em>, but “if the child can get antiretroviral drugs within 24 hours, the child’s body can fight off the virus.”  Babies born in health facilities, where medication can be administered, stand a fighting chance.  However, for the millions of children born to mothers at home, they are at risk of infection because that medication is not available, and a mother living with HIV may not be able to travel to a clinic the day or two after delivering her baby. She may be too weak to travel to a clinic located miles away, or fear being stigmatized after explaining why she needs care for a seemingly healthy baby.</p>\n<p>Malkin’s innovation – the “Pratt Pouch” – can preserve the necessary medication for up to one year. The pouch makes it possible for a mother to obtain medication in advance of the birth during an antenatal check-up. With this medication, her child will have less than a 5 percent chance of becoming infected.</p>\n<p>“When I started researching the problem, there had already been many attempts to the solve the problem using syringes, cups, spoons, adhesive sealed pouches, polystyrene sacs and many others….no one really knew why all these previous attempts to deliver the medication at home had failed.”</p>\n<p>Malkin and his team knew that placing the medicine in a syringe quickly resulted in the destruction of the ARVs but they didn’t know why.  They narrowed down the possibilities to water loss – probably due to evaporation  - or preservation loss.</p>\n<p>An undergraduate at Duke, Michael Spohn, devised a series of experiments to test the hypotheses.  He quickly discovered that there was no preservative loss and, although there was water loss, it was not due to evaporation.  Rather, he found that the water was being absorbed by the packaging itself.  In other words, the problem was the drug-to-packaging volume.  The Pratt Pouch, named after Duke’s Pratt School of Engineering, is a foil and plastic pouch similar in size to a packet of ketchup and uses only a minute amount of plastic ensuring the drug is viable for use months after packaging.   And it costs less than an adhesive bandage.</p>\n<p>With support from the <a href=\"http://www.savinglivesatbirth.net/\">Saving Lives at Birth partnership</a>, Malkin and his team are starting clinical trials for mothers living with HIV to show feasibility.  They hope to increase the number of children born at home who receive ARVs from about 0% to 90%.</p>",
+ "images": [
+  {
+   "src": "http://www.usaid.gov/press/blog/malkin1205.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "antiretroviral",
+   "name": "Antiretroviral"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  },
+  {
+   "slug": "meet-the-innovator",
+   "name": "Meet the Innovator"
+  },
+  {
+   "slug": "pratt-pouch",
+   "name": "Pratt Pouch"
+  }
+ ],
+ "words": 532,
+ "key": "/2011/12/meet-the-innovator-dr-robert-malkin-duke-university",
+ "year": "2011",
+ "month": "12",
+ "slug": "meet-the-innovator-dr-robert-malkin-duke-university",
+ "original": "http://blog.usaid.gov/2011/12/meet-the-innovator-dr-robert-malkin-duke-university/",
+ "capture": "20120708222905",
+ "listed": false,
+ "first_good": "20111220011919",
+ "captures": 5,
+ "later_status": "404",
+ "later_ts": "20220528004159"
+}

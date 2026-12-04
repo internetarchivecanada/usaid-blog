@@ -1,0 +1,56 @@
+{
+ "title": "NASA Congratulates USAID on Education Strategy with Video from Space for International Literacy Day",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-09-08",
+ "html": "<video-here kind=\"youtube\" id=\"djR2xaiIkLQ\"></video-here>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "djR2xaiIkLQ"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "international-literacy-day",
+   "name": "International Literacy Day"
+  },
+  {
+   "slug": "literacy",
+   "name": "Literacy"
+  },
+  {
+   "slug": "nasa",
+   "name": "NASA"
+  }
+ ],
+ "words": 0,
+ "key": "/2011/09/nasa-congratulates-usaid-on-education-strategy-with-video-from-space-for-international-literacy-day",
+ "year": "2011",
+ "month": "09",
+ "slug": "nasa-congratulates-usaid-on-education-strategy-with-video-from-space-for-international-literacy-day",
+ "original": "https://blog.usaid.gov/2011/09/nasa-congratulates-usaid-on-education-strategy-with-video-from-space-for-international-literacy-day/",
+ "capture": "20230321082514",
+ "listed": true,
+ "first_good": "20111016112303",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20240527010303"
+}

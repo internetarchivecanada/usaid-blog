@@ -1,0 +1,63 @@
+{
+ "title": "Pic of the Week – Back to School in Haiti",
+ "design": "later",
+ "author": "Moira Whelan",
+ "author_slug": "mwhelan",
+ "date": "2010-05-07",
+ "html": "<p><img-here n=\"0\"></p>\n<p>Back to School in Haiti–USAID plastic sheeting provides a roof for students at a Petionville Golf Course camp school in Haiti.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/4546133370_9e36a35efb-300x225.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/4546133370_9e36a35efb-300x225.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/4546133370_9e36a35efb.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "pic-of-the-week",
+   "name": "Pic of the Week"
+  }
+ ],
+ "words": 21,
+ "key": "/2010/05/usaid-picture-of-the-week",
+ "year": "2010",
+ "month": "05",
+ "slug": "usaid-picture-of-the-week",
+ "original": "https://blog.usaid.gov/2010/05/usaid-picture-of-the-week/",
+ "capture": "20230321075431",
+ "listed": true,
+ "first_good": "20110107101618",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20240617165725"
+}

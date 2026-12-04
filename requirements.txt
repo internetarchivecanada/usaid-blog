@@ -1,0 +1,2 @@
+# Only tools/media_manifest.py needs this (it reads photo sizes). The other tools use the standard library.
+Pillow==12.2.0

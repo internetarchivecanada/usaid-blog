@@ -1,0 +1,93 @@
+{
+ "title": "Meet and Greet with Djibouti President",
+ "design": "later",
+ "author": "Natasha Jackson",
+ "author_slug": "njackson",
+ "date": "2010-05-21",
+ "html": "<p><img-here n=\"0\">Just after launching the Obama Administration’s <a href=\"http://www.feedthefuture.gov/\"><em>Feed The Future</em> </a>strategy to fight global hunger, Administrator Shah met with H.E. Ismail Omar Guelleh, President of Djibouti, to discuss concerns and ideas for future USAID assistance and to to reaffirm the U.S. commitment to partnership with his <img-here n=\"1\">country.  Djibouti is home to the only warehouse outside the United States that prepositions American food aid for Africa and Asia; this strategic location of resources reduces delivery times by 75 percent. It also hosts the only U.S. military base on the continent, East Africa’s Inter-Governmental Authority on Development (IGAD), and the current peace talks on Somalia. In addition, the Dr. Shah and President Guelleh discussed the Administration’s perspective on balancing development assistance with military assistance.</p>\n<p><img-here n=\"2\"></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/5.20.10_Pres_Djibouti_pAdams-300x200.jpg",
+   "alt": "USAID - Dr. Rajiv Shah",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/5.20.10_Pres_Djibouti_pAdams-300x200.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/5.20.10_Pres_Djibouti_pAdams-1024x684.jpg"
+    ],
+    [
+     1244,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/5.20.10_Pres_Djibouti_pAdams.jpg"
+    ]
+   ],
+   "align": "alignleft"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/05.20.10_Pres_Djibouti_sjHarrison-300x199.jpg",
+   "alt": "H.E. Ismail Omar Guelleh, President of Djibouti",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/05.20.10_Pres_Djibouti_sjHarrison-300x199.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/05.20.10_Pres_Djibouti_sjHarrison-1024x680.jpg"
+    ],
+    [
+     1870,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/05.20.10_Pres_Djibouti_sjHarrison.jpg"
+    ]
+   ],
+   "align": "alignright"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/5.20.10_Pres_Djibouti_sjHarrison-300x199.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/5.20.10_Pres_Djibouti_sjHarrison-300x199.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/5.20.10_Pres_Djibouti_sjHarrison-1024x680.jpg"
+    ]
+   ],
+   "align": "alignleft"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  }
+ ],
+ "words": 121,
+ "key": "/2010/05/meet-and-greet-with-djibouti-president",
+ "year": "2010",
+ "month": "05",
+ "slug": "meet-and-greet-with-djibouti-president",
+ "original": "https://blog.usaid.gov/2010/05/meet-and-greet-with-djibouti-president/",
+ "capture": "20230602163325",
+ "listed": true,
+ "first_good": "20100904175423",
+ "captures": 21,
+ "later_status": "-",
+ "later_ts": "20231002232121"
+}

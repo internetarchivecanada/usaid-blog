@@ -1,0 +1,118 @@
+{
+ "title": "Using Technology For STH Control",
+ "design": "later",
+ "author": "William Lin",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-10",
+ "html": "<p><em>During the month of May, IMPACT will be highlighting USAID’s work in Global Health. From May 1-10, we will be featuring the role that Science, Technology &amp; Innovation plays in <a href=\"http://www.usaid.gov/what-we-do/global-health\">Global Health</a>.</em></p>\n<p><em><strong>This originally appeared on the <a href=\"http://www.interaction.org/blog/using-technology-sth-control\">InterAction Blog</a>.</strong></em></p>\n<p>I consider myself extremely fortunate and even spoiled in this 21<sup>st </sup>century with smart phones and so much mobile technology available. If I ever feel there is a need to make my life more convenient with technology, chances are I can go to the app store to download some utility that will help. And, even if it’s not 100% satisfactory, by virtue of having asked the question or conducted the search for this app, some techie out there is likely monitoring the query and I can probably be assured that in weeks, if not days, something better will be created.</p>\n<p>So as I wrangle with the question of how the Neglected Tropical Disease (NTD) community can more effectively and efficiently manage our disease control and elimination programs around the world, I hark back to how we can leverage the fact that almost <a href=\"http://mashable.com/2012/07/17/mobile-phones-worldwide/\">75% of the world have access to cell phones</a>. The NTD sector should be paying close attention to the opportunities presented by the proliferation of mobile technology.</p>\n<figure class=\"alignleft\"><img-here n=\"0\"><figcaption>There has been interesting progress in the use of mobile technology, like this smart phone, in the fight against NTDs. Photo credit: InterAction</figcaption></figure>\n<p>In April 2012, attendees of the <a href=\"http://science.psu.edu/advising/news/2012/global-health-innovation-conference-2012-9th-annual-conference\">Ninth Global Health and Innovation Conference</a> overwhelmingly agreed that a key to transforming global health is to push the development of social enterprises toward mobile technology. The reach of mobile phones into even the poorest and most remote parts of the world has shown these devices to be the tool of choice for civil and social transformation.</p>\n<p>Those working in the HIV sector were some of the first to leverage the utility of mobile phones to check on people living with HIV. As a substitute for home visits, which are expensive, time-intensive, and far from discreet, mobile technology became a key factor in dealing with the stigma of HIV. Mobile phones have also been used to send reminders to patients and caretakers to improve adherence to antiretroviral treatment regimens. Another Johnson &amp; Johnson supported mHealth program, <a href=\"http://www.healthunbound.org/mama\">MAMA,</a> is bringing health information to pregnant women in more than 40 countries.</p>\n<p>Considering that more than two billion people worldwide are affected by NTDs, the development and use of mobile technology for preventing and controlling NTDs has lagged. However, one bright spot for the NTD sector is the development of mobile technology tools to report on the <a href=\"http://trachoma.org/new-mobile-app-speed-sharing-trachoma-data-field-0\">global prevalence of trachoma</a>. Using data collected through surveys leveraging smart phones and SMS, comprehensive prevalence maps of the disease have been developed, which will greatly improve the tracking and treatment of individuals infected with NTDs. As noted by Dr. Simon Brooker of the <a href=\"http://www.londonntd.org/\">London Center for Neglected Tropical Disease Research</a> in <a href=\"http://www.guardian.co.uk/global-development-professionals-network/2013/jan/30/tropical-diseases-ntds-control\">The Guardian</a> earlier in the year, “maps are important to the control and elimination of NTDs … [and] only now are we starting to develop this blueprint.”</p>\n<p>Mobile technology can be used in many other facets of the control and elimination of NTDs, for example, informing communities when and where treatments will be distributed, sharing messages about the causes of infection and how to prevent them, and collecting and reporting treatment data to health centers.</p>\n<p>Recently, there has been even more interesting progress in the use of mobile technology in the fight against NTDs. <a href=\"http://news.nationalpost.com/2013/03/11/toronto-doctor-turns-his-iphone-into-a-field-microscope-that-can-detect-intestinal-worms-for-less-than-10/\">Isaac Bogoch</a> and other researchers innovated a way to turn the lens of an iPhone camera into a field microscope to detect intestinal worms in childrens’ stool samples. This is particularly timely because the global health community is <a href=\"http://www.childrenwithoutworms.org/news/cww-joins-partners-to-support-london-declaration-on-ntds\">ramping up the administration of medicines</a> donated to treat infection with intestinal worms, also known as soil-transmitted helminthes (STH).</p>\n<p>The increase of treatments globally will mean a greater need for diagnostic testing to monitor the impact and effectiveness of the programs. This concept of converting a phone to a field microscope would reduce the cost of the testing by eliminating the need for desk top light microscopes. It will also allow for images to be saved for enhanced analysis later or sent to a central repository for batch analysis almost instantaneously. In addition, as the increased use of anti-parasitic medicines will result in an overall decrease in the number of STH in the infected populations, a more sensitive and robust diagnostic tool is needed. The authors noted that this is, indeed, the first generation of the mobile phone microscope for resource constrained settings, but that newer technologies are certain to come along to improve its sensitivity and specificity.</p>\n<p>These recent developments in mapping and diagnostics reassure us that mobile technology for control of NTDs is gaining traction. With two billion people on our planet at risk of NTDs, there is a market for mobile technology to eliminate or control the NTDs. There is clearly still much to be done. The NTD community must encourage and leverage this potential to maximize the health and development gains that can be made using this technology in all aspects of our work. The possibilities are limited only by our imaginations.</p>\n<p><em>Follow USAID for Global Health (<a href=\"https://twitter.com/USAIDGH\">@USAIDGH</a>) on Twitter and use #GHMatters to join in the conversation.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/sth-iphone.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     136,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/sth-iphone-136x150.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/sth-iphone.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "cell-phone",
+   "name": "Cell phone"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "global-health-and-innovation-conference",
+   "name": "Global Health and Innovation Conference"
+  },
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "isaac-bogoch",
+   "name": "Isaac Bogoch"
+  },
+  {
+   "slug": "johnson-johnson",
+   "name": "Johnson & Johnson"
+  },
+  {
+   "slug": "london-center-for-neglected-tropical-disease-research",
+   "name": "London Center for Neglected Tropical Disease Research"
+  },
+  {
+   "slug": "mama",
+   "name": "MAMA"
+  },
+  {
+   "slug": "medicine",
+   "name": "medicine"
+  },
+  {
+   "slug": "mhealth",
+   "name": "mHealth"
+  },
+  {
+   "slug": "mobile-technology",
+   "name": "Mobile Technology"
+  },
+  {
+   "slug": "neglected-tropical-diseases",
+   "name": "neglected tropical diseases"
+  },
+  {
+   "slug": "ntd",
+   "name": "NTD"
+  },
+  {
+   "slug": "smart-phones",
+   "name": "smart phones"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "trachoma",
+   "name": "trachoma"
+  }
+ ],
+ "words": 884,
+ "key": "/2013/05/using-technology-for-sth-control",
+ "year": "2013",
+ "month": "05",
+ "slug": "using-technology-for-sth-control",
+ "original": "https://blog.usaid.gov/2013/05/using-technology-for-sth-control/",
+ "capture": "20230327172813",
+ "listed": true,
+ "first_good": "20140218180918",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240616213218"
+}

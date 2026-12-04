@@ -1,0 +1,52 @@
+{
+ "title": "Video of the Week: Bee Keeping in Pakistan",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-09-17",
+ "html": "<video-here kind=\"youtube\" id=\"sCLAGbkWdzc\"></video-here>\n\n<p>The floods of 2010 destroyed many people’s farms and  means of income in Swat Valley of Pakistan.  USAID is helping these people get back on their feet.  See the full series of videos, including bee farms, medicinal herbs, fish farms, and more on the <a href=\"https://www.youtube.com/user/USAIDPakistan\">USAID Pakistan Mission’s YouTube</a> account.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "sCLAGbkWdzc"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  }
+ ],
+ "words": 49,
+ "key": "/2012/09/video-of-the-week-bee-keeping-in-pakistan",
+ "year": "2012",
+ "month": "09",
+ "slug": "video-of-the-week-bee-keeping-in-pakistan",
+ "original": "https://blog.usaid.gov/2012/09/video-of-the-week-bee-keeping-in-pakistan/",
+ "capture": "20221204010235",
+ "listed": true,
+ "first_good": "20120930073612",
+ "captures": 32,
+ "later_status": "",
+ "later_ts": ""
+}

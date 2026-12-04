@@ -1,0 +1,59 @@
+{
+ "title": "A Glimpse from the Horn of Africa",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-08-11",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/08/young-girls-somalia1.jpg\"><img-here n=\"0\"></a><figcaption>Refugees  wait in line to register and receive their initial bundle of supplies  at the Dagahaley refugee camp, in Dadaab, Kenya, Aug. 8, 2011. (Official  White House Photo by David Lienemann)</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/08/young-girls-somalia1-300x199.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/08/young-girls-somalia1-300x199.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2011/08/young-girls-somalia1-1024x682.jpg"
+    ],
+    [
+     2000,
+     "https://blog.usaid.gov/wp-content/uploads/2011/08/young-girls-somalia1.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/08/young-girls-somalia1.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "horn-of-africa",
+   "name": "Horn of Africa"
+  }
+ ],
+ "words": 31,
+ "key": "/2011/08/a-glimpse-from-the-horn-of-africa",
+ "year": "2011",
+ "month": "08",
+ "slug": "a-glimpse-from-the-horn-of-africa",
+ "original": "https://blog.usaid.gov/2011/08/a-glimpse-from-the-horn-of-africa/",
+ "capture": "20230327170033",
+ "listed": true,
+ "first_good": "20111014235306",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20231210004452"
+}

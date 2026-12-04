@@ -1,0 +1,114 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Phillip Pollman, USAID Intern",
+ "author_slug": "lpa-admin",
+ "date": "2013-03-30",
+ "html": "<p>This week USAID was featured in the <a href=\"http://www.sudantribune.com/spip.php?article45941\">Sudan Tribune</a> for the announcement following World Water Day that ” it is committed to increase the number of <a href=\"http://www.usaid.gov/south-sudan\">South Sudanese</a>who have access to clean water and sanitation.” At present, “only 34% of South Sudanese have access to clean water according to statistics from South Sudan’s ministry of water resources and irrigation, leading to various dangerous diseases such as diarrhea that can lead to death, especially among vulnerable groups.”</p>\n\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Deputy Administrator Steinberg speaks in Bangladesh. Photo Credit: USAID/Bangladesh</figcaption></figure>\n<p>Deputy Administrator of USAID <a href=\"http://www.usaid.gov/who-we-are/organization/donald-steinberg\">Donald Steinberg</a> is traveling this week on a three-day visit to Dhaka, <a href=\"http://www.usaid.gov/bangladesh\">Bangladesh</a>. During that time, he launched USAID’s new environment conservation initiative, the Climate-Resilient Ecosystems and Livelihoods (CREL) project, a five-year $35 million program to involve local communities in the management of key ecosystems and develop alternative livelihoods for them to reduce dependence on protected area resources. He will also “meet government officials, including the ministers for agriculture and Environment and Forests to further the partnership between the US and Bangladesh through development assistance, with a particular focus on climate change and gender,” <a href=\"http://www.thefinancialexpress-bd.com/index.php?ref=MjBfMDNfMjZfMTNfMV84OF8xNjQ0OTA=\">Financial Express</a> reports.</p>\n<p>In its “India Ink” blog, the <a href=\"http://india.blogs.nytimes.com/2013/03/26/a-conversation-with-u-s-a-i-d-administrator-rajiv-shah/\">New York Times</a> interviewed USAID Administrator <a href=\"http://www.usaid.gov/who-we-are/organization/rajiv-shah\">Rajiv Shah</a> on “his recent trip to Mumbai about transformations in the development sector, the function of the private sector in development work and the aid agency’s new programs and partnerships aimed at reducing preventable child deaths.” During the Q&amp;A session, Dr. Shah explained among other things that now, the agency is focused “on using our <a href=\"http://www.usaid.gov/india\">India</a> mission as a development innovation laboratory to try and find those partners in the private sector, scientists and entrepreneurs who are creating great new solutions for development and then helping them apply those solutions here in India but also elsewhere in the world.”</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/03/834-460x305.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/834-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/834-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/834-460x305.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/834-600x398.jpg"
+    ],
+    [
+     800,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/834.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bangladesh",
+   "name": "Bangladesh"
+  },
+  {
+   "slug": "child-survival",
+   "name": "Child survival"
+  },
+  {
+   "slug": "climate-change",
+   "name": "climate change"
+  },
+  {
+   "slug": "don-steinberg",
+   "name": "Don Steinberg"
+  },
+  {
+   "slug": "financial-express",
+   "name": "Financial Express"
+  },
+  {
+   "slug": "india",
+   "name": "India"
+  },
+  {
+   "slug": "mumbai",
+   "name": "Mumbai"
+  },
+  {
+   "slug": "new-york-times",
+   "name": "New York Times"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  },
+  {
+   "slug": "south-sudan",
+   "name": "South Sudan"
+  },
+  {
+   "slug": "sudan-tribune",
+   "name": "Sudan Tribune"
+  },
+  {
+   "slug": "world-water-day",
+   "name": "World Water Day"
+  }
+ ],
+ "words": 300,
+ "key": "/2013/03/in-the-news-59",
+ "year": "2013",
+ "month": "03",
+ "slug": "in-the-news-59",
+ "original": "https://blog.usaid.gov/2013/03/in-the-news-59/",
+ "capture": "20230402052801",
+ "listed": true,
+ "first_good": "20130403160231",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240613203724"
+}

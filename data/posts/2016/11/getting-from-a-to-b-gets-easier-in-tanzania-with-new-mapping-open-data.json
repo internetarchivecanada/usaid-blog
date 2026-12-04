@@ -1,0 +1,95 @@
+{
+ "title": "Getting from A to B Gets Easier in Tanzania with New Mapping Open Data",
+ "design": "later",
+ "author": "Andrew Inglis and Marasi Mwencha",
+ "author_slug": "rhohmann",
+ "date": "2016-11-14",
+ "html": "<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>To help the Tanzanian Government optimize its health supply chain transport system, the USAID | DELIVER PROJECT mapped the country. / Photo Courtesy of John Snow, Inc</figcaption></figure>\n<p>Pretend, for a moment, that you’re a truck driver in a developing country and tasked with making a delivery to an unfamiliar location. It’s important that you get there on time, because you’re delivering medical supplies to a community that really needs them and any delay on your part could impact treatment of patients. How would you reach your destination?</p>\n<p>If you immediately thought you’d use your smartphone or other satellite global positioning system (GPS) device to find your way, that’s because these tools have become ubiquitous in developed countries. While mobile phone usage has exploded in recent years in sub-Saharan Africa and other parts of the developing world, accurate digital maps and time estimates for travel are not always available. In many places, the data it takes to build a good road map is missing, and you may find your GPS directing you onto a rural “road” that is little more than a dirt path.</p>\n<p><img-here n=\"1\"></p>\n<h3>Maps Matter for Health</h3>\n<p>When it comes to medical supplies, these transit challenges can add up to serious gaps in health care for rural people. That’s why a USAID project in Tanzania took on the challenge of mapping more than 30,000 kilometers of road connecting more than 5,600 health facilities across the country.</p>\n<p>The <a href=\"http://deliver.jsi.com/\">USAID | DELIVER PROJECT</a>, which partners with government health ministries and other organizations to improve health in developing countries by increasing access to health supplies, was asked by the Government of Tanzania in 2014 to help improve how it delivered health care supplies. Almost half the roads in Tanzania were not online, making medical supply delivery unpredictable and unreliable.</p>\n<p>To improve the system, we partnered with Tanzania’s Medical Stores Department (MSD) to analyze delivery routes and available transport resources. Although MSD had a comprehensive list of facilities across the country, about 30 percent did not have a validated geocode, making them difficult to find unless you asked a local how to get there!</p>\n<p>While a digital map of Tanzania’s road network existed, it was incomplete. Truck drivers trying to get supplies from MSD to faraway clinics did not know if the route they chose was reliable or how much time a route would take to navigate.</p>\n<h3>A Mapping Solution that Yielded Dividends</h3>\n<p>Fortunately, if you install a tracking device on trucks headed out for delivery, you can amass a large amount of GPS data quickly. And that’s just what we did. Using GPS data from devices recently installed on MSD trucks, our team was able to mark the unmapped secondary road network showing what routes were navigable across the entire country. We also classified all roads in terms of travel speeds. This data was then used to analyze the distribution of health supplies and determine how best to plan and route each shipment.</p>\n<figure class=\"alignright\"><img-here n=\"2\"><figcaption>Given the huge variations in speeds between the wet and dry seasons, particularly on dirt roads, prior to the online mapping, drivers determined their delivery routes based on guesswork and a general perception of what routes would be fastest.<br>Photo courtesy of the Tanzania Medical Stores Department</figcaption></figure>\n<p>And we didn’t stop there. When MSD and Tanzania’s Ministry of Health and Social Welfare saw the program in action, they immediately recognized its value beyond the health logistics system and asked that we expand its scope across the country. With MSD, we developed a plan to release the roads data and make it available for public use without compromising program information. We joined forces with <a href=\"https://hotosm.org/\">Humanitarian OpenStreetMap Team</a>, a global community of mappers, and <a href=\"http://ramanihuria.org/\">Ramani Huria</a>, a community mapping group in Dar es Salaam, to upload the Tanzania data area-by-area, making it accessible to everyone around the globe.</p>\n<p>Now, this digital map can be used not just by those delivering medical supplies, but also by food producers transporting crops to market, tour operators showcasing Tanzania’s spectacular wildlife, and others engaged in commerce who are driving Tanzania’s economic growth and development. With a comprehensive digital road map at their disposal, these businesses can better plan and operate. We think that’s a win for mappers, businesses, consumers and anyone else getting from point A to point B.</p>\n<figure class=\"alignleft\"><img-here n=\"3\"><figcaption>Before and After: Tanzania’s Road Network</figcaption></figure>\n<h3>ABOUT THE AUTHORS</h3>\nAndrew Inglis leads the effort to use geographic information systems (GIS) in Tanzania to improve supply chain design and effectiveness at John Snow Inc. for the USAID | DELIVER PROJECT. The DELIVER PROJECT improves health outcomes in developing countries by increasing the availability of health supplies.\n<p>Marasi Mwencha is a supply chain program manager with JSI in Tanzania, overseeing engagement on the Global Health Supply Chain Technical Assistance (GHSC-TA) and inSupply projects in Tanzania. He is a technology and data enthusiast who enjoys leveraging innovative practices, including modelling to optimize and strengthen health systems.</p>\n\n<h3>Related Links:</h3>\n<ul>\n<li>Learn more about <a href=\"http://www.jsi.com/JSIInternet/Resources/publication/display.cfm?txtGeoArea=INTL&amp;id=16894&amp;thisSection=Resources\">work to deliver medical supplies in Tanzania</a></li>\n<li>Get involved in open mapping through USAID’s <a href=\"http://www.youthmappers.org/\">YouthMappers</a> program</li>\n</ul>",
+ "images": [
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/11/Truck-coming-off-boat-e1479161190263.jpg",
+   "alt": "To help the Tanzanian Government optimize its health supply chain transport system, the USAID | DELIVER PROJECT mapped the country. / Photo Courtesy of John Snow, Inc",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/11/TZ-Treacherous-crossing-e1479223703718.jpg",
+   "alt": "TZ Treacherous crossing",
+   "srcset": [],
+   "align": "alignleft"
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/11/TZ-rainy-season-roads.jpg",
+   "alt": "Given the huge variations in speeds between the wet and dry seasons, particularly on dirt roads, prior to the online mapping, drivers determined their delivery routes based on guesswork and a general perception of what routes would be fastest. Photo courtesy of the Tanzania Medical Stores Department",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2016/11/TZ-rainy-season-roads-300x415.jpg"
+    ],
+    [
+     341,
+     "https://blog.usaid.gov/wp-content/uploads/2016/11/TZ-rainy-season-roads.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/11/tanzania_before_after.jpg",
+   "alt": "Before and After: Tanzania’s Road Network",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2016/11/tanzania_before_after-300x232.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2016/11/tanzania_before_after-600x463.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2016/11/tanzania_before_after.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "gis",
+   "name": "GIS"
+  },
+  {
+   "slug": "mapping",
+   "name": "Mapping"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "words": 840,
+ "key": "/2016/11/getting-from-a-to-b-gets-easier-in-tanzania-with-new-mapping-open-data",
+ "year": "2016",
+ "month": "11",
+ "slug": "getting-from-a-to-b-gets-easier-in-tanzania-with-new-mapping-open-data",
+ "original": "https://blog.usaid.gov/2016/11/getting-from-a-to-b-gets-easier-in-tanzania-with-new-mapping-open-data/",
+ "capture": "20230515031136",
+ "listed": true,
+ "first_good": "20161116145619",
+ "captures": 43,
+ "later_status": "200",
+ "later_ts": "20241212195006"
+}

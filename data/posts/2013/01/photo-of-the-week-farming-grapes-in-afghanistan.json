@@ -1,0 +1,66 @@
+{
+ "title": "Photo of the Week: Farming Grapes in Afghanistan",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-01-08",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2013/01/photo-of-the-week-farming-grapes-in-afghanistan/grapes/\"><img-here n=\"0\"></a><figcaption>Two farmers in Afghanistan. Photo Credit: USAID/Afghanistan</figcaption></figure>\n<p>Over 22 varieties of grapes were planted on the Afghan’s Ministry of Agriculture’s research farm to establish a grape foundation nursery. USAID-funded projects introduced trellising, a practice that increases the quality of grapes and overall yields.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/01/grapes-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/grapes-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/grapes-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/grapes-460x306.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/grapes.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "grapes",
+   "name": "grapes"
+  }
+ ],
+ "words": 43,
+ "key": "/2013/01/photo-of-the-week-farming-grapes-in-afghanistan",
+ "year": "2013",
+ "month": "01",
+ "slug": "photo-of-the-week-farming-grapes-in-afghanistan",
+ "original": "https://blog.usaid.gov/2013/01/photo-of-the-week-farming-grapes-in-afghanistan/",
+ "capture": "20210803223807",
+ "listed": false,
+ "first_good": "20130114040710",
+ "captures": 17,
+ "later_status": "404",
+ "later_ts": "20220528001908"
+}

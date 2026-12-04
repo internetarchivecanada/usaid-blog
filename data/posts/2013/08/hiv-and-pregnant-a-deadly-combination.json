@@ -1,0 +1,102 @@
+{
+ "title": "HIV+ and Pregnant: A Deadly Combination?",
+ "design": "later",
+ "author": "Jennifer Albertini, Karen Fogg, Allisyn Moran",
+ "author_slug": "lpa-admin",
+ "date": "2013-08-08",
+ "html": "<p>Since 1990, the global number of maternal deaths has declined by almost half to 287,000 per year. Increased access to family planning and improved maternity care, including emergency care when needed, have played a significant part in this reduction. At the same time, the number of people dying from AIDS-related deaths has been declining since the 2000s because of access to life-saving antiretroviral therapy (ARVs) and a decline in HIV prevalence. Nonetheless, these positive trends are masking a troubling reality for many women in <a href=\"http://www.usaid.gov/where-we-work/africa\">Sub-Saharan Africa</a>. According to <a href=\"http://journals.lww.com/aidsonline/Fulltext/2013/06190/The_contribution_of_HIV_to_pregnancy_related.12.aspx\">new estimates</a>, <strong>HIV-positive pregnant women had 8 times the risk of death during pregnancy</strong> than HIV-negative pregnant women.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>A couple from Nigeria holds their 5-month-old HIV-negative baby. Photo credit: Deidre Schoo, International Center for AIDS Care and Treatment Programs, Columbia University School of Public Health</figcaption></figure>\n<p>It’s a sobering statistic, and it calls both the HIV and maternal health communities to joint action. But what can be done? How can we improve HIV and maternal health programs to save the lives of these women? Unfortunately, the answer is unsatisfying. We just don’t know the solution…yet. Certainly the provision of ARVs to HIV-positive pregnant women for her health and the health of her child is a vital piece of the puzzle. Many countries are shifting their strategies to reach these women by providing lifelong treatment for pregnant women living with HIV. However, ARVs are probably not the entire answer as HIV-positive pregnant women also have an increased risk for complications relating to other co-infections like tuberculosis, sepsis, and pneumonia. Questions remain, and more research on the nexus of HIV and pregnancy is necessary.</p>\n<p>In an effort to move the HIV and maternal health communities to action, USAID, CDC, and the Maternal Health Task Force convened a meeting in early June on “Maternal Health, HIV and AIDS: Examining Research through a Programmatic Lens.” We brought together technical experts from around the world who have been investigating the intersection of HIV and maternal health. We were electrified by the dynamic group and the data presented on topics ranging from causes of maternal deaths, stigma and discrimination in health services, and tough considerations around <a href=\"http://www.huffingtonpost.com/ambassador-eric-goosby-md/option-b-plus-hiv-free-generation_b_3255047.html\">Option B+</a>. A smaller group committed to develop a formal research agenda to outline the priority questions that remain.</p>\n<p>This meeting was just the beginning of the dialogue, and we’d like to invite you to participate in the conversation and add to the evidence base as we move forward. The full content of the meeting is available online at the <a href=\"http://www.maternalhealthtaskforce.org/hiv-aids-meetings\">Maternal Health Task Force’s website</a>. We continue to seek the latest resources, research findings, and publications from around the world on this topic. To read more on the subject, find relevant news and publications, and suggest additional resources, see <a href=\"http://www.maternalhealthtaskforce.org/hiv-aids-meetings\">here</a>. Finally, watch for more news from USAID as we continue these important discussions and learn more from sub-Saharan African countries that are tackling this issue.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/08/5856806526_3a28bddc3b-460x306.jpg",
+   "alt": "A couple from Nigeria holds their 5-month-old HIV-negative baby. Photo credit: Deidre Schoo, International Center for AIDS Care and Treatment Programs, Columbia University School of Public Health",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/5856806526_3a28bddc3b-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/5856806526_3a28bddc3b-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/5856806526_3a28bddc3b-460x306.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/5856806526_3a28bddc3b.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "antiretroviral",
+   "name": "Antiretroviral"
+  },
+  {
+   "slug": "family-planning",
+   "name": "Family planning"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "hiv-positive",
+   "name": "HIV-positive"
+  },
+  {
+   "slug": "maternal-health",
+   "name": "Maternal Health"
+  },
+  {
+   "slug": "maternal-health-taskforce",
+   "name": "Maternal Health Taskforce"
+  },
+  {
+   "slug": "maternity-care",
+   "name": "maternity care"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 487,
+ "key": "/2013/08/hiv-and-pregnant-a-deadly-combination",
+ "year": "2013",
+ "month": "08",
+ "slug": "hiv-and-pregnant-a-deadly-combination",
+ "original": "https://blog.usaid.gov/2013/08/hiv-and-pregnant-a-deadly-combination/",
+ "capture": "20230605161207",
+ "listed": true,
+ "first_good": "20130813015708",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20240617162658"
+}

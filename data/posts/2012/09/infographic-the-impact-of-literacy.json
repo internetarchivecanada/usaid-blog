@@ -1,0 +1,66 @@
+{
+ "title": "Infographic: The Impact of Literacy",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-09-05",
+ "html": "<p><a href=\"http://allchildrenreading.org/wordpress/wp-content/uploads/2013/12/acr_infographic_final.pdf\"><img-here n=\"0\"></a></p>\n<p>Ever think about the impact literacy can have on the developing world? Check out this great <a href=\"http://allchildrenreading.org/wordpress/wp-content/uploads/2013/12/acr_infographic_final.pdf\">infographic</a> that spells out the impact of literacy on future generations. Read about the effect of education on health, economic growth, and stability. Don’t miss <a href=\"http://allchildrenreading.org/events\">International Literacy Day</a> which we will livestream on Friday, September 7th at 9:15 am EST.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/09/acr_infographic_final-460x297.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/acr_infographic_final-150x97.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/acr_infographic_final-240x155.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/acr_infographic_final-460x297.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/acr_infographic_final-600x388.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "international-literacy-day",
+   "name": "International Literacy Day"
+  },
+  {
+   "slug": "literacy",
+   "name": "Literacy"
+  }
+ ],
+ "words": 56,
+ "key": "/2012/09/infographic-the-impact-of-literacy",
+ "year": "2012",
+ "month": "09",
+ "slug": "infographic-the-impact-of-literacy",
+ "original": "https://blog.usaid.gov/2012/09/infographic-the-impact-of-literacy/",
+ "capture": "20230327223305",
+ "listed": true,
+ "first_good": "20120909032646",
+ "captures": 39,
+ "later_status": "200",
+ "later_ts": "20241206100747"
+}

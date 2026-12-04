@@ -1,0 +1,52 @@
+{
+ "title": "Video of the Week: mWomen Design Challenge",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-10-09",
+ "html": "<video-here kind=\"youtube\" id=\"IFodJOSqr5c\"></video-here>\n<p>The GSMA mWomen Programme asks ‘What if we designed smartphones with the needs of resource-poor women in mind?’ and encourages innovators around the world to design an Android Launcher to do just that.</p>\n<p>Visit the <a href=\"http://designchallenge.mwomen.org/\">mWomen Design Challenge</a> to learn more.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "IFodJOSqr5c"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "challenge",
+   "name": "Challenge"
+  },
+  {
+   "slug": "mobile",
+   "name": "mobile"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 41,
+ "key": "/2012/10/video-of-the-week-mwomen-design-challenge",
+ "year": "2012",
+ "month": "10",
+ "slug": "video-of-the-week-mwomen-design-challenge",
+ "original": "https://blog.usaid.gov/2012/10/video-of-the-week-mwomen-design-challenge/",
+ "capture": "20230328160918",
+ "listed": true,
+ "first_good": "20121010172303",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240421091955"
+}

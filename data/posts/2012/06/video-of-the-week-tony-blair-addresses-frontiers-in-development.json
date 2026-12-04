@@ -1,0 +1,48 @@
+{
+ "title": "Video of the Week: Tony Blair addresses Frontiers in Development",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-06-11",
+ "html": "<video-here kind=\"youtube\" id=\"ZFroIXlBxXA\"></video-here>\n<p>Live from the conference:  Tony Blair addresses the crowd at Frontiers in Development with a message on global development in 2012. For real time conference highlights, watch our <a href=\"http://frontiers.usaid.gov/frontiers/live-video\">livestream</a> of the event and follow <a href=\"http://www.twitter.com/#!/search/developmentis\">#DevelopmentIs</a> on Twitter.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "ZFroIXlBxXA"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "tony-blair",
+   "name": "Tony Blair"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 37,
+ "key": "/2012/06/video-of-the-week-tony-blair-addresses-frontiers-in-development",
+ "year": "2012",
+ "month": "06",
+ "slug": "video-of-the-week-tony-blair-addresses-frontiers-in-development",
+ "original": "https://blog.usaid.gov/2012/06/video-of-the-week-tony-blair-addresses-frontiers-in-development/",
+ "capture": "20230330080133",
+ "listed": true,
+ "first_good": "20120613173559",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20231211025458"
+}

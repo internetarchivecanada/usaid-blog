@@ -1,0 +1,48 @@
+{
+ "title": "The Important Role of Women in Feeding the World’s Population",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-09-26",
+ "html": "<p>In this <a href=\"http://www.feedthefuture.gov\">Feed the Future</a> video, narrator Matt Damon discusses the importance of increasing food production around the world and notes the importance of equipping women with the right tools, training, and technology to see as much as a 30 percent increase in food production. Feed the Future is the U.S. global hunger and food security initiative.</p>\n<video-here kind=\"youtube\" id=\"yW2Ypk25iqY\"></video-here>\n<p><em>Visit <a href=\"http://www.state.gov/video\">http://www.state.gov/video</a> for more video and text transcript.</em></p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "yW2Ypk25iqY"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 65,
+ "key": "/2011/09/the-important-role-of-women-in-feeding-the-worlds-population",
+ "year": "2011",
+ "month": "09",
+ "slug": "the-important-role-of-women-in-feeding-the-worlds-population",
+ "original": "https://blog.usaid.gov/2011/09/the-important-role-of-women-in-feeding-the-worlds-population/",
+ "capture": "20230602163342",
+ "listed": true,
+ "first_good": "20111016150834",
+ "captures": 21,
+ "later_status": "200",
+ "later_ts": "20240705072951"
+}

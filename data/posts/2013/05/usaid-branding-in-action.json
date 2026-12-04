@@ -1,0 +1,238 @@
+{
+ "title": "USAID Branding in Action",
+ "design": "later",
+ "author": "Kamyl Bazbaz, Press Director and Spokeperson, USAID",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-10",
+ "html": "<p>A visible expression of the good will of the American people, USAID assistance around the world proudly bears the USAID logo. It serves to build positive public opinion in the countries where we work, by showing how the United States is assisting those in need. USAID’s partners are required to brand and mark their program activities as from the American people, except in specific circumstances when, for example, branding and marking may pose undue risk to staff and beneficiaries.</p>\n<p>In the examples below, see how vouchers, locally procured food, and others show the generosity of the United States. All images were taken by Food for Peace staff, USAID.</p>\n<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>Food voucher distributed to families in Pakistan in 2011, for use in local markets to buy food.</figcaption></figure>\n<figure class=\"aligncenter\"><img-here n=\"1\"><figcaption>Food available for purchase in a local market through a food voucher program in Benin.</figcaption></figure>\n<figure class=\"aligncenter\"><img-here n=\"2\"><figcaption>Locally sourced food from the Democratic Republic of the Congo has been distributed in some of the most insecure areas of the country, to helped internally displaced persons (IDPs).</figcaption></figure>\n<figure class=\"aligncenter\"><img-here n=\"3\"><figcaption>Bag for locally purchased cornmeal, given to IDPs in Goma, North Kivu province.</figcaption></figure>\n<figure class=\"aligncenter\"><img-here n=\"4\"><figcaption>American farmers are and will continue to play an important role in feeding hungry people around the world. These lentils were purchased in the United States.</figcaption></figure>\n<figure class=\"aligncenter\"><img-here n=\"5\"><figcaption>Ready-to-use therapeutic food locally purchased in Pakistan.</figcaption></figure>\n<figure class=\"aligncenter\"><img-here n=\"6\"><figcaption>RUTF purchased in the United States.</figcaption></figure>\n<p>Learn more about USAID’s new model for <a href=\"http://www.usaid.gov/foodaidreform\">food aid reform</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/foodvoucher-460x345.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodvoucher-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodvoucher-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodvoucher-240x180.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodvoucher-460x345.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodvoucher-600x450.jpg"
+    ],
+    [
+     1600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodvoucher.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/Benin-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Benin-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Benin-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Benin-460x306.jpg"
+    ],
+    [
+     494,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Benin.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/DRC-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/DRC-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/DRC-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/DRC-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/DRC-600x400.jpg"
+    ],
+    [
+     624,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/DRC.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/locally_sourced_food-343x460.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     112,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/locally_sourced_food-112x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/locally_sourced_food-240x321.jpg"
+    ],
+    [
+     343,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/locally_sourced_food-343x460.jpg"
+    ],
+    [
+     478,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/locally_sourced_food.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/USAID.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/USAID-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/USAID-240x160.jpg"
+    ],
+    [
+     457,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/USAID.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/Pakistan-345x460.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     112,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Pakistan-112x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Pakistan-240x320.jpg"
+    ],
+    [
+     345,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Pakistan-345x460.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Pakistan-600x800.jpg"
+    ],
+    [
+     624,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/Pakistan.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/foodbranding-343x460.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     112,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodbranding-112x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodbranding-240x321.jpg"
+    ],
+    [
+     343,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodbranding-343x460.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodbranding-600x802.jpg"
+    ],
+    [
+     624,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/foodbranding.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "branding",
+   "name": "branding"
+  },
+  {
+   "slug": "food-aid",
+   "name": "Food Aid"
+  },
+  {
+   "slug": "food-assistance",
+   "name": "Food Assistance"
+  },
+  {
+   "slug": "food-for-peace",
+   "name": "Food for Peace"
+  },
+  {
+   "slug": "food-vouchers",
+   "name": "Food vouchers"
+  },
+  {
+   "slug": "humanitarian-assistance-2",
+   "name": "humanitarian assistance"
+  },
+  {
+   "slug": "locally-sourced-food",
+   "name": "locally sourced food"
+  },
+  {
+   "slug": "ready-to-use",
+   "name": "ready-to-use"
+  },
+  {
+   "slug": "usaid-logo",
+   "name": "USAID logo"
+  }
+ ],
+ "words": 232,
+ "key": "/2013/05/usaid-branding-in-action",
+ "year": "2013",
+ "month": "05",
+ "slug": "usaid-branding-in-action",
+ "original": "https://blog.usaid.gov/2013/05/usaid-branding-in-action/",
+ "capture": "20220618205712",
+ "listed": true,
+ "first_good": "20140902065910",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20240417084841"
+}

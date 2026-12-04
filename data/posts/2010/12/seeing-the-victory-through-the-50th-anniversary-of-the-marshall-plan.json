@@ -1,0 +1,56 @@
+{
+ "title": "Seeing the Victory Through: The 50th Anniversary of the Marshall Plan",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-12-09",
+ "html": "<p>Watch this historic video from 1997  on the Marshall Plan that was established in 1949 by Secretary of State George C. Marshall based on the urgent need to help the European Recovery after World War II. This video portrays U.S. aid over the years.</p>\n<video-here kind=\"youtube\" id=\"-w39y31KnFA\"></video-here>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "-w39y31KnFA"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "george-c-marshall",
+   "name": "George C. Marshall"
+  },
+  {
+   "slug": "marshall-plan",
+   "name": "Marshall Plan"
+  }
+ ],
+ "words": 44,
+ "key": "/2010/12/seeing-the-victory-through-the-50th-anniversary-of-the-marshall-plan",
+ "year": "2010",
+ "month": "12",
+ "slug": "seeing-the-victory-through-the-50th-anniversary-of-the-marshall-plan",
+ "original": "https://blog.usaid.gov/2010/12/seeing-the-victory-through-the-50th-anniversary-of-the-marshall-plan/",
+ "capture": "20230329132720",
+ "listed": true,
+ "first_good": "20101213031246",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20231210004649"
+}

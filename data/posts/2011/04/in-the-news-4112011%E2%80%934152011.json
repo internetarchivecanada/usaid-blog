@@ -1,0 +1,35 @@
+{
+ "title": "In The News: 4/11/2011–4/15/2011",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2011-04-15",
+ "html": "<p><strong>April 12: </strong>An article in the <a href=\"http://www.bizjournals.com/washington/blog/fedbiz_daily/2011/04/usaid-to-rely-more-on-foreign-firms.html?s=print\">Washington Business Journal</a> wrote that USAID will increasingly give contracts to companies in the countries where the projects are performed. Administrator Shah said that, “Instead of continuing to sign large contracts with large contractors, we are accelerating our funding to local partners who have the cultural knowledge and in-country expertise to deliver lasting, durable growth.”</p>\n<p><strong>April 13: </strong> <a href=\"http://www.voanews.com/policy/editorials/Saving-Lives-at-Birth-119737139.html\">Voice of America</a> reports that USAID has launched “Saving Lives At Birth: A Grand Challenge for Development” in partnership between the Agency, the Norwegian government, the Gates Foundation, Global Challenges Canada, and the World Bank. The Grand Challenge focuses on reducing the number of deaths among mothers and infants in developing countries as part of the drive to improve global health.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "saving-lives",
+   "name": "saving lives"
+  }
+ ],
+ "words": 124,
+ "key": "/2011/04/in-the-news-4112011–4152011",
+ "year": "2011",
+ "month": "04",
+ "slug": "in-the-news-4112011–4152011",
+ "original": "https://blog.usaid.gov/2011/04/in-the-news-4112011%E2%80%934152011/",
+ "capture": "20230327191625",
+ "listed": true,
+ "first_good": "20110420004541",
+ "captures": 32,
+ "later_status": "200",
+ "later_ts": "20240304005539"
+}

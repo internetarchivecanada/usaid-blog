@@ -1,0 +1,64 @@
+{
+ "title": "Video of the Week: Women Mobile Phone Users in Indonesia",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-02-26",
+ "html": "<video-here kind=\"youtube\" id=\"07BCvOWTjYY\"></video-here>\n<p>Today<strong>, </strong>the United States Agency for International Development (USAID), with partners Qtel Group and AusAID, announced the winners of the <a href=\"http://www.gsma.com/mobilefordevelopment/programmes/mwomen\">GSMA mWomen</a> Design Challenge, which aims to redefine the smartphone user experience for resource-poor women in emerging markets.</p>\n<p>The <a href=\"https://designchallenge.mwomen.org/\">GSMA mWomen Design Challenge</a> was created to simplify the smartphone user interface to help overcome reading and technical literacy barriers for women. Twenty-two per cent of women surveyed in Egypt, India, Papua New Guinea and Uganda who do not use mobile phones say it is because they do not know how to use them. Watch this video with women mobile phone users in Indonesia review the winning submissions to the GSMA mWomen Design Challenge.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "07BCvOWTjYY"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "indonesia",
+   "name": "Indonesia"
+  },
+  {
+   "slug": "mobiles",
+   "name": "mobiles"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 114,
+ "key": "/2013/02/video-of-the-week-women-mobile-phone-users-in-indonesia",
+ "year": "2013",
+ "month": "02",
+ "slug": "video-of-the-week-women-mobile-phone-users-in-indonesia",
+ "original": "https://blog.usaid.gov/2013/02/video-of-the-week-women-mobile-phone-users-in-indonesia/",
+ "capture": "20230323172020",
+ "listed": true,
+ "first_good": "20130425023751",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20241207223509"
+}

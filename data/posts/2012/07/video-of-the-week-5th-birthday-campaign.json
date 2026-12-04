@@ -1,0 +1,56 @@
+{
+ "title": "Video of the Week: 5th Birthday Campaign",
+ "design": "later",
+ "author": "USAID Global Health",
+ "author_slug": "sgruber",
+ "date": "2012-07-09",
+ "html": "<video-here kind=\"youtube\" id=\"V4XDKMRavJ0\"></video-here>\n<p>We can work together to end preventable child deaths.  Learn how at <a href=\"http://5thbday.usaid.gov/\">http://5thbday.usaid.gov</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "V4XDKMRavJ0"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "5th-bday",
+   "name": "5th Bday"
+  },
+  {
+   "slug": "child-mortality",
+   "name": "Child Mortality"
+  },
+  {
+   "slug": "child-survival",
+   "name": "Child survival"
+  }
+ ],
+ "words": 14,
+ "key": "/2012/07/video-of-the-week-5th-birthday-campaign",
+ "year": "2012",
+ "month": "07",
+ "slug": "video-of-the-week-5th-birthday-campaign",
+ "original": "https://blog.usaid.gov/2012/07/video-of-the-week-5th-birthday-campaign/",
+ "capture": "20221204153023",
+ "listed": true,
+ "first_good": "20130305114402",
+ "captures": 21,
+ "later_status": "",
+ "later_ts": ""
+}

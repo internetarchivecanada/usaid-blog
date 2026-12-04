@@ -1,0 +1,91 @@
+{
+ "title": "FrontLines: Depleting Resources",
+ "design": "later",
+ "author": "Angela Rucker, FrontLines",
+ "author_slug": "lpa-admin",
+ "date": "2013-12-19",
+ "html": "<p><a href=\"http://www.usaid.gov/news-information/frontlines/depleting-resources/\"><img-here n=\"0\"></a></p>\n<p>Read the <a href=\"http://www.usaid.gov/news-information/frontlines/depleting-resources/\">latest edition of USAID’s <em>FrontLines</em></a> to learn more about the Agency’s long-standing investments in biodiversity conservation and natural resources management. Some highlights:</p>\n<ul>\n<li>A new generation of Cambodians is now living on forest land that has been<a href=\"http://www.usaid.gov/news-information/frontlines/depleting-resources/new-generation-now-living-confidence-cambodia\"> officially recognized and titled to them</a>. More confident in their present, they are working now to prevent deforestation and conserve the land for future generations.</li>\n<li>Community-based conservation is making<a href=\"http://www.usaid.gov/news-information/frontlines/depleting-resources/jane-goodalls-win-win\"> life better for people in western Tanzania</a> who rely on the Miombo forests as workplace, fuel station, medicine cabinet and, most importantly, home.</li>\n<li>The end of a typical day at the office for the Palawan NGO Network in the Philippines finds a desk of oily chainsaws piled to the ceiling. Find out <a href=\"http://www.usaid.gov/news-information/frontlines/depleting-resources/conservation-development\">more from USAID’s Scott Lampman</a> about what it takes to curb illegal logging in this country’s vital forests.</li>\n<li>Preserving natural resources is good for people, animals, plants and, sometimes, the bottom line. <a href=\"http://www.usaid.gov/news-information/frontlines/depleting-resources/jordans-natural-bounty-becomes-boon-locals-and\">Ecotourism establishments in Jordan</a> are helping their nearby communities prosper and allowing tourists a chance to see endangered creatures like the Arabian oryx, the Houbara Bustard and the Saker falcon.</li>\n<li>Click on <em>FrontLines</em>‘ <a href=\"http://www.usaid.gov/news-information/frontlines/depleting-resources/podcast-ghana-tree-tops\">new podcast</a>, which takes listeners on an adventure high above the treetops of a part of Ghana that is one of the world’s 22 critical biodiversity hot spots.</li>\n</ul>\n<p>If you want an e-mail reminder in your inbox when the latest issue of FrontLines has been posted online, <a href=\"http://www.usaid.gov/stayconnected/listserv\">subscribe here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/12/FL-Depleting-Blog-Banner-w-logo-460x307.jpg",
+   "alt": "FrontLines November-December 2013: Depleting Resources",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/FL-Depleting-Blog-Banner-w-logo-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/FL-Depleting-Blog-Banner-w-logo-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/FL-Depleting-Blog-Banner-w-logo-460x307.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/FL-Depleting-Blog-Banner-w-logo-600x400.jpg"
+    ],
+    [
+     675,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/FL-Depleting-Blog-Banner-w-logo.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "biodiversity",
+   "name": "Biodiversity"
+  },
+  {
+   "slug": "climate-change",
+   "name": "climate change"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "forestry",
+   "name": "Forestry"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "natural-resources",
+   "name": "Natural Resources"
+  },
+  {
+   "slug": "tourism",
+   "name": "Tourism"
+  }
+ ],
+ "words": 237,
+ "key": "/2013/12/frontlines-depleting-resources",
+ "year": "2013",
+ "month": "12",
+ "slug": "frontlines-depleting-resources",
+ "original": "https://blog.usaid.gov/2013/12/frontlines-depleting-resources/",
+ "capture": "20230530085138",
+ "listed": true,
+ "first_good": "20150907023406",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20240227144555"
+}

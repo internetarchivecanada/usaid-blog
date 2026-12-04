@@ -1,0 +1,87 @@
+{
+ "title": "Picture of the Week: Increased Agricultural Productivity in Haiti",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-10-27",
+ "html": "<p><img-here n=\"0\"></p>\n<p>A farmer shows an example of a pepper grown at a farm that is part of a USAID WINNER project in Kenscoff, outside of Port-au-Prince, <a href=\"http://www.usaid.gov/haiti\">Haiti</a>. The Watershed Initiative for National Natural Environmental Resources program or WINNER for short, is a five-year, $126 million program funded by USAID to increase productivity in the country’s ailing agricultural sector.  Photo is from Kendra Helmer/USAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/10/Haiti-pic-of-the-week.jpg",
+   "alt": "A farmer shows an example of a pepper grown at a farm that is part of a USAID WINNER project in Kenscoff, outside of Port-au-Prince, Haiti, on Oct. 6. Photo Credit: Kendra Helmer/USAID",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/Haiti-pic-of-the-week-300x227.jpg"
+    ],
+    [
+     720,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/Haiti-pic-of-the-week.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "farm",
+   "name": "Farm"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "natural-resources",
+   "name": "Natural Resources"
+  },
+  {
+   "slug": "pic-of-the-week",
+   "name": "Pic of the Week"
+  }
+ ],
+ "words": 63,
+ "key": "/2010/10/photo-increased-agricultural-productivity-in-haiti",
+ "year": "2010",
+ "month": "10",
+ "slug": "photo-increased-agricultural-productivity-in-haiti",
+ "original": "https://blog.usaid.gov/2010/10/photo-increased-agricultural-productivity-in-haiti/",
+ "capture": "20230609003737",
+ "listed": true,
+ "first_good": "20161218033242",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20240417083205"
+}

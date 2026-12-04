@@ -1,0 +1,52 @@
+{
+ "title": "Video of the Week: “Bosnia Moves Forward”",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-07-02",
+ "html": "<video-here kind=\"youtube\" id=\"0gTgrfF9xiw\"></video-here><br>\n<a href=\"http://www.usaid.gov/bosnia\">Bosnia and Herzegovina</a> endured a devastating war from 1992-1995. In the aftermath, the country not only underwent post-war reconstruction, but also launched the transition from a Socialist system to a system of democratic governance. As local governments work to overcome the challenges posed by reconstruction, democracy-building, and the global economic downturn, the Governance Accountability Project, Phase II, has been working with 72 municipalities across Bosnia – comprising nearly 60 percent of the country’s population – to improve the quality of life for members of their communities.",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "0gTgrfF9xiw"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bosnia",
+   "name": "Bosnia"
+  },
+  {
+   "slug": "democracy",
+   "name": "Democracy"
+  },
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  }
+ ],
+ "words": 86,
+ "key": "/2012/07/video-of-the-week-bosnia-moves-forward",
+ "year": "2012",
+ "month": "07",
+ "slug": "video-of-the-week-bosnia-moves-forward",
+ "original": "https://blog.usaid.gov/2012/07/video-of-the-week-bosnia-moves-forward/",
+ "capture": "20230325054258",
+ "listed": true,
+ "first_good": "20120705054927",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20240527012859"
+}

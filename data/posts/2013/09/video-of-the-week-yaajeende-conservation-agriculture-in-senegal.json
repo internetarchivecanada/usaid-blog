@@ -1,0 +1,56 @@
+{
+ "title": "Video of the Week: Yaajeende Conservation Agriculture in Senegal",
+ "design": "later",
+ "author": "USAID/Senegal",
+ "author_slug": "lrodriguez",
+ "date": "2013-09-10",
+ "html": "<video-here kind=\"youtube\" id=\"HIQrW-G5ddU\"></video-here>\n<p>BioReclam is a major activity being conducted with vulnerable women to provide them with access to land for producing food and earning income during the rainy season. The project works with Communities to allocate abandoned lands to vulnerable people, This land is being reclaimed using a package of innovative techniques and is used to produce lucrative, low maintenance crops rich in micronutrients such as Okra and Hibiscus (leaves and flowers). These crops/varieties are selected to be particularly rich in Iron and Zinc. Learn more about we are doing in <a href=\"http://www.usaid.gov/news-information/videos/node/56456\">Senegal</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "HIQrW-G5ddU"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "senegal",
+   "name": "Senegal"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 91,
+ "key": "/2013/09/video-of-the-week-yaajeende-conservation-agriculture-in-senegal",
+ "year": "2013",
+ "month": "09",
+ "slug": "video-of-the-week-yaajeende-conservation-agriculture-in-senegal",
+ "original": "https://blog.usaid.gov/2013/09/video-of-the-week-yaajeende-conservation-agriculture-in-senegal/",
+ "capture": "20230609012718",
+ "listed": true,
+ "first_good": "20140112081518",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20250101183855"
+}

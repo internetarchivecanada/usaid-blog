@@ -1,0 +1,87 @@
+{
+ "title": "Webinar to Highlight How Extension, Technology, and Behavior Change Combine to Improve Agriculture and Nutrition",
+ "design": "later",
+ "author": "John Nicholson, SPRING Knowledge Management Manager, JSI Research and Training Institute, and Kristina Beall, SPRING SBCC Project Officer, The Manoff Group",
+ "author_slug": "lpa-admin",
+ "date": "2013-12-17",
+ "html": "<p><em>This blog post is by John Nicholson, SPRING Knowledge Management Manager, JSI Research and Training Institute, and Kristina Beall, SPRING SBCC Project Officer, The Manoff Group.  SPRING is funded by the United States Agency for International Development (USAID) and helps to strengthen country efforts to scale up high-impact nutrition practices and policies.</em></p>\n<p>Leveraging the power of social capital and technology, <a href=\"http://www.digitalgreen.org/\">Digital Green</a> has pioneered the use of low-cost, community videos as an agriculture extension tool that allows farmers to record and share successful techniques with other farmers in their community. The work began as a part of Microsoft Research India’s Technology for Emerging Markets team in 2006, eventually spinning off into the non-governmental organization (NGO), Digital Green. This young, dynamic NGO has already helped produce over 2,600 videos that have been shared with more than 150,000 rural households across India, Ethiopia, Tanzania, and Ghana. Digital Green’s grassroots approach — producing context-specific videos by the community and for the community—improves the efficiency of existing agricultural development efforts <a href=\"http://itidjournal.org/index.php/itid/article/view/322/145\">by a factor of ten times, per dollar spent</a>.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2013/12/gh_blog_121313jpg.jpg\"><img-here n=\"0\"></a><figcaption>Example of Digital Green video production</figcaption></figure>\n<p>USAID’s global nutrition project, Strengthening Partnerships, Results, and Innovations in Nutrition Globally (<a href=\"http://www.spring-nutrition.org/\">SPRING</a>), is partnering with Digital Green in Odisha, India, to test the feasibility of adapting this video-based methodology specifically to promote high-impact maternal, infant and young child nutrition, and hygiene practices. Under the SPRING/Digital Green model, a local NGO partner – VARRAT – has worked in Keonhjar District of Odisha to produce 10 videos that showcase key nutrition and hygiene behaviors, often celebrating early adopters of these important nutrition practices. Videos are shared among small community women’s groups on a weekly basis using portable, battery-operated pico projectors. A robust suite of analytic tools, coupled with feedback from community members, then provides Digital Green and its partners with timely data to better target both production and distribution of videos. The collection of <a href=\"http://www.digitalgreen.org/discover/SPRING/Odisha/Oriya/Maternal%20and%20Child%20Nutrition/\">10 nutrition- and hygiene-specific videos</a> produced under this collaboration can be viewed along with the corresponding adoption analytics on the Digital Green website.</p>\n<p>On December 17th, SPRING will host a webinar examining the Digital Green work through a multispectral lens, focusing on their unique approach and the growing partnership to scale-up technology to improve both agricultural and nutrition outcomes. Visit the SPRING website for more information and to register for the <a href=\"http://www.spring-nutrition.org/events/registration/seeds-change-leveraging-community-video-agriculture-and-nutrition-behavior\">webinar</a>.</p>\n<p><em>This webinar is part of SPRING’s continuing collaboration with the Bureau for Food Security and Bureau of Global Health to identify promising approaches to better link nutrition and agriculture.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/12/gh_blog_121313jpg-240x179.jpg",
+   "alt": "Example of Digital Green video production",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/gh_blog_121313jpg-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/gh_blog_121313jpg-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/gh_blog_121313jpg-240x179.jpg"
+    ],
+    [
+     302,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/gh_blog_121313jpg.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2013/12/gh_blog_121313jpg.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  }
+ ],
+ "words": 419,
+ "key": "/2013/12/webinar-to-highlight-how-extension-technology-and-behavior-change-combine-to-improve-agriculture-and-nutrition",
+ "year": "2013",
+ "month": "12",
+ "slug": "webinar-to-highlight-how-extension-technology-and-behavior-change-combine-to-improve-agriculture-and-nutrition",
+ "original": "https://blog.usaid.gov/2013/12/webinar-to-highlight-how-extension-technology-and-behavior-change-combine-to-improve-agriculture-and-nutrition/",
+ "capture": "20230609023355",
+ "listed": true,
+ "first_good": "20131224152658",
+ "captures": 42,
+ "later_status": "200",
+ "later_ts": "20240617212257"
+}

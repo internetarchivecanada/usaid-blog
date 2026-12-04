@@ -1,0 +1,88 @@
+{
+ "title": "Video of the Week: Gift’s Last 10 Years",
+ "design": "later",
+ "author": "Goli Fassihian, Senior Advisor for Public Affairs, Office of HIV/AIDS",
+ "author_slug": "lpa-admin",
+ "date": "2013-12-01",
+ "html": "<p><em><a href=\"http://www.usaid.gov\">USAID</a> is observing World AIDS Day this year by celebrating ten years of our <a href=\"http://www.usaid.gov/what-we-do/global-health/hiv-and-aids\">HIV and AIDS</a> work under <a href=\"http://www.pepfar.gov/\">PEPFAR</a>.</em></p>\n<video-here kind=\"youtube\" id=\"w3X_xZuer5Y\"></video-here>\n\n<p>Meet Gift. Today is her 10<sup>th</sup> birthday and she is celebrating the past decade of her life free of HIV. Thanks to life-saving <a href=\"http://www.usaid.gov/what-we-do/global-health/hiv-and-aids/technical-areas/antiretroviral-therapy\">antiretroviral (ARV) drugs</a> funded by the <a href=\"http://www.pepfar.gov\">President’s Emergency Plan for AIDS Relief (PEPFAR)</a> through the U.S. Agency for International Development (USAID), Gift’s mom – who has been living with HIV – was able to protect Gift from the virus when she was born 10 years ago. <a href=\"http://www.usaid.gov/news-information/videos/node/81171\"><img-here n=\"0\"></a></p>\n<p>Thanks to ARVs, support and care from their local community, and access to other preventive health services, such as voluntary medical male circumcision, Gift and her family have been empowered to live healthy and happy lives.</p>\n\n<p><a href=\"http://www.usaid.gov/news-information/videos/node/81171\">VIDEO: World AIDS Day 2013: Gift’s Last 10 Years</a></p>\n<p>Note: Gift is a fictional character representing families and communities around the world affected by HIV and AIDS.</p>\n<p><em>Follow <a href=\"https://twitter.com/usaidgh\">@USAIDGH</a> on Twitter through World AIDS Day, observed on December 2, for key facts, resources, and photos from our programs and partners and join the conversation using the hashtag <a href=\"https://twitter.com/search?q=%23WAD2013&amp;src=typd&amp;f=realtime\">#WAD2013</a>.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/11/Screen-shot-2013-11-29-at-3.19.28-PM-240x203.png",
+   "alt": "Gift's 10th Birthday",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/Screen-shot-2013-11-29-at-3.19.28-PM-150x127.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/Screen-shot-2013-11-29-at-3.19.28-PM-240x203.png"
+    ],
+    [
+     416,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/Screen-shot-2013-11-29-at-3.19.28-PM.png"
+    ]
+   ],
+   "align": "alignleft"
+  }
+ ],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "w3X_xZuer5Y"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "antiretroviral",
+   "name": "Antiretroviral"
+  },
+  {
+   "slug": "arv",
+   "name": "ARV"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  },
+  {
+   "slug": "pepfar",
+   "name": "PEPFAR"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  },
+  {
+   "slug": "world-aids-day",
+   "name": "World AIDS Day"
+  }
+ ],
+ "words": 186,
+ "key": "/2013/12/video-of-the-week-gifts-last-10-years",
+ "year": "2013",
+ "month": "12",
+ "slug": "video-of-the-week-gifts-last-10-years",
+ "original": "https://blog.usaid.gov/2013/12/video-of-the-week-gifts-last-10-years/",
+ "capture": "20230530083008",
+ "listed": true,
+ "first_good": "20140909060409",
+ "captures": 25,
+ "later_status": "403",
+ "later_ts": "20241215152447"
+}

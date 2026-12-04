@@ -1,0 +1,83 @@
+{
+ "title": "Food Voucher Program Will Assist Sudanese Families",
+ "design": "later",
+ "author": "Angela Stephens",
+ "author_slug": "lpa-admin",
+ "date": "2010-10-12",
+ "html": "<p>Most U.S. food assistance to <a href=\"http://www.usaid.gov/sudan\">Sudan</a> is “in-kind” aid—food that is grown by farmers in the United States, purchased on the open market, then shipped to Sudan. Voucher programs, on the other hand, offer an alternative and complementary approach that gives families access to foods they are already familiar with and boosts local economic activity. Recently, USAID awarded its first grant for a food voucher program in Sudan, a landmark initiative that will nourish hungry families by lowering the cost of life-saving foods already available in local markets.</p>\n<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/10/regional-procurement.jpg\"><img-here n=\"0\"></a><figcaption>Food aid being distributed in Darfur, Sudan, earlier this year. Photo: Rebecca Dobbins/USAID</figcaption></figure>\n<p>This grant, awarded to the <a href=\"http://www.wfp.org/\">World Food Program (WFP)</a>, provides more than $2.25 million for food vouchers that will be distributed to 129,000 people affected by drought in <a href=\"http://www.lib.utexas.edu/maps/africa/txu-oclc-219400066-sudan_pol_2007.jpg\">North Kordofan and North Darfur </a>through the end of the year. Using vouchers worth $8 to $20, families can select a minimum of three food items from approved merchants, alleviating some of the hardship brought on by seasonal drought.</p>\n<p>Overall in 2010, USAID has provided $404 million in food aid to 6.1 million food-insecure people in Sudan.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/10/regional-procurement-300x199.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/regional-procurement-300x199.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/10/regional-procurement-1024x680.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/10/regional-procurement.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "darfur",
+   "name": "Darfur"
+  },
+  {
+   "slug": "food",
+   "name": "Food"
+  },
+  {
+   "slug": "food-aid",
+   "name": "Food Aid"
+  },
+  {
+   "slug": "food-assistance",
+   "name": "Food Assistance"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "food-vouchers",
+   "name": "Food vouchers"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  },
+  {
+   "slug": "world-food-program",
+   "name": "World Food Program"
+  }
+ ],
+ "words": 187,
+ "key": "/2010/10/food-voucher-program-will-assist-sudanese-families",
+ "year": "2010",
+ "month": "10",
+ "slug": "food-voucher-program-will-assist-sudanese-families",
+ "original": "https://blog.usaid.gov/2010/10/food-voucher-program-will-assist-sudanese-families/",
+ "capture": "20230327192228",
+ "listed": true,
+ "first_good": "20101014020048",
+ "captures": 32,
+ "later_status": "-",
+ "later_ts": "20231006144202"
+}

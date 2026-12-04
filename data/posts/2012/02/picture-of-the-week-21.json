@@ -1,0 +1,61 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "LeAnne MacDougall, USAID Central Asian Republics",
+ "author_slug": "sgruber",
+ "date": "2012-02-02",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/02/picture-of-the-week-21/turkmen-girl-with-baby-calf/\"><img-here n=\"0\"></a><figcaption>This 3-day old male calf was produced through artificial insemination trainings conducted by the USAID Agriculture Technology Program in Turkmenistan. The breed is a mix between local Brown Swiss (mother) and pure bred Brown Swiss. Photo credit: Zulya Achilova</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/02/Turkmen-girl-with-baby-calf-550x412.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "turkmenistan",
+   "name": "Turkmenistan"
+  }
+ ],
+ "words": 39,
+ "key": "/2012/02/picture-of-the-week-21",
+ "year": "2012",
+ "month": "02",
+ "slug": "picture-of-the-week-21",
+ "original": "https://blog.usaid.gov/2012/02/picture-of-the-week-21/",
+ "capture": "20230321014455",
+ "listed": true,
+ "first_good": "20120710043052",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240304020507"
+}

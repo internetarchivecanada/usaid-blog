@@ -1,0 +1,48 @@
+{
+ "title": "Video of the Week: Help a Child Reach 5",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-03-25",
+ "html": "<video-here kind=\"youtube\" id=\"UF7oU_YSbBQ\"></video-here>\n<p>For the first time in history, we have the available knowledge and technologies to reach the world’s most marginalized children with life-saving interventions. Now is a time for action, to deliver on our long-standing commitment to end preventable child deaths. By working together with renewed determination, we can accelerate declines in child and maternal mortality, enabling more countries to achieve Millennium Development Goals (MDGs) 4 and 5 by 2015 and sustaining the momentum well into the future. Learn about<a href=\"http://apromiserenewed.org/A_Promise_Renewed.html\"> A Promise Renewed</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "UF7oU_YSbBQ"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "children",
+   "name": "Children"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  }
+ ],
+ "words": 83,
+ "key": "/2013/03/video-of-the-week-help-a-child-reach-5",
+ "year": "2013",
+ "month": "03",
+ "slug": "video-of-the-week-help-a-child-reach-5",
+ "original": "https://blog.usaid.gov/2013/03/video-of-the-week-help-a-child-reach-5/",
+ "capture": "20230321013632",
+ "listed": true,
+ "first_good": "20130425054232",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240416105639"
+}

@@ -1,0 +1,88 @@
+{
+ "title": "Improved TB Diagnosis & Treatment: Research and Innovation Urgently Needed to Address Global Epidemic",
+ "design": "later",
+ "author": "Dr. Ya Diul Mukadi, Senior Tuberculosis Media Advisor, USAID",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-07",
+ "html": "<p><em>During the month of May, IMPACT will be highlighting USAID’s work in Global Health. From May 1-10, we will be featuring the role that Science, Technology &amp; Innovation plays in <a href=\"http://www.usaid.gov/what-we-do/global-health\">Global Health</a>.</em></p>\n<p>In 1882, Dr. Robert Koch discovered Mycobacterium tuberculosis, the bacteria that causes TB. In 1952, the first combination of antibiotics was used to treat. Today, thoughout the world, most people with TB are diagnosed with the same simple microscopy method that Koch used to identify the bacteria. Additionally, almost all are treated with the same basic antibiotics that have been used since mid-20th century. During the same time period, the HIV epidemic and spread of drug resistant TB have complicated diagnosis of TB. People with HIV who become sick with TB are less likely to be diagnosed correctly using simple microscopy, and this technique does not tell us whether or not the bacteria is resistant to anti-TB drugs. Moreover, with the alarming increase in drug resistant cases in recent years, we see the limits of available treatment. The drugs used to treat multi-<a href=\"https://www.usaid.gov/what-we-do/global-health/tuberculosis/antimicrobial-resistance-and-threat-multidrug-resistant-tb\">drug-resistant TB</a> are not very effective and extremely toxic, and patients must take them for up to two years to achieve cure.</p>\n<p>But the past decade has brought significant new tools to the fight against TB, including the Xpert MTB/RIF® diagnostic platform and potential new regimens to shorten the length of treatment. The Xpert test for TB diagnosis can tell us whether or not a person has TB AND whether or not the bacteria is resistant to Rifampicin, one of the most powerful anti-TB drugs, in less than two hours. Without Xpert, it can take up to two months to confirm drug resistance, which results in a long delay in starting appropriate treatment. Xpert is a relatively simple test that can be implemented with minimal training and infection control requirements, and recent negotiations with the manufacturer have resulted in a significant decrease in the price. The US government is supporting countries in regions with high HIV prevalence and high levels of drug resistance to introduce and implement this new diagnostic test.</p>\n<p>On the treatment side of the equation, the U.S. government is supporting late stage research to test new regimens for multi-drug resistant TB that will reduce the treatment time from 18 to 24 months to 6 to 9 months. Additionally, we are working with global leaders to develop guidelines for the introduction of bedaquiline, the first new anti-TB drug in 50 years, to existing treatment regimens.</p>\n<video-here kind=\"vimeo\" id=\"62245306\"></video-here>\n<p><a href=\"http://vimeo.com/62245306\">EXPOSED: The Race Against Tuberculosis (Official Trailer)</a> from <a href=\"http://vimeo.com/aeras\">Aeras</a> on <a href=\"http://vimeo.com\">Vimeo</a>.</p>\n<p>Despite these promising new tools, we need additional point of care TB diagnosis tools and shorter, less toxic regimens to reduce the treatment time even further and with fewer side effects, which can be debilitating for those on treatment for drug-resistant TB. The U.S. government will continue working with global leaders, national TB programs, civil society and at community level to support this critical work in the fight against <a href=\"https://www.usaid.gov/what-we-do/global-health/tuberculosis\">tuberculosis</a>.</p>\n<p>Follow USAID for Global Health (<a href=\"https://twitter.com/USAIDGH\">@USAIDGH</a>) on Twitter and use #GHMatters to join in the conversation.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "vimeo",
+   "id": "62245306"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bacteria",
+   "name": "bacteria"
+  },
+  {
+   "slug": "gh-matters",
+   "name": "GH Matters"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "mycobacterium-tuberculosis",
+   "name": "Mycobacterium tuberculosis"
+  },
+  {
+   "slug": "robert-koch",
+   "name": "Robert Koch"
+  },
+  {
+   "slug": "science",
+   "name": "Science"
+  },
+  {
+   "slug": "tb",
+   "name": "TB"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "tuberculosis",
+   "name": "Tuberculosis"
+  },
+  {
+   "slug": "vaccination",
+   "name": "Vaccination"
+  }
+ ],
+ "words": 514,
+ "key": "/2013/05/improved-tb-diagnosis-treatment-research-and-innovation-urgently-needed-to-address-global-epidemic",
+ "year": "2013",
+ "month": "05",
+ "slug": "improved-tb-diagnosis-treatment-research-and-innovation-urgently-needed-to-address-global-epidemic",
+ "original": "https://blog.usaid.gov/2013/05/improved-tb-diagnosis-treatment-research-and-innovation-urgently-needed-to-address-global-epidemic/",
+ "capture": "20230705133035",
+ "listed": true,
+ "first_good": "20140211132345",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240304015642"
+}

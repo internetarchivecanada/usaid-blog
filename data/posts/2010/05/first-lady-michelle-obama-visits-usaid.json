@@ -1,0 +1,71 @@
+{
+ "title": "First Lady Michelle Obama Visits USAID",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-05-07",
+ "html": "<p><img-here n=\"0\"></p>\n<p>As a special guest to the employee Town Hall meeting held today at USAID, Michelle Obama visited to thank USAID employees around the world for their work. Mrs. Obama reminded staff that <a href=\"http://pdf.usaid.gov/pdf_docs/PNADO989.pdf\">her mother-in-law</a> had worked on USAID projects for almost 20 years in Indonesia.</p>\n<p>Mrs. Obama shared insights on her visits to USAID projects in <a href=\"http://www.usaid.gov/ghana\">Ghana</a>, <a href=\"http://www.usaid.gov/where-we-work/europe-and-eurasia/russia\">Russia</a>, and <a href=\"http://www.whitehouse.gov/blog/2010/04/13/slideshow-first-lady-and-dr-biden-haiti\">Haiti</a>, and told the staff: “You have always represented what is truly best about America –- the idea that we have an obligation not just to help those in need, but to also help folks beyond our borders build capacity to help themselves.”<br>\n<br>\nAfter her remarks, Mrs. Obama shook hands with USAID employees who worked on Haiti earthquake response efforts, and USAID employees who have served for more than 35 years.</p>\n<p>Click <a href=\"http://www.usaid.gov/content/remarks-first-lady-michelle-obama-usaid-employees#overlay-context=home\">here to read Mrs. Obama’s remarks</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/FLOTUS-1-1024x682.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/FLOTUS-1-300x200.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/FLOTUS-1-1024x682.jpg"
+    ]
+   ],
+   "align": "alignleft"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "earthquake",
+   "name": "Earthquake"
+  },
+  {
+   "slug": "ghana",
+   "name": "Ghana"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "indonesia",
+   "name": "Indonesia"
+  },
+  {
+   "slug": "obama",
+   "name": "Obama"
+  },
+  {
+   "slug": "russia",
+   "name": "Russia"
+  }
+ ],
+ "words": 141,
+ "key": "/2010/05/first-lady-michelle-obama-visits-usaid",
+ "year": "2010",
+ "month": "05",
+ "slug": "first-lady-michelle-obama-visits-usaid",
+ "original": "https://blog.usaid.gov/2010/05/first-lady-michelle-obama-visits-usaid/",
+ "capture": "20230329072814",
+ "listed": true,
+ "first_good": "20100623131055",
+ "captures": 116,
+ "later_status": "200",
+ "later_ts": "20240416205428"
+}

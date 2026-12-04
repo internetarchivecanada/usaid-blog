@@ -1,0 +1,76 @@
+{
+ "title": "Video of the Week: A New Kind of Development",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2012-12-31",
+ "html": "<p>In 2011, USAID, JP Morgan, and the Gates, Gatsby, and Rockefeller Foundations announced a first-of-its-kind effort to invest $25 million in the <a href=\"http://www.feedthefuture.gov/model/african-agricultural-capital-fund\">African Agricultural Capital Fund</a>, which delivers much needed growth capital to boost the productivity and profitability of <a href=\"http://www.usaid.gov/where-we-work/africa\">Africa</a>‘s undercapitalized <a href=\"http://www.usaid.gov/what-we-do/agriculture-and-food-security\">agriculture</a> sector. NUAC Farm in Northern <a href=\"http://uganda.usaid.gov/\">Uganda</a> is one of the first agribusinesses to receive financing from this fund.</p>\n<video-here kind=\"youtube\" id=\"U5iEtbTp0I0\"></video-here>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "U5iEtbTp0I0"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "african-agriculture-capital-fund",
+   "name": "African Agriculture Capital Fund"
+  },
+  {
+   "slug": "agribusiness",
+   "name": "Agribusiness"
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "uganda",
+   "name": "Uganda"
+  }
+ ],
+ "words": 62,
+ "key": "/2012/12/video-of-the-week-a-new-kind-of-development",
+ "year": "2012",
+ "month": "12",
+ "slug": "video-of-the-week-a-new-kind-of-development",
+ "original": "https://blog.usaid.gov/2012/12/video-of-the-week-a-new-kind-of-development/",
+ "capture": "20230605172441",
+ "listed": true,
+ "first_good": "20121231081243",
+ "captures": 42,
+ "later_status": "200",
+ "later_ts": "20240615024152"
+}

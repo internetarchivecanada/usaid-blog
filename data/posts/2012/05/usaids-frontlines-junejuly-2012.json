@@ -1,0 +1,80 @@
+{
+ "title": "USAID’s FrontLines – June/July 2012",
+ "design": "later",
+ "author": "Angela Rucker",
+ "author_slug": "lpa-admin",
+ "date": "2012-05-21",
+ "html": "<a href=\"http://blog.usaid.gov/2012/01/frontlines-democracy-human-rights-and-governance/frontlines-header-2/\"><img-here n=\"0\"></a>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/2012/05/usaids-frontlines-junejuly-2012/healthworkers_kenya_amref-busia-mother-and-child-2resized/\"><img-here n=\"1\"></a><figcaption>Esther Ouma with her son, Barrack, in the Busia district of western Kenya. After losing her first two babies, Ouma successfully delivered Barrack after a visit from a community health worker who provided a link to health services and support groups available to expectant mothers in some Kenyan communities. “I will forever be grateful,” says Ouma, who attributes her good health and that of her child to the health worker’s intervention.  Photo credit: Bibianne Situma, AMREF</figcaption></figure>\n<p>Read the latest edition of USAID’s premier publication, <em><a href=\"http://www.usaid.gov/news-information/frontlines\">FrontLines</a>,</em> to learn more about the Agency’s work on issues surrounding child survival and its portfolio of projects in Ethiopia. Some highlights:</p>\n<ul>\n<li>Efforts to <a href=\"http://www.usaid.gov/news-information/frontlines/child-survival-ethiopia-edition\">end preventable child deaths</a> are in their last lap and on a sure path to victory, says USAID’s top doc in the Bureau for Global Health.</li>\n<li>The Swaziland parents who decide to have their newborn <a href=\"http://www.usaid.gov/news-information/frontlines/child-survival-ethiopia-edition/infant-circumcision-tipping-point-hiv\">baby boys circumcised</a> are part of a worldwide effort to achieve an HIV-free generation sooner rather than later.</li>\n<li><a href=\"http://transition.usaid.gov/press/frontlines/fl_may12/FL_may12_U5_LAKE.html\">UNICEF Chief Anthony Lake</a> has seen firsthand the resourcefulness of this planet’s youngest citizens in the midst some of its worst disasters.</li>\n<li>Find out why, despite one of the region’s worst droughts last year, the perpetually battered country of <a href=\"http://www.usaid.gov/news-information/frontlines/child-survival-ethiopia-edition/catching-ethiopians-they-fall\">Ethiopia escaped</a> the season with no famine.</li>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/child-survival-ethiopia-edition/peace-brokers\">A truce between four groups</a> of people from Ethiopia’s Somali and Oromiya regional states who held longstanding grievances appears to have ushered in an unprecedented period of peace and an end to violent – and sometimes deadly – clashes.</li>\n<li>Though Earth Day celebrations ended in April, USAID’s work to protect the environment continues 365 days a year. See that work through photos that <a href=\"http://transition.usaid.gov/press/frontlines/fl_may12/FL_PhotoArchive.html\">won the 2012 environment photo contest</a> put on by <em>FrontLines</em> and the Bureau for Economic Growth, Education and Environment as well as those that came in as <a href=\"http://transition.usaid.gov/press/frontlines/fl_may12/FL_PC_jun12.html\">runners-up</a>.</li>\n</ul>\n<p>Subscribe to <em><a href=\"http://www.usaid.gov/news-information/frontlines\">FrontLines</a></em> for an email reminder when the latest issue is posted online.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header.png",
+   "alt": "frontlines banner graphic",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header-300x69.png"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header-550x126.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header.png"
+    ]
+   ],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/05/Healthworkers_Kenya_AMREF-Busia-Mother-and-Child-2RESIZED-300x225.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/05/Healthworkers_Kenya_AMREF-Busia-Mother-and-Child-2RESIZED-300x225.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/05/Healthworkers_Kenya_AMREF-Busia-Mother-and-Child-2RESIZED-550x412.jpg"
+    ],
+    [
+     2048,
+     "https://blog.usaid.gov/wp-content/uploads/2012/05/Healthworkers_Kenya_AMREF-Busia-Mother-and-Child-2RESIZED.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [],
+ "words": 314,
+ "key": "/2012/05/usaids-frontlines-junejuly-2012",
+ "year": "2012",
+ "month": "05",
+ "slug": "usaids-frontlines-junejuly-2012",
+ "original": "https://blog.usaid.gov/2012/05/usaids-frontlines-junejuly-2012/",
+ "capture": "20230325213129",
+ "listed": true,
+ "first_good": "20130312022944",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20241210200134"
+}

@@ -1,0 +1,86 @@
+{
+ "title": "A True Data Revolution",
+ "design": "later",
+ "author": "Tony Pipa, Deputy Assistant Administrator, Bureau for Policy, Planning, and Learning",
+ "author_slug": "lpa-admin",
+ "date": "2013-08-02",
+ "html": "<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Tony Pipa is Deputy Assistant to the Administrator for the Bureau of Policy, Planning and Learning</figcaption></figure>\n<p>“A true data revolution”: this is what the High Level Panel appointed by UN Secretary General Ban Ki-Moon described as necessary if we are to <a href=\"http://www.usaid.gov/endextremepoverty\">eradicate extreme poverty</a> as part of the next generation of Millennium Development Goals. The panel’s emphasis was welcome recognition that improving the quality, opening up access, and making better use of data and statistics are fundamental to achieving transformative development results.</p>\n<p>A key first step is expanding the accessibility of data about aid investments. On Tuesday, <a href=\"http://www.usaid.gov/news-information/press-releases/first-ever-detailed-financial-data-set-foreign-assistance-dashboard\">USAID</a> published unprecedented amounts of financial information about how and where we spend our dollars. The data contains USAID’s financial obligations and disbursements by transaction, along with qualitative information that describes the “how”, including award titles and vendor names.</p>\n<p>The transactions can be found on the <a href=\"http://www.foreignassistance.gov\">Foreign Assistance Dashboard</a>, which is managed by the Department of State, in line with the requirements set forth in the <a href=\"http://www.whitehouse.gov/sites/default/files/omb/bulletins/fy2012/b12-01.pdf\">OMB Bulletin 12-01</a> (PDF). They have also been converted into the International Aid Transparency Initiative (IATI) format, so they are comparable to data reported by other countries and donors.</p>\n<p>As <a href=\"http://blog.usaid.gov/2013/07/keeping-our-promise-on-aid-transparency/\">Administrator Shah</a> pointed out, the 30 fields and 53,000 records represent several firsts for USAID. Not to mention that the data is coming directly from our corporate financial system of record – in that sense we are exposing the inner workings or “guts” of the Agency’s systems, warts and all.</p>\n<p>Yet making reams of data available has limited impact if it is seldom used. The power of the Dashboard lies in its ability to present the data visually in a way that is intuitive and easy for a user who is familiar with point-and-click technology to ask questions and get real-time answers.</p>\n<p>That’s also why USAID is collaborating so closely with the other U.S. agencies that deliver foreign assistance, to ensure a consistent application of the IATI standard and a coordinated submission to the IATI registry. Just as IATI’s standard format makes foreign assistance comparable from different countries, a consistent application ensures comparability across US government agencies.</p>\n<p>Our ultimate goal is development impact. We are seeking to make the data useful and be used to help partner countries more effectively manage the resources from USAID-funded commitments, and to improve our coordination and harmonization with other donors, both public and private. Usefulness also increases accountability, so that citizens, both in partner countries and here in the United States, can use the information to question and hold their governments to account.</p>\n<p>We recognize that this data set isn’t perfect and are committed to refining it. As it is mashed up with other data and analysis is performed, we look forward to learning how we might increase our impact. Whereas money is the currency of our financial capital (and the primary preoccupation of the aid community), data is the currency of information, learning and knowledge – our intellectual capital. As a community, there is still enormous potential in understanding and deploying data and determining how it can be most useful, and we at USAID look forward to pushing ourselves to maximize its impact.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/08/TonyPippa_PPL_0-117x150.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     117,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/TonyPippa_PPL_0-117x150.jpg"
+    ],
+    [
+     165,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/TonyPippa_PPL_0.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "ban-ki-moon",
+   "name": "Ban Ki-moon"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "foreign-aid",
+   "name": "foreign aid"
+  },
+  {
+   "slug": "foreign-assistance",
+   "name": "Foreign Assistance"
+  },
+  {
+   "slug": "foreign-assistance-dashboard",
+   "name": "foreign assistance dashboard"
+  },
+  {
+   "slug": "millennium-development-goals",
+   "name": "Millennium Development Goals"
+  },
+  {
+   "slug": "poverty",
+   "name": "Poverty"
+  },
+  {
+   "slug": "transparency",
+   "name": "Transparency"
+  },
+  {
+   "slug": "united-nations",
+   "name": "United Nations"
+  }
+ ],
+ "words": 524,
+ "key": "/2013/08/a-true-data-revolution",
+ "year": "2013",
+ "month": "08",
+ "slug": "a-true-data-revolution",
+ "original": "https://blog.usaid.gov/2013/08/a-true-data-revolution/",
+ "capture": "20230329133522",
+ "listed": true,
+ "first_good": "20130808004144",
+ "captures": 41,
+ "later_status": "403",
+ "later_ts": "20241213155227"
+}

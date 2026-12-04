@@ -1,0 +1,107 @@
+{
+ "title": "The Question is King – Turning Princely Investments into Practical Solutions",
+ "design": "later",
+ "author": "Emily Harris, Public Health Advisor, GH/OHA; Benny Kottiri, Research Advisor, GH/OHA; and Neal Brandes, Health Research Advisor, GH/HIDN",
+ "author_slug": "lpa-admin",
+ "date": "2013-10-29",
+ "html": "<p>“The question is king,” states the <em><a href=\"http://who.int/alliance-hpsr/alliancehpsr_irpguide.pdf\">Implementation Research in Health: A Practical Guide</a> </em>(PDF), a new World Health Organization resource from <a href=\"http://www.who.int/alliance-hpsr/en/\">The Alliance for Health Policy and Systems Research/Implementation Research Platform</a>. Launched this month, the guide strives to answer a critical question facing public health today: As we invest increasingly princely sums for health interventions throughout the world, why do we continue to stare down statistics such as an estimated 2.5 million people getting infected with <a href=\"https://www.usaid.gov/what-we-do/global-health/hiv-and-aids\">HIV</a> and over 7.6 million <a href=\"http://www.usaid.gov/a-promise-renewed\">children succumbing to preventable deaths</a> each year?<img-here n=\"0\"></p>\n<p>For some, terms such as implementation research, implementation and delivery science are the language of the day. Many more, we suspect, use the terms with a degree of hesitation. The basic underlying principle is clear. Promising programs and research – those with exciting results from a proof of principle study or small stage implementation – may not be readily replicated on a larger scale, or demonstrate similar impact in a different location.</p>\n<p><a href=\"http://who.int/alliance-hpsr/alliancehpsr_irpguide.pdf\"><em>Implementation Research in Health</em></a> provides a rigorous approach to addressing these gaps. The guide offers researchers and program implementers the rationale for implementation science, and an introduction to its practical mixed methodological approach – drawing from epidemiology to market research, health services research and even political science. Some may recognize much of the content – the guide updates the <a href=\"http://www.who.int/tdr/publications/tdr-research-publications/ide_framework/en/index.html\">2003 Implementation Research in TDR: Conceptual and Operational Framework</a>, for example. But, the easy-to-use-format (key points are summarized for each chapter; helpful graphics summarize everything from implementation science strategies, outcome variables and the research continuum) makes the guide a welcome new addition.</p>\n<p>At a recent Investigators’ Meeting for USAID partners supporting implementation science studies to improve <a href=\"http://www.pepfar.gov/index.htm\">PEPFAR</a> programs, participants discussed the importance of publishing not only on the results of these studies, but the rigorous approaches used to generate the results. We applaud such efforts. We encourage more researchers to publish on the rigorous implementation science methods they’ve used – it can only help build a common understanding of the underlying rigor that is the hallmark of quality implementation science research (read a description of <a href=\"http://www.usaid.gov/news-information/fact-sheets/usaids-implementation-science-investment\">USAID’s implementation science portfolio to support PEPFAR programs</a> and on <a href=\"http://www.tractionproject.org/\">USAID’s implementation science related to maternal, newborn, and child health</a>).</p>\n<p>Implementation science can look beyond the impact of individual interventions to evaluate interventions aimed at improving broader health systems. As we ask questions in our increasingly complex global health world – from “how to best integrate previously separate programs?” to “how do we measure impact as we increasingly work through and with our partner governments and donors?” – implementation research plays a critical role in helping us address these issues. We encourage future editions of this and other implementation science resources to share how rigorous implementation science has helped address these broader questions.</p>\n<p><a href=\"http://who.int/alliance-hpsr/alliancehpsr_irpguide.pdf\"><em>Implementation Research in Health</em></a>calls its subject “new” and “neglected.” Yet, people have been doing implementation research (or variants of it) for decades. The guide is a promising resource to bring implementation research into the spotlight where we think it belongs – we encourage you to read the guide and decide for yourself.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/10/ImplementationResearchInHealth-240x339.jpg",
+   "alt": "ImplementationResearchInHealth",
+   "srcset": [
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/ImplementationResearchInHealth-240x339.jpg"
+    ],
+    [
+     363,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/ImplementationResearchInHealth.jpg"
+    ]
+   ],
+   "align": "alignright"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "a-promise-renewed",
+   "name": "A Promise Renewed"
+  },
+  {
+   "slug": "child-health",
+   "name": "Child health"
+  },
+  {
+   "slug": "child-survival",
+   "name": "Child survival"
+  },
+  {
+   "slug": "health-policy",
+   "name": "health policy"
+  },
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "implementation-research-in-health",
+   "name": "Implementation Research in Health"
+  },
+  {
+   "slug": "implementation-science",
+   "name": "Implementation Science"
+  },
+  {
+   "slug": "maternal-health",
+   "name": "Maternal Health"
+  },
+  {
+   "slug": "newborn-health",
+   "name": "Newborn health"
+  },
+  {
+   "slug": "pepfar",
+   "name": "PEPFAR"
+  },
+  {
+   "slug": "presidents-emergency-plan-for-aids-relief",
+   "name": "President's Emergency Plan for AIDS Relief"
+  },
+  {
+   "slug": "who",
+   "name": "WHO"
+  },
+  {
+   "slug": "world-health-organization",
+   "name": "World Health Organization"
+  }
+ ],
+ "words": 513,
+ "key": "/2013/10/the-question-is-king",
+ "year": "2013",
+ "month": "10",
+ "slug": "the-question-is-king",
+ "original": "https://blog.usaid.gov/2013/10/the-question-is-king/",
+ "capture": "20230330020359",
+ "listed": true,
+ "first_good": "20131104151053",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20231210171431"
+}

@@ -1,0 +1,38 @@
+{
+ "title": "Updated Video: Presidential Town Hall with Young African Leaders",
+ "design": "earlier",
+ "author": "Martha Schneider",
+ "author_slug": "mschneider",
+ "date": "2010-08-03",
+ "html": "<p>President Obama takes questions from young African leaders at a town hall meeting at the White House.  Broadcast live today at 2:00 PM EDT.</p>\n<p><em>Update 8/4: We now have the video for those of you who may have missed yesterday’s livestream.  </em></p>\n<frame-here src=\"http://www.whitehouse.gov/sites/all/modules/swftools/shared/flash_media_player/player5x1.swf\"></frame-here><br>\n<em><a href=\"http://www.whitehouse.gov/the-press-office/remarks-president-town-hall-with-young-african-leaders\">Read the transcript</a></em>\n<p>Visit <a href=\"http://www.america.gov/young_african_leaders.html\">America.gov</a> to learn more about the President’s Forum with Young African Leaders.</p>\n<a href=\"http://www.addtoany.com/share_save\"><img-here n=\"0\"></a>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/plugins/add-to-any/share_save_171_16.png",
+   "alt": "Share",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [
+  "http://www.whitehouse.gov/sites/all/modules/swftools/shared/flash_media_player/player5x1.swf"
+ ],
+ "topics": [
+  {
+   "slug": "uncategorized",
+   "name": "Uncategorized"
+  }
+ ],
+ "tags": [],
+ "words": 57,
+ "key": "/2010/08/live-presidential-town-hall-with-young-african-leaders",
+ "year": "2010",
+ "month": "08",
+ "slug": "live-presidential-town-hall-with-young-african-leaders",
+ "original": "http://blog.usaid.gov/2010/08/live-presidential-town-hall-with-young-african-leaders/",
+ "capture": "20111018005057",
+ "listed": false,
+ "first_good": "20100808171530",
+ "captures": 4,
+ "later_status": "",
+ "later_ts": ""
+}

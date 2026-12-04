@@ -1,0 +1,48 @@
+{
+ "title": "Video of the Week: Irrigating Market Gardens in Senegal",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2012-08-27",
+ "html": "<video-here kind=\"youtube\" id=\"s-PYXPlhKD4\"></video-here>\n<p><a href=\"http://www.usaid.gov/senegal\">USAID’s Senegal mission</a> has been working with local farmers and craftsmen in Fatick, Senegal to help increase vegetable production in market gardens and strengthen the local economy.</p>\n<p>See related videos on the <a href=\"http://www.youtube.com/user/usaiddakar\">Senegal YouTube page</a> and visit our website to learn more about <a href=\"http://www.usaid.gov/what-we-do/water-and-sanitation\">USAID’s Water Programs</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "s-PYXPlhKD4"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "senegal",
+   "name": "Senegal"
+  },
+  {
+   "slug": "video",
+   "name": "Video"
+  },
+  {
+   "slug": "water",
+   "name": "Water"
+  }
+ ],
+ "words": 47,
+ "key": "/2012/08/video-of-the-week-irrigating-market-gardens-in-senegal",
+ "year": "2012",
+ "month": "08",
+ "slug": "video-of-the-week-irrigating-market-gardens-in-senegal",
+ "original": "https://blog.usaid.gov/2012/08/video-of-the-week-irrigating-market-gardens-in-senegal/",
+ "capture": "20230402055250",
+ "listed": true,
+ "first_good": "20120829201613",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20231002181005"
+}

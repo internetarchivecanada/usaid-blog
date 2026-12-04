@@ -1,0 +1,41 @@
+{
+ "title": "It’s Clear: Transparency Works",
+ "design": "later",
+ "author": "Alex Thier and Angelique Crumbly",
+ "author_slug": "lpa-admin",
+ "date": "2015-07-02",
+ "html": "<video-here kind=\"youtube\" id=\"kvDlFThuL5o\"></video-here><br>\nTransparency has real impact on our efforts to end extreme poverty and build resilient, democratic societies. Quality, timely information about development cooperation helps everyone — governments, civil society organizations, private citizens and donors — to manage and monitor aid resources more effectively and ensure mutual accountability.\n<p>USAID is leading the U.S. Government’s effort to enhance international aid transparency, and foster increased development efficacy and accountability.</p>\n<p>In 2011, the U.S. Government became a signatory to International Aid Transparency Initiative (IATI) — a voluntary program that encourages governments, NGOs and other international aid organizations to make information about foreign aid spending easier to access, use and understand. IATI developed a standard for publishing up-to-date foreign assistance spending data in a common, open format that allows for comparison across organizations.</p>\n<p>Users around the world can now explore the United States’ foreign aid investments by county, sector and year on <a href=\"http://www.foreignasssitance.gov/\">ForeignAssistance.gov</a> and in the <a href=\"http://iatiregistry.org/\">IATI Registry</a>.</p>\n<figure><a href=\"http://ForeignAssistance.gov\"><img-here n=\"0\"></a><figcaption>To make U.S. government data on development more transparent, anyone on the internet can visit foreignassistance.gov to see the geographic areas and sectors where funds are invested.</figcaption></figure>\n<p>USAID was not satisfied with this level of transparency, however, and in June 2014, investigated the costs of fulfilling additional IATI reporting requirements. This week we are publishing an <a href=\"http://www.usaid.gov/documents/1870/usaid-iati-cost-management-plan\">IATI Cost Management Plan</a> that provides a detailed roadmap on how USAID will share more data about the work we do.</p>\n<p>We are already seeing results. USAID’s score on <a href=\"http://www.publishwhatyoufund.org/\">Publish What You Fund</a>’s <a href=\"http://www.roadto2015.org/us-review\">2015 Aid Transparency Review</a> jumped by more than 20 points this year, propelling USAID from the “fair” to the “good” category. One big improvement is “standardized sector coding” which allows users to easily compare USAID funding data with that of other donors.</p>\n<p>Improving data quality and accessibility is only the first component of USAID’s efforts to be more transparent. Educating and connecting stakeholders to data that they can leverage to improve their programs is also critical. Transparency allows citizens and civil society organizations to hold governments accountable and spurs participatory development and local ownership as highlighted in this video on efforts in Ghana and Zambia.</p>\n<p>So we ask: How can we continue to improve data supply, demand and use? We encourage members of the development community and the general public to send their comments and suggestions to our team at <a href=\"mailto:aidtransparency@usaid.gov\">aidtransparency@usaid.gov</a>.</p>\n<p>Moving forward, we want to do even better.</p>\n<h3>ABOUT THE AUTHORS</h3>\nAlex Thier is USAID Assistant to the Administrator for Policy, Planning and Learning. Follow him <a href=\"https://twitter.com/thieristan\">@Thieristan </a>, Angelique Crumbly is the Assistant Administrator for the Bureau for Management\n\n<h3>RELATED LINKS:</h3>\n<ul>\n<li>Check our work to <a href=\"http://www.usaid.gov/results-and-data/progress-data/transparency\">make data more transparent</a></li>\n<li>Learn more about <a href=\"http://www.usaid.gov/open\">how USAID promotes open government</a></li>\n<li>Follow  <a href=\"https://twitter.com/usaidpolicy\">@USAIDPolicy</a> and <a href=\"https://twitter.com/thieristan\">@Thieristan</a></li>\n<li><a href=\"http://www.usaid.gov/results-and-data/progress-data/transparency\">USAID’s Commitment to Transparency</a></li>\n</ul>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2015/07/ForeignAssistance.gov_-690x434.jpg",
+   "alt": "To make U.S. government  data on development more transparent, anyone on the internet can visit foreignassistance.gov to see the geographic areas and sectors where funds are invested.",
+   "srcset": []
+  }
+ ],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "kvDlFThuL5o"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [],
+ "words": 450,
+ "key": "/2015/07/its-clear-transparency-works",
+ "year": "2015",
+ "month": "07",
+ "slug": "its-clear-transparency-works",
+ "original": "https://blog.usaid.gov/2015/07/its-clear-transparency-works/",
+ "capture": "20230320093332",
+ "listed": true,
+ "first_good": "20150720202431",
+ "captures": 45,
+ "later_status": "200",
+ "later_ts": "20230929165241"
+}

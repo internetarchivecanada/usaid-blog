@@ -1,0 +1,64 @@
+{
+ "title": "Why Family Planning Matters",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-06-18",
+ "html": "<video-here kind=\"youtube\" id=\"5Udf7Ek1TkI\"></video-here>\n<p><a href=\"http://www.usaid.gov\">USAID</a> is a global leader in the effort to provide voluntary <a href=\"http://www.usaid.gov/what-we-do/global-health/family-planning\">family planning</a> services and programs that allow couples to choose how many children to have, and when to have them. When men and women are given the knowledge and the right tools to plan their family, most couples choose to have fewer children.  In countries where families have fewer children, women are more likely to be educated, there is a higher paid female population, and women are increasingly involved in activities outside the home because they are not tied to the traditional household role.</p>\n<p>USAID currently supports programs in more than 60 developing countries that work to ensure both men and women have access to these life changing services.  Our programs focus on educating people about pregnancy, how to plan it, and how to ensure the health of both the child and mother.  Increasing access to these services will also reduce the rates of abortion since more pregnancies will be planned.</p>\n<p>Since the inception of USAID’s family planning programs in 1965, the use of modern family planning methods in the developing world has nearly quadrupled—from less than 10 percent to more than 39 percent today.  In the 39 countries with the largest USAID-supported programs, the average number of children per family has dropped – by choice – from more than 6 to fewer than 4.1.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "5Udf7Ek1TkI"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "family",
+   "name": "family"
+  },
+  {
+   "slug": "family-planning",
+   "name": "Family planning"
+  },
+  {
+   "slug": "planning",
+   "name": "planning"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 226,
+ "key": "/2010/06/why-family-planning-matters",
+ "year": "2010",
+ "month": "06",
+ "slug": "why-family-planning-matters",
+ "original": "https://blog.usaid.gov/2010/06/why-family-planning-matters/",
+ "capture": "20230325115622",
+ "listed": true,
+ "first_good": "20100628031205",
+ "captures": 23,
+ "later_status": "-",
+ "later_ts": "20231003100919"
+}

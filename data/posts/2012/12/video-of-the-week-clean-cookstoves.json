@@ -1,0 +1,68 @@
+{
+ "title": "Video of the Week: Clean Cookstoves: Saving Trees and Lives in Tanzania",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-12-11",
+ "html": "<p>This video features the work of a USAID funded project “<a href=\"http://philippines.usaid.gov/programs/health/health-building-actors-and-leaders-advancing-community-excellence-development-balanced\">Building Actors and Leaders for Advancing Community Excellence in Development</a>” (BALANCED). BALANCED focuses their efforts to combine sustainable livelihood generation, natural resource conservation and empowerment of women through the provision of clean cookstoves. This is just an example of one of the USAID funded <a href=\"http://www.ehproject.org/phe/phe.html\">population, health and environment </a>(PHE) projects that focus on addressing development in an integrated fashion, and conserving natural resources while simultaneously improving the lives of people, especially women and children.</p>\n<video-here kind=\"youtube\" id=\"FNH2iJERUqI\"></video-here>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "FNH2iJERUqI"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "balanced",
+   "name": "BALANCED"
+  },
+  {
+   "slug": "cookstoves",
+   "name": "Cookstoves"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "population",
+   "name": "Population"
+  },
+  {
+   "slug": "tanzania",
+   "name": "Tanzania"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 86,
+ "key": "/2012/12/video-of-the-week-clean-cookstoves",
+ "year": "2012",
+ "month": "12",
+ "slug": "video-of-the-week-clean-cookstoves",
+ "original": "https://blog.usaid.gov/2012/12/video-of-the-week-clean-cookstoves/",
+ "capture": "20230602161115",
+ "listed": true,
+ "first_good": "20121221170725",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240919114132"
+}

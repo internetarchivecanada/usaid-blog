@@ -1,0 +1,156 @@
+{
+ "title": "The Power of Mobile Technology to Save Lives",
+ "design": "later",
+ "author": "Kent R. Hill, Senior Vice President, World Vision",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-10",
+ "html": "<p><em>During the month of May, IMPACT will be highlighting USAID’s work in Global Health. From May 1-10, we will be featuring the role that Science, Technology &amp; Innovation plays in <a href=\"http://www.usaid.gov/what-we-do/global-health\">Global Health</a>.</em></p>\n<p>The development field has been exploring for years ways to harness the power of technology to benefit those in need, especially mobile technology, which can reach people in remote areas who need food, health, education, and other assistance quickly and well.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>A health worker refers to her mobile phone for information while making a house visit. Photo credit: World Vision</figcaption></figure>\n<p>Health is an area in which the benefits of mobile technology are obvious. One initiative World Vision is especially proud of is our mobile health (mHealth) projects  in 13 countries. Our mHealth projects leverage the ubiquity of mobile phones to deliver information to, and receive information from, patients and caregivers and can address a broad range of scenarios, including announcements, targeted messages, appointment reminders, medical records for patients, treatment reminders, training and tools for front line health workers and volunteers. Key mHealth principles that have been integrated into current and planned projects include: 1. Align closely with Ministries of Health and their partners; 2. Work in partnership with other funders, developers, and implementers to build on and add to global learning; 3. Design to meet the needs of local users but also provide the basis for maturing the evidence base; 4. Be initially affordable yet based on sustainable costing models and scalable technology; 5. Be respectful of data governance issues; 6. Utilize and strengthen government and partner information systems; 7. Emphasize coherence and quality of approach and program/project management; and 8. Favor open source solutions and emerging global standards.</p>\n<p>To support mHealth, World Vision has strategically partnered with the Bill &amp; Melinda Gates Foundation, Grameen Foundation, and Dimagi to create and deploy a World Vision version of the Gates-funded MOTECH Suite (MTS), a sustainable, scalable, open source mobile solution. MTS provides a set of capabilities encompassing five key functional mHealth areas: Behavior Change &amp; Demand Generation, Managing Patient Data, Improving Worker Performance, Last-Mile Supply Chain, and Patient Adherence. This partnership allows World Vision’s funded mHealth projects to utilize a common, yet customizable, field-tested mHealth tool.</p>\n<p>MTS was piloted in World Vision’s Afghanistan mHealth project (USAID-funded Child Survival Health program 2008-2013), and the evaluation results are encouraging:</p>\n<ul>\n<li>significant improvement between intervention and control groups in any antenatal attendance (20 percent),</li>\n<li>skilled delivery at a health facility (22.3 percent),</li>\n<li>having a birth plan that included improved coordination with the health facility (12.6 percent),</li>\n<li>saved money and arranged transport (12.9 percent)</li>\n<li>knowledge of two or more pregnancy danger signs (12.9 percent).</li>\n</ul>\n<figure class=\"alignleft\"><img-here n=\"1\"><figcaption>A volunteer health worker refers to her mobile phone for information while making a house visit. Photo credit: World Vision</figcaption></figure>\n<p>In World Vision’s Mozambique mHealth project (Gates-funded Grand Challenges 2010-2012), MTS research results indicated that pregnant women in the project’s intervention area had a higher likelihood of accessing antenatal care, prepare better for birth, and have their births assisted by a skilled provider. They were also more likely than those in the control group to know about signs of pregnancy complications and to seek care at a facility for that complication.</p>\n<p>The advantages of the shared framework of MTS are numerous, from minimizing software development, operations, and support costs, to making available the source code, best practices, learning, and other assets to the global community to avoid duplication, and ultimately, save more lives. As World Vision rolls out MTS in additional countries and regions, we’ll analyze the complexity and economics of this versus other models, the interface with national Ministries of Health systems, impact, and sustainability.</p>\n<p>Deployments of WV’s global version of MTS have begun in Sierra Leone, Uganda, and Zambia, with others to follow in Tanzania, Sri Lanka and India by this August. World Vision aims to increase geographical mHealth reach within these countries while enhancing MTS functionality at the community level. The focus is on creation of a solution that is globally deployable, meeting at least 80 percent of functionality needs for each project, and further customizable for each context. A key characteristic of this effort is collaboration with Ministries of Health and intentional efforts to forge public-private partnership agreements with mobile network operators and other potential private sector partners. This model has already effected notable reductions in duplication of effort and overall costs at the global level, as well as for each project.</p>\n<p>Initiatives like MTS are the way forward for NGOs to impact the global health field, including reducing incidence of malaria, improving maternal and child health, and improving child nutrition. Read <a href=\"http://www.wvi.org/mhealth\">more</a> about World Vision’s mHealth projects.</p>\n<p><em>Follow USAID for Global Health (<a href=\"https://twitter.com/USAIDGH\">@USAIDGH</a>) on Twitter and use #GHMatters to join in the conversation.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/WV-mHealth-Mozambique-460x345.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/WV-mHealth-Mozambique-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/WV-mHealth-Mozambique-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/WV-mHealth-Mozambique-240x180.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/WV-mHealth-Mozambique-460x345.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/WV-mHealth-Mozambique-600x450.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/mhealth-afghanistan-460x357.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/mhealth-afghanistan-150x116.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/mhealth-afghanistan-240x186.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/mhealth-afghanistan-460x357.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/mhealth-afghanistan-600x465.jpg"
+    ],
+    [
+     988,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/mhealth-afghanistan.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bill-and-melinda-gates-foundation",
+   "name": "Bill and Melinda Gates Foundation"
+  },
+  {
+   "slug": "dimagi",
+   "name": "Dimagi"
+  },
+  {
+   "slug": "gh-matters",
+   "name": "GH Matters"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "grameen-foundation",
+   "name": "Grameen Foundation"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "mhealth",
+   "name": "mHealth"
+  },
+  {
+   "slug": "ministries-of-health",
+   "name": "Ministries of Health"
+  },
+  {
+   "slug": "mobile-health",
+   "name": "mobile health"
+  },
+  {
+   "slug": "mobile-technology",
+   "name": "Mobile Technology"
+  },
+  {
+   "slug": "motech",
+   "name": "MOTECH"
+  },
+  {
+   "slug": "mts",
+   "name": "MTS"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "womens-health",
+   "name": "women's health"
+  },
+  {
+   "slug": "world-vision",
+   "name": "World Vision"
+  }
+ ],
+ "words": 791,
+ "key": "/2013/05/the-power-of-mobile-technology-to-save-lives",
+ "year": "2013",
+ "month": "05",
+ "slug": "the-power-of-mobile-technology-to-save-lives",
+ "original": "https://blog.usaid.gov/2013/05/the-power-of-mobile-technology-to-save-lives/",
+ "capture": "20210805212228",
+ "listed": false,
+ "first_good": "20130623003142",
+ "captures": 19,
+ "later_status": "404",
+ "later_ts": "20220527233157"
+}

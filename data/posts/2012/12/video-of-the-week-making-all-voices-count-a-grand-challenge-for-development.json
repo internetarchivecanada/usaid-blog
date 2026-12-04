@@ -1,0 +1,52 @@
+{
+ "title": "Video of the Week: Making All Voices Count, A Grand Challenge for Development",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-12-05",
+ "html": "<video-here kind=\"youtube\" id=\"XfL2X-5yRKg\"></video-here>\n<p>Today we launched <a href=\"http://www.makingallvoicescount.org/\">Making All Voices Count: A Grand Challenge for Development</a> (MAVC) which brings together <a href=\"http://www.sida.se/English/\">Sweden</a>, the <a href=\"http://www.dfid.gov.uk/\">UK Department for International Development (DFID)</a>, <a href=\"http://www.usaid.gov\">U.S. Agency for International Development (USAID)</a>, and <a href=\"http://www.omidyar.com/\">Omidyar Network (ON)</a>. This public-private partnership will create a $45 million fund to support innovation, scaling-up, and research that will deepen existing innovations and help harness new technologies to enable citizen engagement and government responsiveness.</p>\n<p>This fourth <a href=\"http://www.usaid.gov/grandchallenges\">Grand Challenge</a> will seek inclusive ways to empower all citizens to voice their concerns and demands, and to improve governments’ responsiveness and accountability to those citizens. In order to build trusting relationships between citizens and government, <a href=\"http://www.makingallvoicescount.org\">MAVC</a> will aim to fund collaborative efforts rather than one-sided approaches.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "XfL2X-5yRKg"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "grand-challenges",
+   "name": "grand challenges"
+  },
+  {
+   "slug": "making-all-voices-count",
+   "name": "Making All Voices Count"
+  },
+  {
+   "slug": "mavc",
+   "name": "MAVC"
+  }
+ ],
+ "words": 119,
+ "key": "/2012/12/video-of-the-week-making-all-voices-count-a-grand-challenge-for-development",
+ "year": "2012",
+ "month": "12",
+ "slug": "video-of-the-week-making-all-voices-count-a-grand-challenge-for-development",
+ "original": "https://blog.usaid.gov/2012/12/video-of-the-week-making-all-voices-count-a-grand-challenge-for-development/",
+ "capture": "20230327180657",
+ "listed": true,
+ "first_good": "20121208053315",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20240417101543"
+}

@@ -1,0 +1,75 @@
+{
+ "title": "Picture of the Week: Progress in Haiti",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-12-20",
+ "html": "<p><img-here n=\"0\">Josette Colin discusses how her earthquake-damaged home was made habitable again by USAID/OFDA-funded Pan American Development Foundation teams in the Simmond-Pele neighborhood in Port-au-Prince, <a href=\"http://usaid.gov/haiti\">Haiti</a>, on Dec. 16, 2010. Photo is from Kendra Helmer/USAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/5271351728_745b2d8944.jpg",
+   "alt": "Josette Colin",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/5271351728_745b2d8944-300x199.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/5271351728_745b2d8944.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "haiti-earthquake",
+   "name": "Haiti earthquake"
+  }
+ ],
+ "words": 35,
+ "key": "/2010/12/progress-in-haiti-2",
+ "year": "2010",
+ "month": "12",
+ "slug": "progress-in-haiti-2",
+ "original": "https://blog.usaid.gov/2010/12/progress-in-haiti-2/",
+ "capture": "20230528113238",
+ "listed": true,
+ "first_good": "20150908120308",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20240615040916"
+}

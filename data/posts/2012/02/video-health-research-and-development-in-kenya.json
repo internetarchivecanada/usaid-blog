@@ -1,0 +1,53 @@
+{
+ "title": "Video: Health Research and Development in Kenya",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-02-28",
+ "html": "<p>USAID’s  <a href=\"http://pdf.usaid.gov/pdf_docs/PDACQ585.pdf\">health research strategy</a> (PDF) includes assessing health conditions in developing countries and developing, testing, adapting, and introducing appropriate products and interventions within the context of strengthening local health systems.</p>\n<p>See that strategy in action in this new video from <a href=\"http://www.ghtcoalition.org/\">Global Health Technologies Coalition</a> about our health research and development work in Kenya.</p>\n<p><a href=\"http://youtu.be/Qk0PYEEIjsY\"><img-here n=\"0\"></a></p>\n<p>Watch this video on <a href=\"http://youtu.be/Qk0PYEEIjsY\">YouTube</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/02/GHTC-YouTube-Video-e1330458732563-550x335.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "research",
+   "name": "Research"
+  }
+ ],
+ "words": 59,
+ "key": "/2012/02/video-health-research-and-development-in-kenya",
+ "year": "2012",
+ "month": "02",
+ "slug": "video-health-research-and-development-in-kenya",
+ "original": "https://blog.usaid.gov/2012/02/video-health-research-and-development-in-kenya/",
+ "capture": "20230401045355",
+ "listed": true,
+ "first_good": "20120430110828",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240304021626"
+}

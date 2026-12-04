@@ -1,0 +1,78 @@
+{
+ "title": "Photo of the Week: Administrator Shah Travels to Turkey to Visit Syrian Refugees",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-11-27",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/11/photo-of-the-week-administrator-shah-travels-to-turkey-to-visit-syrian-refugees/attachment/16919/\"><img-here n=\"0\"></a><figcaption>USAID Raj Shah greets young Syrian children in Turkey. Photo Credit: Adem Altan / AFP</figcaption></figure>\n<p>This week, USAID Administrator Shah traveled to Turkey where he met with senior officials to discuss the ongoing humanitarian crisis in <a href=\"http://www.usaid.gov/crisis/syria\">Syria</a> and assistance for those affected by the crisis. While in Turkey, Administrator Shah met with senior Turkish Officials at the Ministry of Foreign Affairs and the Prime Minister’s Disaster and Emergency Management Presidency (AFAD) along with representatives of the Turkish Red Crescent and the World Food Program. Administrator Shah also visited areas along the Turkish border and spoke with individuals who have fled the violence in Syria.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/11/000_Par7398262-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/000_Par7398262-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/000_Par7398262-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/000_Par7398262-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/000_Par7398262-600x400.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  },
+  {
+   "slug": "refugees",
+   "name": "Refugees"
+  },
+  {
+   "slug": "syria",
+   "name": "Syria"
+  },
+  {
+   "slug": "turkey",
+   "name": "Turkey"
+  }
+ ],
+ "words": 104,
+ "key": "/2012/11/photo-of-the-week-administrator-shah-travels-to-turkey-to-visit-syrian-refugees",
+ "year": "2012",
+ "month": "11",
+ "slug": "photo-of-the-week-administrator-shah-travels-to-turkey-to-visit-syrian-refugees",
+ "original": "https://blog.usaid.gov/2012/11/photo-of-the-week-administrator-shah-travels-to-turkey-to-visit-syrian-refugees/",
+ "capture": "20230329132142",
+ "listed": true,
+ "first_good": "20121201084553",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20240527033108"
+}

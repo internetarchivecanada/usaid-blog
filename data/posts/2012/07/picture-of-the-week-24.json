@@ -1,0 +1,82 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-07-03",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/07/picture-of-the-week-24/pic-of-week/\"><img-here n=\"0\"></a><figcaption>Health workers practicing Helping Babies Breathe (HBB) techniques. HBB is an evidence-based educational program to teach neonatal resuscitation techniques in resource-limited areas. Since September 2010, the USAID-funded Health Care Improvement project has trained 691 providers in 9 out of 34 provinces on essential newborn care and resuscitation using the HBB curriculum. Implementing Partner: Health Care Improvement (HCI) Project Photo Credit: USAID/Afghanistan</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/07/pic-of-week-300x233.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/07/pic-of-week-300x233.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/07/pic-of-week-550x428.jpg"
+    ],
+    [
+     572,
+     "https://blog.usaid.gov/wp-content/uploads/2012/07/pic-of-week.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "maternal-health",
+   "name": "Maternal Health"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 61,
+ "key": "/2012/07/picture-of-the-week-24",
+ "year": "2012",
+ "month": "07",
+ "slug": "picture-of-the-week-24",
+ "original": "https://blog.usaid.gov/2012/07/picture-of-the-week-24/",
+ "capture": "20210615061748",
+ "listed": false,
+ "first_good": "20120705203420",
+ "captures": 20,
+ "later_status": "404",
+ "later_ts": "20220528003357"
+}

@@ -1,0 +1,54 @@
+{
+ "title": "FWD: USAID’s First-Ever Public Awareness Campaign",
+ "design": "later",
+ "author": "Jon Carson",
+ "author_slug": "lpa-admin",
+ "date": "2011-11-08",
+ "html": "<p><em>Jon Carson is the Director of the Office of Public Engagement at the White House. </em><br>\n<em> Originally posted on the <a href=\"http://www.whitehouse.gov/blog/2011/11/08/fwd-famine-war-drought-usaids-first-ever-public-awareness-campaign\">White House blog</a>. </em></p>\n<p>Right now 13.3 million people are in crisis because of Famine, War, and Drought in the Horn of Africa. It is the worst drought in 60 years and the worst famine in 20 during a time of non-stop violence.</p>\n<p><img-here n=\"0\">We’re asking you and your community to get involved.</p>\n<p>In response, USAID has launched its first-ever public awareness campaign <a href=\"http://action.usaid.gov\">FWD (Famine. War. Drought.)</a> to create nationwide awareness about the crisis and to spur relief efforts for those affected.</p>\n<p><strong>Wednesday, November 9th</strong>, USAID will sponsor a FWD&gt;Day of Action for the Horn of Africa. We are asking 13.3 million Americans to FWD the facts about the crisis through a number of different mediums in a massive push to spread awareness and ensure the Horn of Africa tragedy no longer goes overlooked.</p>\n<p>At <strong>11:00 AM EST tomorrow</strong>, I’ll be sitting down with Rebecca Gustafson and Members of the Response Management Team from USAID for a conversation on Twitter about the crisis and how you and your community can help.</p>\n<p>Please send your questions and comments about ways that you can help to spread awareness to <a href=\"http://www.twitter.com/usaid\">@USAID</a> or <a href=\"http://www.twitter.com/joncarson44\">@JonCarson44</a>, with the hashtag #FWDatWH.</p>\n<p>Help us reach the 13.3 million mark!</p>",
+ "images": [
+  {
+   "src": "http://www.whitehouse.gov/sites/default/files/fwd_spons_logo_w_url_v3_cmyk.jpg",
+   "alt": "Image of Africa with URL usaid.gov/fwd",
+   "srcset": [],
+   "align": "alignright"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "famine",
+   "name": "Famine"
+  },
+  {
+   "slug": "fwd",
+   "name": "FWD"
+  },
+  {
+   "slug": "horn-of-africa",
+   "name": "Horn of Africa"
+  },
+  {
+   "slug": "white-house",
+   "name": "White House"
+  }
+ ],
+ "words": 222,
+ "key": "/2011/11/fwd-usaids-first-ever-public-awareness-campaign",
+ "year": "2011",
+ "month": "11",
+ "slug": "fwd-usaids-first-ever-public-awareness-campaign",
+ "original": "https://blog.usaid.gov/2011/11/fwd-usaids-first-ever-public-awareness-campaign/",
+ "capture": "20230601014955",
+ "listed": true,
+ "first_good": "20111109160508",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20240527031259"
+}

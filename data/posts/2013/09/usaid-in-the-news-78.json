@@ -1,0 +1,121 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-09-28",
+ "html": "<p><a href=\"http://allafrica.com/stories/201309251370.html\">AllAfrica</a> reported on a <a href=\"http://www.usaid.gov/news-information/press-releases/usaid-announces-partnership-nelson-mandela-childrens-hospital\">newly-announced</a> USAID partnership with the Nelson Mandela Children’s Fund USA and the Nelson Mandela Children’s Hospital Trust, which is aimed at supporting the proposed Nelson Mandela Children’s Hospital in Johannesburg, South Africa. The new hospital, scheduled to open in June 2015, will provide high-quality medical care to children regardless of their social or economic status.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>A statue of Nelson Mandela was unveiled on Sep. 21, 2013 at the Embassy of South Africa in Washington, DC. Photo credit: USAID</figcaption></figure>\n<p><a href=\"http://tribune.com.pk/story/609855/one-nation-one-agenda-festival-opens-with-call-for-peace/\">The Express Tribune</a> featured a story about the fourth National Youth Peace Festival in Lahore, <a href=\"http://www.usaid.gov/pakistan\">Pakistan</a>, which is being supported in part by USAID. The organizers expects to see 500 young people from across Pakistan attend the festival, the theme of which is “One Nation, One Agenda; Democracy and Peace.” Politicians will attend the festival in hopes of engaging youth by taking up issues that are relevant to them.</p>\n<p><a href=\"http://www.jamaicaobserver.com/news/Cocoa-farmers-get-tools-to-combat-impacts-of-climate-change_15105567\">Jamaica Observer</a> reported USAID’s tool donation  to 105 cocoa farmers in <a href=\"http://www.usaid.gov/jamaica\">Jamaica</a> as a part of a two-year project, which focuses on “protecting rural lives, livelihoods and ecosystems” in communities affected by <a href=\"http://www.usaid.gov/what-we-do/environment-and-global-climate-change\">climate change</a>. The tools will be used by farmers to combat the negative effects of climate change on agriculture.</p>\n<p><a href=\"http://vibeghana.com/2013/09/25/usaid-supports-western-region/\">Vibe Ghana</a> detailed USAID efforts to support the Western Regional Health Directorate in <a href=\"http://www.usaid.gov/ghana\">Ghana</a>. USAID contributions to the health directorate include training, performance-based grants, and equipment that will be distributed throughout district hospitals and health care centers. Dr. Edward Bonko, Leader of the Focus Region Health Project of USAID, explained that the efforts would assist with “maternal, reproductive and child health, HIV/AIDS and malaria preventions and neonatal care” in the Western Region.</p>\n<p>Pakistan’s <a href=\"http://www.nation.com.pk/pakistan-news-newspaper-daily-english-online/business/26-Sep-2013/us-govt-generates-power-in-jamshoro-for-4-3-million-pakistanis-olsan\">The Nation</a> reported on the visit of a group of U.S. government officials, including USAID Mission Director for <a href=\"http://www.usaid.gov/pakistan\">Pakistan</a> Gregory Gottleib, to the Jamshoro Thermal Power Station. The power plant will provide an additional 270 megawatts of power to the national grid.  In addition to the Jamshoro power plant, USAID is working to rehabilitate thermal plants in Muzaffargarh and Guddu and a hydro-plant in Tarbela.</p>\n<p>The website <a href=\"http://www.openequalfree.org/ed-news/usaid-trains-student-gardeners-in-liberia\">OpenEqualFree</a> detailed a USAID effort to educate student gardeners in <a href=\"http://www.usaid.gov/liberia\">Liberia</a> through the Advancing Youth Project—a partnership with Liberia’s Ministry of Education and community organizations that offers “alternative basic <a href=\"http://www.usaid.gov/what-we-do/education\">education</a> services and entrepreneurship training for young people across Liberia.” The initiative will provide agricultural experts to train students to grow their own gardens and teach them the about agribusiness as a possible career choice.</p>\n<p><a href=\"http://thehill.com/blogs/congress-blog/healthcare/324639-the-fight-against-tb-is-not-over\">The Hill</a> featured a piece written by Representatives Albio Sires and Mario Diaz-Balart spotlighting USAID efforts to combat tuberculosis. The story, which describes legislation geared toward encouraging development of health care products in low-resource health systems, includes an overview of USAID’s contributions in the area of research and development in <a href=\"http://www.usaid.gov/what-we-do/global-health\">global health</a>, saying, “As a leading funder of breakthrough products for global health, USAID is a key partner in later-stage research that ensures the development of safe and effective health tools.”</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/09/photo3-e1380309295275-240x297.jpg",
+   "alt": "A statue of Nelson Mandela was unveiled on Sep. 21, 2013 at the Embassy of South Africa in Washington, DC. Photo credit: USAID",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "energy",
+   "name": "Energy"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agribusiness",
+   "name": "Agribusiness"
+  },
+  {
+   "slug": "climate-change",
+   "name": "climate change"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "ghana",
+   "name": "Ghana"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "jamaica",
+   "name": "jamaica"
+  },
+  {
+   "slug": "jamshoro",
+   "name": "Jamshoro"
+  },
+  {
+   "slug": "liberia",
+   "name": "Liberia"
+  },
+  {
+   "slug": "nelson-mandela",
+   "name": "Nelson Mandela"
+  },
+  {
+   "slug": "nelson-mandela-childrens-fund",
+   "name": "Nelson Mandela Children's Fund"
+  },
+  {
+   "slug": "nelson-mandela-childrens-hospital-trust",
+   "name": "Nelson Mandela Children's Hospital Trust"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  },
+  {
+   "slug": "power-plant",
+   "name": "power plant"
+  },
+  {
+   "slug": "thermal-power",
+   "name": "thermal power"
+  },
+  {
+   "slug": "tuberculosis",
+   "name": "Tuberculosis"
+  }
+ ],
+ "words": 491,
+ "key": "/2013/09/usaid-in-the-news-78",
+ "year": "2013",
+ "month": "09",
+ "slug": "usaid-in-the-news-78",
+ "original": "https://blog.usaid.gov/2013/09/usaid-in-the-news-78/",
+ "capture": "20230530114652",
+ "listed": true,
+ "first_good": "20140108180744",
+ "captures": 46,
+ "later_status": "200",
+ "later_ts": "20250108082212"
+}

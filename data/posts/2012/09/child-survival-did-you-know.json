@@ -1,0 +1,71 @@
+{
+ "title": "Child Survival: Did You Know?",
+ "design": "later",
+ "author": "Chris Thomas, Bureau for Global Health",
+ "author_slug": "sgruber",
+ "date": "2012-09-13",
+ "html": "<p><strong><a href=\"http://blog.usaid.gov/2012/09/child-survival-did-you-know/child_death_ecard/\"><img-here n=\"0\"></a></strong></p>\n<p><strong>America’s legacy in child survival is a proud one: With strong bipartisan support, U.S. support of global health has saved many millions of lives. </strong></p>\n<p>Nearly 30 years ago, the United States Agency for International Development (USAID), and the United Nations Children’s Fund (UNICEF), with the support of the U.S. Congress, launched a “child survival revolution” aimed at reducing the number of deaths among young children in developing countries.  At the time, an estimated 15 million children under age 5 in the developing world died from common preventable diseases each year.  Without reduced rates of mortality, the number of deaths today would be about 17 million each year. Instead, the latest estimates indicate that there are fewer than 7 million child deaths globally, still far too high but clearly indicating great progress.</p>\n<p><strong>Thirty years ago 46,000 children died every single day. Today that number is less than 19,000.</strong></p>\n<p>But a child dying anywhere in the world is a tragic loss and undermines peace and stability.  This year, the United States co-hosted a <a href=\"http://links.govdelivery.com/track?type=click&amp;enid=ZWFzPTEmbWFpbGluZ2lkPTIwMTIwOTEzLjEwNDUxMDQxJm1lc3NhZ2VpZD1NREItUFJELUJVTC0yMDEyMDkxMy4xMDQ1MTA0MSZkYXRhYmFzZWlkPTEwMDEmc2VyaWFsPTE3MTU2NzYwJmVtYWlsaWQ9Y2h0aG9tYXNAdXNhaWQuZ292JnVzZXJpZD1jaHRob21hc0B1c2FpZC5nb3YmZmw9JmV4dHJhPU11bHRpdmFyaWF0ZUlkPSYmJg==&amp;&amp;&amp;100&amp;&amp;&amp;http://5thbday.usaid.gov\">Child Survival Call to Action </a>that challenged the world to reduce child mortality to below 20 child deaths per 1,000 live births in every country by 2035. Assuming countries already on track continue to make progress at their current rates, achieving this target will save an additional 5.6 million children’s lives every year. That means 50 million more children will survive and thrive.</p>\n<p><strong>Past USAID investments led to innovations that now reach millions, saving lives throughout the developing world.</strong></p>\n<p>For decades, USAID has played a vital role in the development and delivery of low cost, high impact health interventions that can reach children in poor countries to prevent or treat the most important causes of child death – pneumonia, neonatal conditions, diarrhea, and malaria.  Innovations include safe injection technologies like auto-disable syringes and vaccine vial monitors, a diagnostic test for anemia and for vitamin A deficiency, safe birth kits and other products that are now used in countries throughout the developing world.</p>\n<p><strong>Helping children reach their fifth birthdays and beyond has brought about happier parents, smaller, more prosperous households, and children with much brighter futures.</strong></p>\n<p>Improving child survival brings a demographic dividend through fertility declines, reduced mortality, and increased economic productivity Reduction in child mortality can result in billions of dollars in direct economic savings –life-saving vaccines alone could save 6.4 million lives and $231billion in lost productivity by 2020.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/09/child_death_ecard-460x300.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/child_death_ecard-150x97.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/child_death_ecard-240x156.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/child_death_ecard-460x300.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/child_death_ecard-600x391.jpg"
+    ],
+    [
+     700,
+     "https://blog.usaid.gov/wp-content/uploads/2012/09/child_death_ecard.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "child-survival",
+   "name": "Child survival"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "maternal-health",
+   "name": "Maternal Health"
+  }
+ ],
+ "words": 401,
+ "key": "/2012/09/child-survival-did-you-know",
+ "year": "2012",
+ "month": "09",
+ "slug": "child-survival-did-you-know",
+ "original": "https://blog.usaid.gov/2012/09/child-survival-did-you-know/",
+ "capture": "20230325212440",
+ "listed": true,
+ "first_good": "20120918145123",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20240722222005"
+}

@@ -1,0 +1,138 @@
+{
+ "title": "Inspiration for the Journey to an HIV Vaccine",
+ "design": "later",
+ "author": "Margaret McGlynn, President and CEO, IAVI",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-17",
+ "html": "<p><em>During the month of May, IMPACT will be highlighting USAID’s work in <em><a href=\"http://www.usaid.gov/what-we-do/global-health\">Global Health</a>.</em></em></p>\n<p>Few things really worth having are easily obtained. This old saw, though well worn, applies perfectly to vaccines. And it bears repeating as we approach <a href=\"http://www.usaid.gov/what-we-do/global-health/hiv-and-aids/\">HIV Vaccine Awareness Day</a>—especially in light of the <a href=\"http://www.niaid.nih.gov/news/newsreleases/2013/Pages/HVTN505April2013.aspx\">recent termination of HVTN 505</a>, a clinical trial testing whether a candidate vaccine regimen could prevent HIV infection or slow progression to AIDS. The trial was halted when it became clear the regimen would fall short on both goals.</p>\n<p>This is disappointing news; yet history has taught us that such setbacks are par for the course in vaccine development. Indeed, most of the vaccines now lauded as lifesavers—not least of which is the storied polio vaccine—came to us only after several decades of research peppered with setbacks. This is the nature of the effort: vaccine researchers learn through informed trial and error what works, and what does not, and use that knowledge to hone their strategies.</p>\n<figure class=\"alignleft\"><img-here n=\"0\"><figcaption>An HIV-positive child at the Muranga District Hospital in Kenya waiting for treatment. Photo credit: Casey Kelbaugh, Int’l Center for AIDS Care and Treatment Programs, Columbia Univ. School of Public Health</figcaption></figure>\n<p>Most importantly, we must emphasize that the termination of HVTN 505 occurs against a backdrop of remarkable progress in HIV vaccine development. <a href=\"http://www.iavireport.org/Special-Features/Pages/SpecialReportThaiTrialResults.aspx\">Another large trial</a>, completed in <a href=\"http://www.usaid.gov/thailand\">Thailand</a> four years ago, demonstrated that HIV can be prevented by vaccination. Although the protection was modest, researchers are now working to <a href=\"http://www.iavireport.org/Back-Issues/Pages/IAVI-Report-14(3)-VaccineBriefs.aspx\">improve on those results</a>. Further, some 30 early-stage HIV vaccine trials are currently being conducted around the world—and many researchers are advancing novel vaccine candidates.</p>\n<p>With the support of donors, especially <a href=\"http://www.usaid.gov/what-we-do/global-health/hiv-and-aids/technical-areas/hiv-vaccine-research-development\">USAID</a> and the <a href=\"http://www.pepfar.gov/index.htm\">U.S. President’s Emergency Plan for AIDS Relief</a> (PEPFAR), IAVI and its partners are contributing to these efforts on several fronts, focusing primarily on vaccines against HIV subtypes that circulate in developing countries and emphasizing novel vaccine strategies.</p>\n<p>A trial we recently initiated in Kigali, <a href=\"http://www.usaid.gov/rwanda\">Rwanda</a>, for example, tests a vaccine candidate that has been engineered to persist in the body, which we expect will boost the potency, durability and breadth of immune responses that can destroy HIV-infected cells. The candidate is devised to elicit those responses in the mucosal tissues that line inner body cavities, such as the gut, where sexually transmitted HIV establishes a beachhead in the early stages of infection. The trial will also be conducted with IAVI’s partners in London and Nairobi. With support from USAID and PEPFAR, through IAVI, the <a href=\"http://www.kaviuon.org/\">Kenya AIDS Vaccine Initiative</a> (KAVI) in Nairobi has built the capacity to systematically evaluate immune responses in mucosal tissues. This capability will contribute to KAVI’s growing prominence as a center of excellence in clinical research.</p>\n<p>Over the past couple of years, IAVI and other organizations have also made significant progress toward the design of vaccines to elicit broadly neutralizing antibodies against HIV. Such antibodies would stop HIV from infecting its target cells in the first place. Researchers at and affiliated with IAVI have analyzed the structure of such antibodies, charted their evolution in the body and, most recently, shown that it might be possible to kick-start their production with a tailored vaccine.</p>\n<p>We suspect that both cell-killing and blocking antibody responses will be needed to prevent HIV infection by vaccination. Though we will probably face some setbacks advancing such strategies, researchers are making brisk progress toward that goal. All the evidence today suggests that, if we persevere, it is just a matter of time before HIV vaccines become available. That should serve as a source of inspiration to all of us on this HIV Vaccine Awareness Day.</p>\n<p><em>Follow USAID for Global Health (<a href=\"https://twitter.com/USAIDGH\">@USAIDGH</a>) on Twitter and use #GHMatters to join in the conversation.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/5856806426_8fba91588d-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/5856806426_8fba91588d-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/5856806426_8fba91588d-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/5856806426_8fba91588d-460x306.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/5856806426_8fba91588d.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "aids",
+   "name": "AIDS"
+  },
+  {
+   "slug": "gh-matters",
+   "name": "GH Matters"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "hiv-treatment",
+   "name": "HIV treatment"
+  },
+  {
+   "slug": "hiv-vaccine",
+   "name": "HIV Vaccine"
+  },
+  {
+   "slug": "hiv-vaccine-awareness-day",
+   "name": "HIV Vaccine Awareness Day"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  },
+  {
+   "slug": "hvtn",
+   "name": "HVTN"
+  },
+  {
+   "slug": "hvtn-505",
+   "name": "HVTN 505"
+  },
+  {
+   "slug": "iavi",
+   "name": "IAVI"
+  },
+  {
+   "slug": "kavi",
+   "name": "KAVI"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "kenya-aids-vaccine-initiative",
+   "name": "Kenya AIDS Vaccine Initiative"
+  },
+  {
+   "slug": "kigali",
+   "name": "Kigali"
+  },
+  {
+   "slug": "nairobi",
+   "name": "Nairobi"
+  },
+  {
+   "slug": "partnerships",
+   "name": "Partnerships"
+  },
+  {
+   "slug": "pepfar",
+   "name": "PEPFAR"
+  },
+  {
+   "slug": "presidents-emergency-plan-for-aids-relief",
+   "name": "President's Emergency Plan for AIDS Relief"
+  },
+  {
+   "slug": "rwanda",
+   "name": "rwanda"
+  },
+  {
+   "slug": "vaccines",
+   "name": "Vaccines"
+  }
+ ],
+ "words": 622,
+ "key": "/2013/05/inspiration-for-the-journey-to-an-hiv-vaccine",
+ "year": "2013",
+ "month": "05",
+ "slug": "inspiration-for-the-journey-to-an-hiv-vaccine",
+ "original": "https://blog.usaid.gov/2013/05/inspiration-for-the-journey-to-an-hiv-vaccine/",
+ "capture": "20230324214657",
+ "listed": true,
+ "first_good": "20131006200421",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20250117011237"
+}

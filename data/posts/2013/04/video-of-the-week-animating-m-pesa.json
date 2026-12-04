@@ -1,0 +1,72 @@
+{
+ "title": "Video of the Week: Animating M-PESA",
+ "design": "later",
+ "author": "Charley Johnson, former Presidential Management Fellow with Mobile Solutions; Nick Martin, Founder and President, TechChange",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-02",
+ "html": "<video-here kind=\"youtube\" id=\"i0dBWaen3aQ\"></video-here>\n<p>Public-private partnerships are a critical way that USAID is doing business differently and maximizing our impact.  USAID is a global leader in building public-private partnerships for development. In the past eleven years, USAID partnered with over 3,000 private sector entities to build over 1,600 alliances leveraging more than $19 billion in combined public and private resources. Across this portfolio, USAID on average leveraged $4 for every $1 of USAID funding.</p>\n<p>And it’s more than just dollars leveraged, private sector partners provide expertise, technologies and innovations which, when combined with USAID’s technical expertise and in-country knowledge, can result in high-impact development projects that can be sustained long after public funding ends.</p>\n<p>This month we are highlighting innovative public-private partnerships and this 6-minute animation tells the story of how M-PESA, the popular mobile money transfer program, came to be in Kenya. It’s narrated by Michael Joseph, the managing director of mobile money at Vodafone and the program’s founder. The animation was produced as part of a series of online courses designed and delivered by the USAID Mobile Solutions Team, QED, and <a href=\"http://techchange.org/\">TechChange</a>, a DC based organization that specializes in online training for international development.</p>\n<p><em>Charley Johnson is a former Presidential Management Fellow with the USAID Mobile Solutions Team. Nick Martin is Founder and President of TechChange.</em></p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "i0dBWaen3aQ"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "m-pesa",
+   "name": "M-Pesa"
+  },
+  {
+   "slug": "mobile-money",
+   "name": "mobile money"
+  },
+  {
+   "slug": "partnerships",
+   "name": "Partnerships"
+  },
+  {
+   "slug": "public-private-partnership",
+   "name": "public-private partnership"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 215,
+ "key": "/2013/04/video-of-the-week-animating-m-pesa",
+ "year": "2013",
+ "month": "04",
+ "slug": "video-of-the-week-animating-m-pesa",
+ "original": "https://blog.usaid.gov/2013/04/video-of-the-week-animating-m-pesa/",
+ "capture": "20230327165327",
+ "listed": true,
+ "first_good": "20130425063818",
+ "captures": 36,
+ "later_status": "200",
+ "later_ts": "20240329103219"
+}

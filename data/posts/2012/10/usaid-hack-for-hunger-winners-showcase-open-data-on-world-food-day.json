@@ -1,0 +1,59 @@
+{
+ "title": "USAID Hack for Hunger Winners Showcase Open Data on World Food Day",
+ "design": "later",
+ "author": "Kat Townsend, Special Assistant, Office of Innovation and Development Alliances",
+ "author_slug": "sgruber",
+ "date": "2012-10-15",
+ "html": "<p>On Friday, September 14 across seven time zones,  technicians, designers, storytellers and development experts poured into USAID’s Innovation lab with one shared purpose: food.  They joined an online gathering of advocates across five countries for the chance to help tackle critical food security challenges in developing countries by participating in USAID’s <a href=\"http://www.usaid.gov/who-we-are/organization/independent-offices/office-innovation-and-development-alliances\">Hack for Hunger</a>.</p>\n<p>Working throughout the weekend teams applied open data to build products that addressed key challenges outlined by USAID, USDA, and food security stakeholders months prior. On Sunday afternoon a panel of judges expert in food security, open data, entrepreneurship, and open government evaluated the teams based on incorporation of open data, how easy their project was to use, and its relevance to food security.</p>\n<p>Winning teams include established organizations like Grameen Bank and Palantir Technologies, small startups including Digital Green, Sonjara, and GeoWiki; and proof-of-concept upstarts like PineApple project and Grower’s Nation.  Visit <a href=\"http://pinapple.org/\">PineApple’s website</a> and input your location to be provided with suggestions of optimal crops to plant based on known, elevation, soil PH and annual rainfall data. Grameen data on crop blights <a href=\"https://www.youtube.com/watch?feature=player_embedded&amp;v=C-iH2g19wAE\">generate a heat map</a> that Ari Gesher of Palantir labs describes “gives some sense of where maggots and soy beans are colliding, and where the maggots are winning” With this data a text-message can be sent to farmers to warn them of outbreaks of diseases that can affect their crops. The <a href=\"http://geo-wiki.org/login.php?ReturnUrl=/index.php\"><strong>Geo-Wiki Project</strong></a> combines Google Earth data with <a href=\"http://youtu.be/HsqHxskXGe8\">crowdsourced information</a> to identify <a href=\"http://en.wikipedia.org/wiki/Land_grabbing\"><strong>land grabs</strong></a> and offers a platform for non-technical volunteers to help combat illegal actions that affect food security.</p>\n<p>But, the hacking doesn’t stop.  Teams continue refining their applications, adding in monitoring &amp; evaluation tools like SMS-based Q&amp;A plugins, incorporating still more detailed data, and partnering with similar organizations to bring products to scale. Tomorrow is October 16, World Food Day, and Assistant to the Administrator Paul Weisenfeld and Chief Innovation Officer Maura O’Neill will join winning teams onstage at the Iowa Hunger Summit, the kick-off to the week-long World Food Prize events, and showcase products built at Hack for Hunger.</p>\n<p>USAID has a long history of working with frontier technologies.  Hackathons, crowdsourcing cleanups, and other events are just the latest in engaging tech advocates. USAID Administrator Raj Shah has issued a call to action: “Our Agency must serve as a platform that connects the world’s biggest development challenges to development problem-solvers – all around the world.”</p>\n<p>We’re looking ahead to a “Development Datapalooza” that the White House plans to host in early December to announce new datasets and showcase products and organizations that use USAID and development data and build innovative products for greater development impact.  As with any tech and hackathon event, anyone is welcome to get involved.</p>\n<p>Visit <a href=\"http://www.usaid.gov/who-we-are/organization/independent-offices/office-innovation-and-development-alliances\">http://idea.usaid.gov/opendata</a> to learn more about Hack for Hunger.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "cross-cutting-programs",
+   "name": "Cross-Cutting Programs"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "hackathon",
+   "name": "hackathon"
+  },
+  {
+   "slug": "hunger",
+   "name": "Hunger"
+  },
+  {
+   "slug": "idea",
+   "name": "IDEA"
+  },
+  {
+   "slug": "world-food-day",
+   "name": "World Food Day"
+  }
+ ],
+ "words": 459,
+ "key": "/2012/10/usaid-hack-for-hunger-winners-showcase-open-data-on-world-food-day",
+ "year": "2012",
+ "month": "10",
+ "slug": "usaid-hack-for-hunger-winners-showcase-open-data-on-world-food-day",
+ "original": "https://blog.usaid.gov/2012/10/usaid-hack-for-hunger-winners-showcase-open-data-on-world-food-day/",
+ "capture": "20230530070543",
+ "listed": true,
+ "first_good": "20130309130217",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240915172817"
+}

@@ -1,0 +1,130 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Kelsey Bensch, USAID intern",
+ "author_slug": "lpa-admin",
+ "date": "2013-10-26",
+ "html": "<p><a href=\"http://www.caribbean360.com/index.php/news/haiti_news/1078040.html#axzz2idStPi4h\">Carribbean 360</a> detailed a new program launched by USAID to improve nutrition and access to locally produced foods in an effort to prevent hunger in the most vulnerable households in <a href=\"http://www.usaid.gov/haiti\">Haiti</a>. A large focus of the program, which is a part of the U.S. Government’s global hunger and<a href=\"http://www.usaid.gov/what-we-do/agriculture-and-food-security\"> food security</a> initiative, will be on developing the agriculture sector in Haiti. Combined with the use of food vouchers, improved nutrition education, and better quality health and nutrition services, the program is expected to reach 250,000 households.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Food distribution in Haiti. Photo credit: Osterman</figcaption></figure>\n<p><a href=\"http://nehandaradio.com/2013/10/21/us-provides-additional-us10-million-humanitarian-food-assistance-to-zimbabwe/\">Nehanda Radio</a> featured a story on the $10 million increase in food assistance granted to <a href=\"http://www.usaid.gov/zimbabwe\">Zimbabwe</a> by USAID’s <a href=\"http://www.usaid.gov/who-we-are/organization/bureaus/bureau-democracy-conflict-and-humanitarian-assistance/office-food\">Office for Food and Peace</a>. This funding will go to feeding the 2.2 million people who require food assistance in Zimbabwe, particularly during the hunger season, which is expected to affect 32% more people than it did last year. Melissa Williams, the USAID Mission Director in Zimbabwe said about the project, “Although the U.S. Government and other major donors are transitioning assistance in Zimbabwe from humanitarian relief to promoting sustainable development, humanitarian assessments continue to indicate that significant numbers of people in Zimbabwe still require seasonal assistance to meet their minimum food needs.”</p>\n<p><a href=\"http://www.nation.com.pk/pakistan-news-newspaper-daily-english-online/business/22-Oct-2013/ahsan-appreciates-usaid-role-for-economic-uplift\">The Nation (Pakistan)</a> reported on a meeting between the Pakistani Federal Minister for Planning, Development and Reforms, Prof. Ahsan Iqbal, and USAID Mission Director for <a href=\"http://www.usaid.gov/pakistan\">Pakistan</a>, Gregory Gottleib, where the Federal Minister praised USAID for economic and social support in the country and discussed important areas of study and focus to address as the partnership moves forward.</p>\n<p><a href=\"http://www.news-medical.net/news/20131023/IPM-receives-US2440M-from-USAID-to-advance-new-HIV-prevention-tools-for-women.aspx\">News Medical</a> covered two five-year awards from USAID to International Partnership for Microbicides (IPM) to advance new <a href=\"https://www.usaid.gov/what-we-do/global-health/hiv-and-aids\">HIV prevention</a> tools for women and ensure that they will be available to the countries where they are most needed. “Women urgently need a range of new tools that are tailored to their needs, and to the complex social, cultural and behavioral realities they face,” said Dr. Lee Claypool, USAID Biologist. “To beat the epidemic, we must continuously invest in innovative HIV prevention tools for women.”</p>\n<p><a href=\"http://www.cardekho.com/india-car-news/volkswagen-india-receives-certificate-of-appreciation-for-its-exemplary-water-management-11562.htm\">CarDekho</a> reported on a certificate of recognition given to Volkswagen India at the USAID-organized International Conference on Promoting Water Use Efficiency in Urban Sector to Address Climate Change. Volkswagen India received the recognition for eco-friendly measures they have taken to minimize their impact on the environment. Many of Volkswagen India’s initiatives have focused on adopting measures to reduce the consumption in fresh <a href=\"http://www.usaid.gov/what-we-do/water-and-sanitation\">water</a>, with scarcity being a problem in the area.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/10/10332644654_dca18b9c68-240x320.jpg",
+   "alt": "Food distribution in Haiti. Photo credit:  Osterman",
+   "srcset": [
+    [
+     112,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332644654_dca18b9c68-112x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332644654_dca18b9c68-240x320.jpg"
+    ],
+    [
+     345,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332644654_dca18b9c68-345x460.jpg"
+    ],
+    [
+     375,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/10332644654_dca18b9c68.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "cardekho",
+   "name": "CarDekho"
+  },
+  {
+   "slug": "caribbean-360",
+   "name": "Caribbean 360"
+  },
+  {
+   "slug": "climate-change",
+   "name": "climate change"
+  },
+  {
+   "slug": "food-assistance",
+   "name": "Food Assistance"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "hiv",
+   "name": "HIV"
+  },
+  {
+   "slug": "hunger",
+   "name": "Hunger"
+  },
+  {
+   "slug": "nehanda-radio",
+   "name": "Nehanda Radio"
+  },
+  {
+   "slug": "news-medical",
+   "name": "News Medical"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  },
+  {
+   "slug": "the-nation",
+   "name": "The Nation"
+  },
+  {
+   "slug": "water",
+   "name": "Water"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  },
+  {
+   "slug": "zimbabwe",
+   "name": "Zimbabwe"
+  }
+ ],
+ "words": 418,
+ "key": "/2013/10/usaid-in-the-news-80",
+ "year": "2013",
+ "month": "10",
+ "slug": "usaid-in-the-news-80",
+ "original": "https://blog.usaid.gov/2013/10/usaid-in-the-news-80/",
+ "capture": "20230329134506",
+ "listed": true,
+ "first_good": "20131104075104",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20250103113725"
+}

@@ -1,0 +1,118 @@
+{
+ "title": "Full Speed Ahead for Open Ag Data",
+ "design": "later",
+ "author": "Todd Park, U.S. Chief Technology Officer and Tom Vilsack, U.S. Secretary of Agriculture",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-07",
+ "html": "<p><strong><em>This originally appeared on <a href=\"http://www.whitehouse.gov/blog/2013/05/06/full-speed-ahead-open-ag-data\">White House Office on Science &amp; Technology Blog</a>.</em></strong></p>\n<p>Last week, hundreds of innovators gathered at the World Bank IFC Center to brainstorm about how Open Data can be harnessed to help meet the challenge of sustainably feeding nine billion people by 2050.  The group included delegates from the G-8 group of nations, U.S. Government officials, private sector partners, Open Data advocates, technology experts, and nonprofit leaders – all participants in the first-of-its-kind G-8 International Conference on Open Data for Agriculture.</p>\n<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/2013/05/full-speed-ahead-for-open-ag-data/openagdata/\"><img-here n=\"0\"></a><figcaption>Participants in the G-8 International Conference on Open Data for Agriculture, including US Chief Technology Todd Park, listen to opening remarks by Agriculture Secretary Tom Vilsack in Washington, D.C. on Monday, Apr. 29, 2013. Photo Credit: Bob Nichols/USDA</figcaption></figure>\n<p>The foundation for such collaboration was set by President Obama’s first ever global development policy which emphasizes broad-based economic growth, innovation, and partnership; and the President’s leadership on food security through the <a href=\"http://www.feedthefuture.gov/resource/laquila-food-security-initiative-final-report-2012\">L’Aquila Food Security Initiative</a> and <a href=\"http://www.feedthefuture.gov/\">Feed the Future</a>.  Then, at the 2012 G-8 Camp David Summit, the G-8 nations, African partners, the private sector and civil society launched the <a href=\"http://www.whitehouse.gov/the-press-office/2012/05/18/fact-sheet-g-8-action-food-security-and-nutrition\">New Alliance for Food Security and Nutrition</a> and committed to host a conference focused on sharing relevant data to help advance agriculture and ensure food security for people around the world. At the end of the year, the White House hosted a <a href=\"http://www.whitehouse.gov/blog/2013/01/03/datajam-innovators-and-entrepreneurs-unleash-open-data-global-development\">Global Development Data Jam</a>—the first high-level U.S. Government event to feature the potential of Open Data to address global challenges.</p>\n<p>Last week’s G-8 “Open Ag Data” conference hosted by the USDA, built on this important groundwork by focusing on ways to ensure that Open Data about agriculture are not only available, but also put to good use. It also highlighted some excellent work that’s already underway and making positive change in the Open Ag Data arena, including:</p>\n<ul>\n<li><em>MFarm</em> has built a mobile application that allows farmers to receive accurate, real-time crop-price information from five major markets in Kenya, via daily text message, six days per week. The service helps farmers to make informed decisions on what to plant when, how to price produce, and where to sell to the largest profit.  MFarm is currently refining their service and will soon begin integrating USAID data into their product to help deliver more accurate price information to users.</li>\n<li><em>INSEAD</em> has introduced <em>Toto Agriculture</em>, a smartphone interface fueled by USAID data that provides village-specific agricultural data. Users can use this free application to access localized information on soil, pests, climate, and planting tips in over 100 languages.</li>\n<li><em>iPlant:</em> A community driven collaborative of researchers, educators, and students working to enrich all plant sciences through the development of the cyberinfrastructure essential for modern biology. The collaborative can sequence the genome of an individual cow in 3 hours, taking the time of sequencing from months down to hours.</li>\n</ul>\n<p>But this is just the beginning. At last week’s conference, USDA, USAID, and a number of other entities—both domestic and international—unleashed a host of new datasets, tools, and platforms—with more to come in the weeks and months ahead. For our part, the U.S. Government:</p>\n<ul>\n<li>Launched <a href=\"http://www.data.gov/food/community/food\">The Food, Agriculture, and Rural “data community</a>” on Data.gov, which offers more than 300 datasets (and growing!) that relate to the social, economic, and environmental aspects of agriculture. For example, the new community offers Quick Stats—a comprehensive tool for accessing agricultural data profiles by subject area or commodity, such as crops and plants, or livestock. Over the next few months, USDA will make these data available in a robust Application Programming Interface (API) to enable easier sharing of data by third party applications and services.</li>\n<li>The Millennium Challenge Corporation released an <a href=\"http://data.mcc.gov/evaluations\">open evaluation data catalog</a> that contains household survey metadata from food security programs in Armenia, El Salvador, Ghana, and the Philippines, and more data is coming soon.</li>\n<li>Launched <a href=\"http://usaid.gov/developer\">USAID.gov/Developer</a>, a page that curates APIs and datasets specifically for developers looking to scrub in and work with open global development data. APIs include the U.S. Overseas Loans and Grants, or Greenbook, which encompasses all international aid funding allocations.  This data will help developers and researchers more dynamically parse these data, that goes all the way back to the Marshall Plan.</li>\n</ul>\n<p>We can’t wait to see what entrepreneurs, nonprofits, researchers, scientists and others around the world do with these new resources, and what exciting innovations emerge. We’re also excited to strengthen our partnership with other countries and the private sector to further liberate data and improve global food security.</p>\n<p>The G-8 Open Data for Agriculture Conference was a great start.  We look forward to seeing the Open Ag Data movement continue—leveraging data, collaboration, and innovation to accelerate progress toward our food security goals.</p>\n<p>There are steps you can take right now to get involved in the Open Ag Data movement:</p>\n<ul>\n<li>Visit the new <a href=\"http://www.data.gov/food/community/food\">Food, Agriculture, and Rural data community</a> on Data.gov</li>\n<li>Join the conversation about Open Agriculture Data using the hashtag <a href=\"https://twitter.com/search?q=%23OpenAgData&amp;src=hash\">#OpenAgData</a> on Twitter</li>\n<li>Check out USAID’s new <a href=\"http://www.usaid.gov/developer\">Developer Resource Page</a></li>\n<li><a href=\"http://blogs.usda.gov/2013/04/29/open-data-for-agriculture-offers-lift-off-for-global-food-security/\">Read a blog</a> and <a href=\"http://blogs.usda.gov/2013/04/30/open-agricultural-data-at-your-fingertips/\">watch a video</a> from the G-8 Open Agriculture Data conference.</li>\n</ul>\n<p><em>Todd Park is the U.S. Chief Technology Officer.</em></p>\n<p><em>Tom Vilsack is the U.S. Secretary of Agriculture.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/openagdata.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/openagdata-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/openagdata-240x159.jpg"
+    ],
+    [
+     430,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/openagdata.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "data-jam",
+   "name": "Data Jam"
+  },
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "g-8",
+   "name": "G-8"
+  },
+  {
+   "slug": "g8",
+   "name": "G8"
+  },
+  {
+   "slug": "global-development-data-jam",
+   "name": "Global Development Data Jam"
+  },
+  {
+   "slug": "laquila-food-security-initiative",
+   "name": "L'Aquila Food Security Initiative"
+  },
+  {
+   "slug": "mfarm",
+   "name": "MFarm"
+  },
+  {
+   "slug": "new-alliance-for-food-security-and-nutrition",
+   "name": "New Alliance for Food Security and Nutrition"
+  },
+  {
+   "slug": "open-ag",
+   "name": "open ag"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "open-data-for-agriculture",
+   "name": "Open Data for Agriculture"
+  },
+  {
+   "slug": "todd-park",
+   "name": "Todd Park"
+  },
+  {
+   "slug": "tom-vilsack",
+   "name": "Tom Vilsack"
+  }
+ ],
+ "words": 859,
+ "key": "/2013/05/full-speed-ahead-for-open-ag-data",
+ "year": "2013",
+ "month": "05",
+ "slug": "full-speed-ahead-for-open-ag-data",
+ "original": "https://blog.usaid.gov/2013/05/full-speed-ahead-for-open-ag-data/",
+ "capture": "20230424220717",
+ "listed": true,
+ "first_good": "20131117121835",
+ "captures": 34,
+ "later_status": "403",
+ "later_ts": "20241216085304"
+}

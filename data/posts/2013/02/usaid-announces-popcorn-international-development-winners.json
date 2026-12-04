@@ -1,0 +1,82 @@
+{
+ "title": "USAID Announces #Popcorn + International Development Winners",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-02-22",
+ "html": "<p>At the end of January, we asked our partners for videos that showcased the creative ways digital space is used for development. The <a href=\"http://blog.usaid.gov/2013/01/call-for-video-submissions-social-media-development/\">call for submissions</a> was In participation with the global <a href=\"http://socialmediaweek.org/washingtondc/schedule\">Social Media Week 2013</a> at which USAID participated for the first time this year.</p>\n<figure class=\"alignright\"><a href=\"http://www.youtube.com/watch?v=3HK_P1IhHTc&amp;list=PL5lxl424rCpZntf-0609ql7FDy9WFV5pX&amp;index=10\"><img-here n=\"0\"></a><figcaption>Beny, a peer educator in the DRC uses Facebook to educate society about HIV prevention.</figcaption></figure>\n<p>We received more than 50 videos from around the world, and we selected 20 that best illustrated how technology directly advances development and social good. We welcomed participants and others interested in social media to our headquarters at the Ronald Reagan Building in Washington this afternoon, and shared a dynamic dialogue about the approaches organizations used, the successes they experienced, and the challenges they faced.</p>\n<p>Thank you to all those who submitted videos to us! More importantly, thank you for the great work you are doing for making our world a better place to live.</p>\n<p>Watch the final <a href=\"http://www.youtube.com/playlist?list=PL5lxl424rCpZntf-0609ql7FDy9WFV5pX\">playlist</a> that includes all winners. Follow the conversation on <a href=\"https://twitter.com/USAID\">Twitter</a> about the video showcase at #smwUSAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/02/beny-460x305.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/beny-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/beny-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/beny-460x305.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/beny-600x398.jpg"
+    ],
+    [
+     638,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/beny.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "social-media",
+   "name": "Social Media"
+  },
+  {
+   "slug": "social-media-week",
+   "name": "Social Media Week"
+  },
+  {
+   "slug": "social-media-week-dc",
+   "name": "Social Media Week DC"
+  },
+  {
+   "slug": "video",
+   "name": "Video"
+  }
+ ],
+ "words": 175,
+ "key": "/2013/02/usaid-announces-popcorn-international-development-winners",
+ "year": "2013",
+ "month": "02",
+ "slug": "usaid-announces-popcorn-international-development-winners",
+ "original": "https://blog.usaid.gov/2013/02/usaid-announces-popcorn-international-development-winners/",
+ "capture": "20230605172849",
+ "listed": true,
+ "first_good": "20130425054150",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240617205128"
+}

@@ -1,0 +1,74 @@
+{
+ "title": "Photo of the Week: Learning in South Sudan",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-16",
+ "html": "<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>Learning in South Sudan. Photo Credit: Ezra Simon</figcaption></figure>\n<p>Students in Northern Bahr el-Ghazal State of <a href=\"http://www.usaid.gov/south-sudan\">South Sudan</a> in a temporary classroom set up so they can continue to learn while they wait for a permanent school to be built.  Since the Consolidated Peace Agreement (PCA), the number of classrooms in the country has increased but school infrastructure remains an overwhelming need. Despite recent investments by a few key donors 70% of learning is done under tents, in the open air, or in semi-permanent structures. New efforts by USAID seek to address this problem.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/04/education2-460x307.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/education2-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/education2-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/education2-460x307.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/education2-600x401.jpg"
+    ],
+    [
+     622,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/education2.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "consolidated-peace-agreement",
+   "name": "Consolidated Peace Agreement"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "primary-education",
+   "name": "Primary Education"
+  },
+  {
+   "slug": "south-sudan",
+   "name": "South Sudan"
+  }
+ ],
+ "words": 93,
+ "key": "/2013/04/photo-of-the-week-learning-in-south-sudan",
+ "year": "2013",
+ "month": "04",
+ "slug": "photo-of-the-week-learning-in-south-sudan",
+ "original": "https://blog.usaid.gov/2013/04/photo-of-the-week-learning-in-south-sudan/",
+ "capture": "20230530071820",
+ "listed": true,
+ "first_good": "20130423172527",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20240527090634"
+}

@@ -1,0 +1,99 @@
+{
+ "title": "The Road to a ‘Data Ecosystem’ for Modern Abolitionists",
+ "design": "later",
+ "author": "Dave Blair, PhD student at Georgetown University",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-20",
+ "html": "<p><em>In March, the United States Agency for International Development (USAID) and its partners announced the winners of its </em><a href=\"http://www.challengeslavery.org/\"><em>Counter-Trafficking in Persons (C-TIP) Campus Challenge Tech Contest</em></a><em>– a global call to college students to develop creative technology solutions to help prevent human trafficking. USAID invited some of the contest winners and participants to Washington, D.C., this April to participate in the </em><a href=\"http://www.whitehouse.gov/endtrafficking\"><em>White House Forum to Combat Human Trafficking</em></a><em> and discuss their winning concepts with USAID staff and partner organizations – this is a blog about one of the student’s trip to Washington.<br>\n</em></p>\n<p>I consider it a tremendous privilege to contribute to the fight against modern day slavery. I remember a student conference in 2003, listening to the speaker’s impassioned plea to intervene on the behalf of those in chains, and yet, despite many attempts to get connected to the work of <a href=\"http://www.usaid.gov/trafficking\">fighting human trafficking</a>, it took the better part of the last decade for me to plug into the field.  Remembering this time of frustrated passion, I am so encouraged seeing initiatives like USAID’s <a href=\"http://www.challengeslavery.org/\">Challenge Slavery</a> invite people into the movement and engage new generations of abolitionists. There is a new spirit in the anti-trafficking movement – perhaps, the simple realization that we can now call it a “movement” captures this sense.</p>\n<p>Traffickers have a market worth billions of dollars, and traffickers find it far too easy to collaborate online. We, on the other hand, have to work hard in order to collaborate – for example, the competition for grants in the non-profit world often dissuades organizations from working together. This creates an “anti-market” where information is scarce and people have a hard time finding places where they can help. But this is changing, as evidenced by the thousands of student groups raising awareness about human trafficking on campus and off and the success of consumer apps that target a consumer’s “<a href=\"http://slaveryfootprint.org/\">slavery footprint</a>“. Rather than spending their time trying to find some way to help, this next generation is able to spend their time actually helping.  I believe that technology can help us take this trend to the next level, by creating a “synthetic market” where information flows readily and people can easily get to the right places to plug in.</p>\n<p>Toward this end, I believe a “Data Ecosystem” can provide the technical backbone organizations and activists need in order to collaborate – a place where all their systems can talk to each other, basically a common language for the movement. An emergency shelter should be able to send a file to law enforcement if a friend of one of their clients is in danger. A volunteer should be able to link to a website, describe their skill sets, and plug into an organization within the anti-trafficking movement. A local partnership of non-governmental organizations (NGOs) should be able to link up their networks and analyze the local trafficking situation together.</p>\n<p>Technology is really about relationships – it isn’t simply a program or a piece of hardware, but a means for people to interact with other people. The best way that the ecosystem works is by creating efficient collaboration spaces or “shared networks” for partnerships that already exist – like the <a href=\"http://www.baatc.org/\">Bay Area Anti-Trafficking Coalition</a>– so that we can amplify and accelerate the good work and best ideas that are already happening. Then, we connect the networks, and from their conversation, we get a grassroots picture of what’s really going on and what we can all do to help. If we get all the really great tech people involved in the anti-trafficking movement in a room together, empowered by their leaders to build this shared space, I truly believe we can make all of this happen.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "app",
+   "name": "App"
+  },
+  {
+   "slug": "bay-area-anti-trafficking-coalition",
+   "name": "Bay Area Anti-Trafficking Coalition"
+  },
+  {
+   "slug": "c-tip-policy",
+   "name": "C-TIP policy"
+  },
+  {
+   "slug": "challenge-slavery",
+   "name": "Challenge Slavery"
+  },
+  {
+   "slug": "counter-trafficking",
+   "name": "counter-trafficking"
+  },
+  {
+   "slug": "ctip",
+   "name": "CTIP"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "endtrafficking",
+   "name": "endtrafficking"
+  },
+  {
+   "slug": "human-trafficking",
+   "name": "Human Trafficking"
+  },
+  {
+   "slug": "mobile-applications",
+   "name": "mobile applications"
+  },
+  {
+   "slug": "modern-slavery",
+   "name": "Modern Slavery"
+  },
+  {
+   "slug": "partnerships",
+   "name": "Partnerships"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "trafficking",
+   "name": "Trafficking"
+  },
+  {
+   "slug": "white-house",
+   "name": "White House"
+  }
+ ],
+ "words": 619,
+ "key": "/2013/05/the-road-to-a-data-ecosystem-for-modern-abolitionists",
+ "year": "2013",
+ "month": "05",
+ "slug": "the-road-to-a-data-ecosystem-for-modern-abolitionists",
+ "original": "https://blog.usaid.gov/2013/05/the-road-to-a-data-ecosystem-for-modern-abolitionists/",
+ "capture": "20230321002647",
+ "listed": true,
+ "first_good": "20150914232510",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240527022826"
+}

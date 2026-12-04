@@ -1,0 +1,43 @@
+{
+ "title": "In the News",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-12-30",
+ "html": "<p><strong>December 27:</strong> The <a href=\"http://www.digitaljournal.com/article/301790\">Digital Journal</a> reported that the European Union contributed 36 million euros to help fund phase two of the Philippines’ Heath Sector Policy Support Program. The money will be used to improve the health of the poor and disadvantaged people in the country. USAID is a supporter and donor of the program.</p>\n<p><strong>December 29:</strong> <a href=\"http://www.theaustralian.com.au/news/nation/us-to-try-aussie-on-afghan-bribe/story-e6frg6nf-1225977467300\">The Australian</a> published a report that an Australian man accused of soliciting a $190,000 bribe over a building contract in Afghanistan will be extradited to the U.S. to face trial. The man was caught in an undercover sting conducted by USAID and involved contracts dealing with the construction of schools and hospitals.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "philippines",
+   "name": "Philippines"
+  }
+ ],
+ "words": 108,
+ "key": "/2010/12/in-the-news",
+ "year": "2010",
+ "month": "12",
+ "slug": "in-the-news",
+ "original": "https://blog.usaid.gov/2010/12/in-the-news/",
+ "capture": "20210805195150",
+ "listed": false,
+ "first_good": "20110105075004",
+ "captures": 30,
+ "later_status": "",
+ "later_ts": ""
+}

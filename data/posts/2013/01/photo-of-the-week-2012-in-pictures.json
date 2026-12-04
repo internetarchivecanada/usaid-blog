@@ -1,0 +1,61 @@
+{
+ "title": "Photo of the Week: 2012 in Pictures",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-01-02",
+ "html": "<p>This week’s “Photo of the Week” is a compilation of photos from major events throughout 2012. It was a busy year to say the least. We continued to work to combat <a href=\"http://www.usaid.gov/results-data/success-stories/technology-builds-resilience-among-pastoralists\">drought</a> in the Sahel region, we successfully launched the <a href=\"http://5thbday.usaid.gov/pages/Home.aspx\">Child Survival Call to Action</a>,hosted the <a href=\"http://www.usaid.gov/frontiers\">Frontiers in Development</a> Conference, we closed our USAID mission in <a href=\"http://www.usaid.gov/news-information/frontlines/new-players-and-graduation/your-voice-panama-stands-its-own\">Panama</a>, and continued our efforts in providing assistance all around the world. Stay tuned this new year for our weekly blog feature “Photo of the Week”.</p>\n\n<frame-here src=\"http://www.flickr.com/apps/slideshow/show.swf?v=122138\"></frame-here>",
+ "images": [],
+ "videos": [],
+ "frames": [
+  "http://www.flickr.com/apps/slideshow/show.swf?v=122138"
+ ],
+ "topics": [
+  {
+   "slug": "cross-cutting-programs",
+   "name": "Cross-Cutting Programs"
+  },
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "child-survival-call-to-action",
+   "name": "Child Survival Call to Action"
+  },
+  {
+   "slug": "panama",
+   "name": "Panama"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "sahel-region",
+   "name": "Sahel region"
+  }
+ ],
+ "words": 84,
+ "key": "/2013/01/photo-of-the-week-2012-in-pictures",
+ "year": "2013",
+ "month": "01",
+ "slug": "photo-of-the-week-2012-in-pictures",
+ "original": "https://blog.usaid.gov/2013/01/photo-of-the-week-2012-in-pictures/",
+ "capture": "20230325112354",
+ "listed": true,
+ "first_good": "20130110013724",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20231203012427"
+}

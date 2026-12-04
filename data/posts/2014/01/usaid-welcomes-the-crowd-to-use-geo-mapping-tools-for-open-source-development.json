@@ -1,0 +1,117 @@
+{
+ "title": "USAID Welcomes the Crowd to Use Geo-Mapping Tools for Open Source Development",
+ "design": "later",
+ "author": "Evan Papp, Public Affairs - Office of Transition Initiatives, USAID, with support from Andrew Wiseman, GIS – Office of Transition Initiatives, USAID",
+ "author_slug": "lpa-admin",
+ "date": "2014-01-29",
+ "html": "<p>In 2014, USAID’s embrace of open source tools and crowdsourcing projects will continue to improve the effectiveness of U.S. development assistance while creating new opportunities for the communities where we work. USAID took the unprecedented step in June 2012 to improve government transparency by<a href=\"http://blog.usaid.gov/2012/06/with-a-little-help-from-the-crowd-usaid-increases-government-transparency/\"> hosting a crowdsourcing event</a> to open up access to the public to help map USAID’s loan guarantee data. Crowdsourcing leverages small amounts of volunteer time from a large group of people to finish tasks too large for a smaller group to complete. Open source development is often complementary with crowdsourcing and is helping to accelerate global innovation by promoting universal access to free software and hardware designs, which anyone can use and improve upon.</p>\n<blockquote><p>“These aren’t boxed tools that no one can fiddle with. These are evolving tools that can be improved in the future.”<br>\nAndrew Wiseman<br>\nGeographic Information Unit<br>\nOffice of Transition Initiatives<br>\nUSAID</p></blockquote>\n<p>USAID’s GeoCenter recently wrote about an <a href=\"http://blog.usaid.gov/2014/01/open-cities-and-crisis-mapping/\">Open Cities and Crisis Mapping initiative</a>. The <a href=\"http://hot.openstreetmap.org/projects/haiti-2\">Humanitarian OpenStreetMap team</a> is an important USAID partner that applies the principles of open source mapping and open data sharing for humanitarian response and economic development. OpenStreetMap is like Wikipedia but with an intention to create a free and open map of the entire world, built entirely by volunteers.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2014/01/fig1.png\"><img-here n=\"0\"></a><figcaption>Figure 1 – St. Marc, Haiti – OSM map with limited data</figcaption></figure>\n<p>In 2012, USAID’s Office of Transition Initiatives (OTI) partnered with OpenStreetMap to train 30 youth to<a href=\"http://hot.openstreetmap.org/projects/field_mapping_in_saint_marc_haiti_0\"> map the city of Saint Marc</a>, Haiti (compare before and after images of Figure 1 and 2). The activity produced the most complete data available anywhere for that part of the country with detailed maps of streets, houses, shops, restaurants, schools, hospitals, water points, and agricultural areas, as well as building the capacity of the youth. Some of the mappers have since worked on mapping projects for other donors, like<a href=\"http://www.acted.org/en/haiti\"> ACTED</a> and Mercy Corps in Haiti</p>\n<p>The better data provided by these maps allowed for better planning and analysis, which eventually led to the generation of new project ideas. USAID’s Jessica Bryant who worked on the St. Marc and Limonade OpenStreetMap activities,<a href=\"https://medium.com/medium-for-haiti/f4582ed41656\"> said</a> that the new technology is combined with “some basic, traditional development principles: projects work better when information and agency are in the hands of local community members, they are more successful when participants can see tangible results from their work, and ownership is key…[And] the areas where they have worked have become the best mapped cities in Haiti.” According to USAID’s Geographic Information Specialist, Andrew Wiseman, who was also involved with the OpenStreetMap activities, “OpenStreetMap often has better and more recent data than other available data sets and maps, especially in the developing world.”</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2014/01/fig2.png\"><img-here n=\"1\"></a><figcaption>Figure 2– St. Marc, Haiti – OSM map after volunteers added data</figcaption></figure>\n<p>USAID’s <a href=\"http://usaidlearninglab.org/lab-notes/usaidoti-presents-new-gis-mapping-tools-non-techies/\">Learning Improvement Projects</a>, which aims to catalyze Agency learning by sharing lessons from innovative projects, supported Wiseman’s proposal to better utilize open source mapping by beta testing <a href=\"http://fieldpapers.org/\">FieldPapers.org</a> within the OpenStreetMap platform. Although OpenStreetMap holds enormous potential to help development and humanitarian assistance, Wiseman saw a couple barriers to entry for non-GIS professionals and local communities that include:</p>\n<ol>\n<li>Challenges to downloading data from the system for research, analysis, and planning; and</li>\n<li>Difficulty taking the data into the field, using it to take notes, or document specific landmarks./li&gt;</li>\n</ol>\n<p>Wiseman envisions Fieldpapers.org as an important community mapping tool for humanitarian groups and development practitioners because Field Papers enables anyone to choose a location anywhere in the world and download an atlas from OpenStreetMap. Field Papers then allows the user to print out the atlas, take it into the field, and take notes. Field papers also allows users to take a scan or take a picture of their marked-up atlas and re-upload it onto the right location on OpenStreetMap, essentially empowering non-professional mappers to document their findings that can be shared with a global crowd for further analysis and planning.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2014/01/fig3.png\"><img-here n=\"2\"></a><figcaption>Figure 3 – OSM map of Cite-Soleil, Haiti/Google Map of Cite-Soleil, Haiti</figcaption></figure>\n<p>OpenStreetMap and Field Papers is changing the way USAID does business by freely sharing open source mapping programs and bringing in the global community to help solve local problems. Wiseman emphasized that these “aren’t boxed tools that no one can fiddle with. These are evolving tools that can be improved in the future… Anyone can use this stuff.”</p>\n<p>By embracing innovations in open source technology and crowd sourcing collaboration, USAID will continue to improve the effectiveness of U.S. development assistance by expanding opportunities for smarter development.</p>\n<p>For more information on USAID’s Office of Transition Initiatives, please visit: <a href=\"http://www.usaid.gov/political-transition-initiatives\">http://www.usaid.gov/political-transition-initiatives</a>, follow us on Twitter <a href=\"https://twitter.com/USAIDOTI\">https://twitter.com/USAIDOTI</a> and like us on Facebook <a href=\"https://www.facebook.com/USAIDOTI\">https://www.facebook.com/USAIDOTI</a>.</p>\n<p>For more information on Open Street Map, please visit: <a href=\"http://www.openstreetmap.org\">http://www.openstreetmap.org</a>.<br>\nFor more information on Field Papers, please visit: <a href=\"http://www.fieldpapers.org\">http://www.fieldpapers.org.</a></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/01/fig1-240x161.png",
+   "alt": "Figure 1   – St. Marc, Haiti – OSM map with limited data",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig1-150x100.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig1-240x161.png"
+    ],
+    [
+     269,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig1.png"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2014/01/fig1.png"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/01/fig2-240x163.png",
+   "alt": "Figure 2– St. Marc, Haiti – OSM map after volunteers added data",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig2-150x102.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig2-240x163.png"
+    ],
+    [
+     266,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig2.png"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2014/01/fig2.png"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/01/fig3-240x138.png",
+   "alt": "Figure 3 - OSM map of Cite-Soleil, Haiti/Google Map of Cite-Soleil, Haiti",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig3-150x86.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig3-240x138.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig3-460x265.png"
+    ],
+    [
+     473,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/fig3.png"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2014/01/fig3.png"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "crisis-mapping",
+   "name": "crisis mapping"
+  },
+  {
+   "slug": "crowdsourcing",
+   "name": "Crowdsourcing"
+  },
+  {
+   "slug": "mapping",
+   "name": "Mapping"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "open-source",
+   "name": "open source"
+  },
+  {
+   "slug": "science-and-technology",
+   "name": "Science and Technology"
+  }
+ ],
+ "words": 792,
+ "key": "/2014/01/usaid-welcomes-the-crowd-to-use-geo-mapping-tools-for-open-source-development",
+ "year": "2014",
+ "month": "01",
+ "slug": "usaid-welcomes-the-crowd-to-use-geo-mapping-tools-for-open-source-development",
+ "original": "https://blog.usaid.gov/2014/01/usaid-welcomes-the-crowd-to-use-geo-mapping-tools-for-open-source-development/",
+ "capture": "20230330004827",
+ "listed": true,
+ "first_good": "20140309234013",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20230929155240"
+}

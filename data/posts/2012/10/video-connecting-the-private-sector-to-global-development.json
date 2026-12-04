@@ -1,0 +1,44 @@
+{
+ "title": "Video: Connecting the Private Sector to Global Development",
+ "design": "later",
+ "author": "Stephanie Grosser",
+ "author_slug": "lpa-admin",
+ "date": "2012-10-22",
+ "html": "<video-here kind=\"youtube\" id=\"pKpwidOQdBw\"></video-here>\n<p>Last week, USAID’s Development Credit Authority and the USAID Uganda Mission released a new video that will make you rethink development. Take a look at how effective private sector partnerships can positively impact people’s lives</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "pKpwidOQdBw"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "development-credit-authority",
+   "name": "Development Credit Authority"
+  }
+ ],
+ "words": 35,
+ "key": "/2012/10/video-connecting-the-private-sector-to-global-development",
+ "year": "2012",
+ "month": "10",
+ "slug": "video-connecting-the-private-sector-to-global-development",
+ "original": "https://blog.usaid.gov/2012/10/video-connecting-the-private-sector-to-global-development/",
+ "capture": "20230325170611",
+ "listed": true,
+ "first_good": "20121026041759",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20230930023826"
+}

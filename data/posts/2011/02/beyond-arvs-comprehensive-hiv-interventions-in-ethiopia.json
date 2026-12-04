@@ -1,0 +1,68 @@
+{
+ "title": "Beyond ARVs: Comprehensive HIV Interventions in Ethiopia",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-02-14",
+ "html": "<p>An estimated 1.1 million people in <a href=\"http://www.usaid.gov/ethiopia\">Ethiopia</a> are living with <a href=\"https://www.usaid.gov/what-we-do/global-health/hiv-and-aids\">HIV/AIDS</a>, which makes the country home to one of the largest populations of HIV-infected individuals in the world, according to UNAIDS.  Ethiopia is also one of the poorest countries in the world; only four countries fare worse than Ethiopia on the UN Development Program’s Human Poverty Index.</p>\n<p>For people living with HIV in Ethiopia, health care is not just about medicine.  Without adequate <a href=\"http://www.usaid.gov/what-we-do/global-health/nutrition\">nutrition</a>, income, and social support, they are unable to complete their treatments and stay healthy.  The videos below show how U.S. support is comprehensively addressing the needs of HIV-positive individuals and their communities.</p>\n<p><em>Follow Shewarged Kassa, an HIV-positive case worker, as she visits and counsels patients unable to travel to the local health center for treatment. </em></p>\n<video-here kind=\"youtube\" id=\"a4W8yqd-RZ0\"></video-here>\n<p><em>Visit the pastures near Addis Ababa, where HIV-positive dairy farmers are benefiting from improved livelihoods and a renewed sense of self-worth.</em></p>\n<video-here kind=\"youtube\" id=\"pV0qnH9NEBw\"></video-here>\n<p>In fiscal year 2010, Ethiopia received over $320 million in U.S. HIV/AIDS funding.  Through the <a href=\"http://www.pepfar.gov/\">President’s Emergency Plan for HIV/AIDS Relief</a>, in 2010 in Ethiopia, over 200,000 people received life-saving treatment, more than six million received counseling and testing, and millions more were reached by prevention programs.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "a4W8yqd-RZ0"
+  },
+  {
+   "kind": "youtube",
+   "id": "pV0qnH9NEBw"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "entrepreneurship",
+   "name": "Entrepreneurship"
+  },
+  {
+   "slug": "ethiopia",
+   "name": "Ethiopia"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  },
+  {
+   "slug": "nutrition",
+   "name": "Nutrition"
+  },
+  {
+   "slug": "pepfar",
+   "name": "PEPFAR"
+  },
+  {
+   "slug": "public-private-partnerships",
+   "name": "Public Private Partnerships"
+  }
+ ],
+ "words": 200,
+ "key": "/2011/02/beyond-arvs-comprehensive-hiv-interventions-in-ethiopia",
+ "year": "2011",
+ "month": "02",
+ "slug": "beyond-arvs-comprehensive-hiv-interventions-in-ethiopia",
+ "original": "https://blog.usaid.gov/2011/02/beyond-arvs-comprehensive-hiv-interventions-in-ethiopia/",
+ "capture": "20230402050553",
+ "listed": true,
+ "first_good": "20110215124257",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240527030057"
+}

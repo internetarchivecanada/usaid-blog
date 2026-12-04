@@ -1,0 +1,70 @@
+{
+ "title": "Making Every Vote Count",
+ "design": "later",
+ "author": "Rajiv Shah",
+ "author_slug": "rshah",
+ "date": "2010-05-15",
+ "html": "<figure class=\"alignleft\"><img-here n=\"0\"><figcaption>Kenya is using cutting-edge technology to help increase confidence in democracy -- facial recognition software and thumbprint scanners are used to issue voter IDs that help guarantee each citizen a voice in the electoral process.  USAID coordinates support for this pilot project with 11 other donors.</figcaption></figure>\n<p>Today we visited an innovative, biometric voter registration site designed to strengthen the electoral system ahead of the August constitutional referendum.</p>\n<p>With support from USAID, Kenya’s Interim Independent Electoral Commission (IIEC) is using the latest technology — webcams, thumbprint scanners and light-weight printers, all solar-powered so they’re not reliant on the grid — to protect the integrity of the registration process.</p>\n<p>Of Kenya’s 210 constituencies, 18 are piloting this electronic registration system. So far, 1.5 million Kenyans have electronically registered and received their voter ID cards at pilot sites throughout the country.<br>\n<br>\nThe violence that followed Kenya’s 2007 presidential election highlighted the need for immediate election reform. That’s why we’re making these important investments now. In addition to the biometric registration technology, USAID is building the capacity of the new IIEC secretariat, designing and implementing a new election results management system, providing communication equipment, and supporting civic education.</p>\n<p>Voter registration is key to a healthy democracy.  People need to know that their votes count.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/Voter-Registration-In-Kenya-300x225.jpg",
+   "alt": "Facial recognition software and thumbprint scanners are used to issue voter IDs.",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/Voter-Registration-In-Kenya-300x225.jpg"
+    ],
+    [
+     1023,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/Voter-Registration-In-Kenya-1023x770.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  }
+ ],
+ "words": 210,
+ "key": "/2010/05/making-every-vote-count",
+ "year": "2010",
+ "month": "05",
+ "slug": "making-every-vote-count",
+ "original": "https://blog.usaid.gov/2010/05/making-every-vote-count/",
+ "capture": "20230325054235",
+ "listed": true,
+ "first_good": "20110130032252",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20241224152722"
+}

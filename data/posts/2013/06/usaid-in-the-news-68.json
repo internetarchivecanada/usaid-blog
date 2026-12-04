@@ -1,0 +1,90 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Josie Green, USAID intern",
+ "author_slug": "lpa-admin",
+ "date": "2013-06-29",
+ "html": "<figure class=\"alignright\"><img-here n=\"0\"><figcaption>President Obama delivers remarks during a visit to the Feed the Future Agricultural Technologies Marketplace in Senegal. Photo credit: Kate Gage, USAID</figcaption></figure>\n<p>Jeff Mason and Mark Felsenthal published an article in <a href=\"http://uk.reuters.com/article/2013/06/28/uk-obama-africa-idUKBRE95Q0U420130628\">Reuters </a>about the POTUS trip to Africa. The article mentions food security and public aid as two of the issues the Obama team believes are success stories. USAID administrator, Raj Shah told reporters that Africa had seen a steady increase in resources under Obama’s administration despite a tough budget environment.</p>\n<p>In its “Well” blog, the <a href=\"http://well.blogs.nytimes.com/2013/06/24/getting-men-to-want-to-use-condoms/?ref=health\">New York Times</a> takes a look at “a chronic and serious public health obstacle: Most men do not like condoms.” The Bill and Melinda Gates Foundation urge developers to develop ‘a next-generation condom that significantly preserves or enhances pleasure.’ Jeff Spieler, a senior technical adviser on population and reproductive health at USAID is quoted in the blog.</p>\n<p>A recent <a href=\"http://www.usaid.gov/news-information/press-releases/statement-rajiv-shah-lesbian-gay-bisexual-transgender-pride-month\">press release</a> from USAID issues a statement by USAID Administrator Rajiv Shah in regards to LGBTI pride month. He says in the statement, “At USAID, equality is not only a matter of human rights but also critical to sustainable, comprehensive and inclusive development.”</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/06/obama_senegal_shah.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/obama_senegal_shah-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/obama_senegal_shah-240x159.jpg"
+    ],
+    [
+     346,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/obama_senegal_shah.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "condoms",
+   "name": "condoms"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "human-rights",
+   "name": "Human Rights"
+  },
+  {
+   "slug": "lgbt",
+   "name": "LGBT"
+  },
+  {
+   "slug": "obamainafrica",
+   "name": "ObamainAfrica"
+  },
+  {
+   "slug": "potus",
+   "name": "POTUS"
+  },
+  {
+   "slug": "president-obama",
+   "name": "President Obama"
+  },
+  {
+   "slug": "pride",
+   "name": "PRIDE"
+  }
+ ],
+ "words": 188,
+ "key": "/2013/06/usaid-in-the-news-68",
+ "year": "2013",
+ "month": "06",
+ "slug": "usaid-in-the-news-68",
+ "original": "https://blog.usaid.gov/2013/06/usaid-in-the-news-68/",
+ "capture": "20230324230202",
+ "listed": true,
+ "first_good": "20140719194016",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20231003180414"
+}

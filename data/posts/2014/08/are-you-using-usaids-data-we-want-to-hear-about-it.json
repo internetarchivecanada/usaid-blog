@@ -1,0 +1,111 @@
+{
+ "title": "Are you using USAID’s data? We want to hear about it!",
+ "design": "later",
+ "author": "Alana Marsili",
+ "author_slug": "rhohmann",
+ "date": "2014-08-22",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2014/08/pngbase64e042d5079e19b7b1.jpg\"><img-here n=\"0\"></a><figcaption>The Feed the Future Project is linking markets in Mozambique with mobile phones / CNFA</figcaption></figure>\n<p>USAID’s commitment to development innovation by leveraging data extends throughout the history of the Agency. However, this has become more recognizable with the introduction of new technologies. You can now access Development Experience Clearinghouse (DEC) documents and a map of USAID’s global development work as<a href=\"http://www.usaid.gov/results-and-data/mobile-apps\"> iPhone applications</a>.</p>\n<p>The U.S. Overseas Loans and Grants, Obligations and Loan Authorizations or “<a href=\"http://gbk.eads.usaidallnet.gov/\">Greenbook</a>” is one of the most accessed Agency datasets available to the public.</p>\n<p>From efforts to facilitate humanitarian aid to<a href=\"http://opencitiesproject.com/cities/kathmandu/\"> Kathmandu</a>, Nepal; to<a href=\"http://www.usaid.gov/sites/default/files/documents/2151/USAIDCrowdsourcingCaseStudy.pdf\"> crowdsourcing</a> the locations of USAID loan data, USAID and its partners are leveraging open data to advance global development.</p>\n<p>We have spent the past year developing governance, policy, and technological approaches to open its data for public use and continues to expand and enrich its<a href=\"http://www.usaid.gov/data\"> Open Data Listing</a>.</p>\n<p>So, how are you using USAID data?  Whether it’s for a school project, non-profit assistance, research, or private enterprise, we want to hear from you!</p>\n<p>USAID is increasing community engagement for open data to inform best data practices and ensure that we are meeting the demands of our data users. Whether we can improve your user experience or provide the community with data that supports new tools and technology, we are committed to the digital revolution and we want you to be a part of it.</p>\n<p>Please fill out our short <a href=\"http://svy.mk/1qmNV1T\">questionnaire</a> or contact us at <a href=\"mailto:opendata@usaid.gov\">opendata@usaid.gov</a>. We look forward to hearing how you are using USAID data and how USAID’s open data efforts can better serve you.</p>\n\n<h3>ABOUT THE AUTHOR</h3>\n<p>Alana Marsili is a Management and Program Analyst in the Performance Division of the Bureau for Management’s Office of Management Policy, Budget, and Performance.</p>\n\n<h3>Related Links:</h3>\n<ul>\n<li>Check out our <a href=\"http://blog.usaid.gov/2013/05/video-of-the-week-clean-kumasi-digital-tools-to-transform-urban-waste-management/\">video</a> on how digital tools are being used to transform urban waste management in Kumasi.</li>\n<li>Read about our coding competition, <a href=\"http://www.usaid.gov/news-information/frontlines/new-players-and-graduation/hacking-hunger-let-games-begin\">Hacking for Hunger</a>, where <a href=\"http://blog.usaid.gov/2012/07/developers-for-development-the-evolution-of-the-food-security-open-data-challenge/\">development-savvy tech-heads</a> used data to tackle food security</li>\n<li>Check out more about Hacking For Hunger, where the <a href=\"http://blog.usaid.gov/2012/10/usaid-hack-for-hunger-winners-showcase-open-data-on-world-food-day/\">winners of the competition</a> showcased open data on World Food Day.</li>\n</ul>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/08/pngbase64e042d5079e19b7b1.jpg",
+   "alt": "The Feed the Future Project is linking markets in Mozambique with mobile phones",
+   "srcset": [
+    [
+     180,
+     "https://blog.usaid.gov/wp-content/uploads/2014/08/pngbase64e042d5079e19b7b1-180x120.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2014/08/pngbase64e042d5079e19b7b1-300x200.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/08/pngbase64e042d5079e19b7b1-600x400.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2014/08/pngbase64e042d5079e19b7b1.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2014/08/pngbase64e042d5079e19b7b1.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "datasets",
+   "name": "datasets"
+  },
+  {
+   "slug": "dec",
+   "name": "DEC"
+  },
+  {
+   "slug": "development-experience-clearinghouse",
+   "name": "Development Experience Clearinghouse"
+  },
+  {
+   "slug": "greenbook",
+   "name": "Greenbook"
+  },
+  {
+   "slug": "loan-data",
+   "name": "loan data"
+  },
+  {
+   "slug": "mapping",
+   "name": "Mapping"
+  },
+  {
+   "slug": "mobile",
+   "name": "mobile"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "open-data-listing",
+   "name": "Open Data Listing"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "user-experience",
+   "name": "user experience"
+  },
+  {
+   "slug": "ux",
+   "name": "UX"
+  }
+ ],
+ "words": 353,
+ "key": "/2014/08/are-you-using-usaids-data-we-want-to-hear-about-it",
+ "year": "2014",
+ "month": "08",
+ "slug": "are-you-using-usaids-data-we-want-to-hear-about-it",
+ "original": "https://blog.usaid.gov/2014/08/are-you-using-usaids-data-we-want-to-hear-about-it/",
+ "capture": "20230818121121",
+ "listed": true,
+ "first_good": "20140827093401",
+ "captures": 39,
+ "later_status": "200",
+ "later_ts": "20240610175801"
+}

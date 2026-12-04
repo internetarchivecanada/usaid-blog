@@ -1,0 +1,70 @@
+{
+ "title": "Picture of the Week: A Social Pharmacy in Paraguay",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2011-10-07",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2011/10/picture-of-the-week-social-pharmacies-in-paraguay/farmacia-social/\"><img-here n=\"0\"></a><figcaption>A woman in Paraguay at a social pharmacy. Photo Credit: Laura Alvarez,  USAID/Paraguay.</figcaption></figure>\n<p>A woman in Carmen del Paraná, a small town in rural Paraguay works at a social pharmacy program at the local hospital. This program implemented by local health councils with technical assistance from USAID/Paraguay helps pharmacies keep prices for medicine affordable for low-income communities who do not normally have access to medical supplies and often cannot afford regular prices of basic medicines. Money for the pharmacies is channeled through a revolving fund managed by the local health councils in each community, in coordination with the municipal and departmental governments and the departmental health council.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/10/farmacia-social-290x300.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     290,
+     "https://blog.usaid.gov/wp-content/uploads/2011/10/farmacia-social-290x300.jpg"
+    ],
+    [
+     532,
+     "https://blog.usaid.gov/wp-content/uploads/2011/10/farmacia-social-532x550.jpg"
+    ],
+    [
+     1347,
+     "https://blog.usaid.gov/wp-content/uploads/2011/10/farmacia-social.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "paraguay",
+   "name": "Paraguay"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "words": 107,
+ "key": "/2011/10/picture-of-the-week-social-pharmacies-in-paraguay",
+ "year": "2011",
+ "month": "10",
+ "slug": "picture-of-the-week-social-pharmacies-in-paraguay",
+ "original": "https://blog.usaid.gov/2011/10/picture-of-the-week-social-pharmacies-in-paraguay/",
+ "capture": "20230325170449",
+ "listed": true,
+ "first_good": "20111010215956",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20230926152418"
+}

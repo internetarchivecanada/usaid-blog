@@ -1,0 +1,51 @@
+{
+ "title": "How Data Drives Decisions at USAID",
+ "design": "later",
+ "author": "Impact magazine",
+ "author_slug": "lpa-admin",
+ "date": "2013-12-18",
+ "html": "<p><strong><em>This post originally appeared on <a href=\"http://blog.psiimpact.com/2013/12/data-drives-decisions-usaid/\">Impact magazine</a> </em></strong></p>\n<p><em>Impact magazine interviews Ellen Starbird, Director of the Office of Population and Reproductive Health, USAID.</em></p>\n<p><strong>IMPACT: How does USAID assess the effectiveness of its health investments?</strong></p>\n<p><strong>ELLEN STARBIRD:</strong> USAID assesses the effectiveness of its health interventions by looking at <a href=\"http://www.usaid.gov/data\">trend data</a> in health indicators that are related to the programmatic interventions that we support. For our family planning and reproductive health programs, contraceptive prevalence, improvements in birth spacing and increasing age at marriage are all measured by surveys, including the <a href=\"http://www.measuredhs.com/\">Demographic and Health Survey</a>. Changes in these indicators can be related to our investments. USAID uses evaluation findings to inform decisions, improve program effectiveness, be accountable to stakeholders, and support organizational learning. Research tests the effectiveness of possible interventions and is used to identify high-impact practices for our family planning and reproductive health programs. Pilot studies and introduction studies test the effectiveness of interventions in specific contexts or countries. Those interventions that best “fit” a particular context (i.e., level of program development, epidemiological context, resources available, etc.) are selected.</p>\n<p><strong>IMPACT: USAID has a long history of using a “logical framework of results” to monitor health programs. Could you describe this framework and how it is used to facilitate decision-making?</strong></p>\n<p><strong>ES:</strong> The logical framework is an important part of project design, as it identifies and briefly describes the problem the project intends to address and the expected outcomes of the project. The framework includes inputs, outputs, outcomes and impact. USAID uses Project Monitoring Plans to monitor at each step in this process. These plans examine answers to questions such as: Are inputs being delivered as planned? Are inputs leading to the anticipated outputs? Are outputs leading to the desired outcomes? If not, is the problem failure to deliver the input, or is the problem that inputs are delivered but for some unanticipated reason are not leading to the expected outcome?</p>\n<p><strong>IMPACT: USAID recently conducted a thorough review of its evaluation practices and developed a new policy on evaluation to guide the organization. What does USAID want to learn through implementation of this policy, and what does this mean specifically for health programs?</strong></p>\n<p><strong>ES:</strong> USAID conducted this review to ensure that effective <a href=\"http://www.usaid.gov/evaluation\">evaluations</a> were taking place and guiding programmatic decisions. There was a concern that over the last several years fewer evaluations were being done, and the agency wanted evaluations to play a more prominent role in program decision-making. By implementing the new policy, USAID hopes to get a better understanding of the success with which its programs are implemented (process evaluations) and the impact of those programs (impact evaluation). This means that our health programs will put more focus on the implementation and impact of its projects, and that this information will guide future programming decisions. Ultimately, this creates a quality-improvement process, capturing experience to develop increasingly effective programs.</p>\n<p><strong>IMPACT: Can you share a recent example of receiving surprising results from work our office has been supporting? How did these results shape the decisions you and your colleagues had to make?</strong></p>\n<p><strong>ES:</strong> In recent years, results from the DHS, especially those from Africa, showed an unexpected level of interest in and demand for long-acting contraceptive methods. These findings led us to expand our efforts to make these methods more widely available in an acceptable, accessible and affordable ways. Another example is that survey and qualitative research have identified a substantial demand for contraceptive information and services among youth in developing countries. M-Health is providing access to information on methods and source of supply to youth via electronic communication. Information collected on these programs indicated that youth are interested in a wide variety of methods, including natural methods, injectables and longer-acting methods.</p>\n<p><strong>IMPACT: What are some challenges you anticipate in generating meaningful data for decision-making post-2015?</strong></p>\n<p><strong>ES:</strong> As we continue to make progress, what and how we measure will also have to change. In the area of family planning and reproductive health, for example, we’ll need better measurement around costs, as well as better understanding of how to measure choice and rights. The current data collection mechanisms in place will need to be adapted for such advances, or new ones will need to be developed.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "evaluations",
+   "name": "evaluations"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  }
+ ],
+ "words": 701,
+ "key": "/2013/12/how-data-drives-decisions-at-usaid",
+ "year": "2013",
+ "month": "12",
+ "slug": "how-data-drives-decisions-at-usaid",
+ "original": "https://blog.usaid.gov/2013/12/how-data-drives-decisions-at-usaid/",
+ "capture": "20230518195251",
+ "listed": true,
+ "first_good": "20140109202912",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20230930040146"
+}

@@ -1,0 +1,123 @@
+{
+ "title": "FrontLines: What is Open Development?",
+ "design": "later",
+ "author": "Angela Rucker, FrontLines",
+ "author_slug": "lpa-admin",
+ "date": "2013-10-24",
+ "html": "<img-here n=\"0\">\n<p>Read the latest edition of USAID’s <a href=\"http://www.usaid.gov/news-information/frontlines/open-development-development-defense\">FrontLines </a>to learn how the Agency is embracing open development to further its work. Also in this issue, read about some of the places where USAID’s interests intersect with those of the U.S. military. Some highlights:</p>\n\n<ul>\n<li>“What we are trying to do is be <a href=\"http://www.usaid.gov/news-information/frontlines/open-development-development-defense/ventures-innovation\">a global one-stop shop</a> for a good idea.” Jeff Brown has more to say about the projects USAID’s three-year-old <a href=\"http://www.usaid.gov/div\">Development Innovation Ventures</a> is backing and how those projects are faring in countries around the world.</li>\n<li>Diving for <a href=\"http://www.usaid.gov/news-information/frontlines/open-development-development-defense/lobsters-reefs-and-livelihoods\">lobster</a> in Honduras’s Miskito Coast has left more than 1,000 divers disabled or dead since the 1970s and 1980s when the crustacean became popular on dinner menus. However, a large American restaurant chain is doing its part to ensure that practice ends alongside more than 80 local and international groups, businesses and government agencies</li>\n<li>What’s next for USAID’s <a href=\"http://www.usaid.gov/news-information/frontlines/open-development-development-defense/these-docs-aim-save-moms-lives-many\">Saving Lives at Birth million dollar winners</a>? Four inspired doctors talk about the innovations they’ve helped devise and their hopes for saving new moms’ lives as a result. </li>\n<li>A bustling <a href=\"http://www.usaid.gov/news-information/frontlines/open-development-development-defense/reaping-what-they-sow-one-jamaican\">secondary school farm in Jamaica</a> can trace its roots of success to a collaboration between local police, U.S. soldiers and a group of determined parents and educators.</li>\n<li>With half of <a href=\"http://www.usaid.gov/news-information/frontlines/open-development-development-defense/afghanistan-changing-nature-fate\">Afghans living in a disaster belt</a> studded with earthquakes, landslides and flooding, USAID and the U.S. military are helping the country’s citizens acquire the skills they need to survive natural disasters and save the lives of their neighbors.</li>\n</ul>\n<p>If you want an e-mail reminder in your inbox when the latest issue of FrontLines has been posted online, subscribe <a href=\"http://www.usaid.gov/stayconnected/\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/10/Frontlines-Open-Dev-Banner_Web-460x307.jpg",
+   "alt": "Frontlines-Open-Dev-Banner_Web",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/Frontlines-Open-Dev-Banner_Web-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/Frontlines-Open-Dev-Banner_Web-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/Frontlines-Open-Dev-Banner_Web-460x307.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/Frontlines-Open-Dev-Banner_Web-600x400.jpg"
+    ],
+    [
+     675,
+     "https://blog.usaid.gov/wp-content/uploads/2013/10/Frontlines-Open-Dev-Banner_Web.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "frontlines-2",
+   "name": "FrontLines"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "child-survival",
+   "name": "Child survival"
+  },
+  {
+   "slug": "civilian-military-cooperation",
+   "name": "Civilian Military Cooperation"
+  },
+  {
+   "slug": "defense",
+   "name": "Defense"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "foreign-assistance",
+   "name": "Foreign Assistance"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "jamaica",
+   "name": "jamaica"
+  },
+  {
+   "slug": "open-development",
+   "name": "open development"
+  },
+  {
+   "slug": "saving-lives-at-birth",
+   "name": "Saving Lives at Birth"
+  }
+ ],
+ "words": 266,
+ "key": "/2013/10/frontlines-open-development-and-defense",
+ "year": "2013",
+ "month": "10",
+ "slug": "frontlines-open-development-and-defense",
+ "original": "https://blog.usaid.gov/2013/10/frontlines-open-development-and-defense/",
+ "capture": "20210730210416",
+ "listed": false,
+ "first_good": "20150906081305",
+ "captures": 18,
+ "later_status": "200",
+ "later_ts": "20240701141350"
+}

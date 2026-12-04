@@ -1,0 +1,75 @@
+{
+ "title": "Pic of the Week: Conserving Wildlife in Southern Sudan",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-12-28",
+ "html": "<p><img-here n=\"0\">Park rangers patrol a wildlife habitat in southern <a href=\"http://www.usaid.gov/sudan\">Sudan</a>. Supported by USAID, the Wildlife Conservation Society works to protect the area’s natural resources while creating local jobs and seeking alternatives to unsustainable hunting practices. Photo is from A. Schenk/WCS.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/Diana-Harper-1024x768.jpg",
+   "alt": "Park rangers in southern Sudan",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/Diana-Harper-300x225.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/Diana-Harper-1024x768.jpg"
+    ],
+    [
+     1600,
+     "https://blog.usaid.gov/wp-content/uploads/2010/12/Diana-Harper.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "conservation",
+   "name": "conservation"
+  },
+  {
+   "slug": "natural-resources",
+   "name": "Natural Resources"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  },
+  {
+   "slug": "wildlife",
+   "name": "wildlife"
+  }
+ ],
+ "words": 40,
+ "key": "/2010/12/conserving-wildlife-in-southern-sudan",
+ "year": "2010",
+ "month": "12",
+ "slug": "conserving-wildlife-in-southern-sudan",
+ "original": "https://blog.usaid.gov/2010/12/conserving-wildlife-in-southern-sudan/",
+ "capture": "20230530075744",
+ "listed": true,
+ "first_good": "20150907234219",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20240617201407"
+}

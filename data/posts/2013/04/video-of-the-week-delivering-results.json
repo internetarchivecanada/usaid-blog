@@ -1,0 +1,69 @@
+{
+ "title": "Video of the Week: Delivering Clear, Compelling, Measurable Results",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-08",
+ "html": "<frame-here src=\"http://c.brightcove.com/services/viewer/federated_f9?isVid=1&amp;isUI=1\"></frame-here>\n<p>Last month, Adminstrator Rajiv Shah discussed the results of the 2013 USAID <a href=\"http://www.usaid.gov/usaidforward\">Forward Progress Report</a> in Washington. The Administrator iterated  the Agency’s “north star” as creating conditions so aid is not necessary in the future, and delivering “clear, compelling and measurable results”. In this segment, he offers examples of how USAID is meeting these objectives through partnerships around the world. The event was co-hosted by American Enterprise Institute (AEI) and the Center for American Progress (CAP). Watch the <a href=\"http://www.aei.org/events/2013/03/20/forward-progress-global-development-in-the-21st-century/\">full video</a>.</p>\n<p>Learn more about <a href=\"http://www.usaid.gov/usaidforward\">USAID Forward</a>. Join the conversation on <a href=\"https://twitter.com/usaid\">Twitter</a> using #USAIDForward.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [
+  "http://c.brightcove.com/services/viewer/federated_f9?isVid=1&isUI=1"
+ ],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "american-enterprise-institute",
+   "name": "American Enterprise Institute"
+  },
+  {
+   "slug": "center-for-american-progress",
+   "name": "Center for American Progress"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  },
+  {
+   "slug": "results",
+   "name": "Results"
+  },
+  {
+   "slug": "usaid-forward",
+   "name": "USAID Forward"
+  },
+  {
+   "slug": "usaid-forward-report",
+   "name": "USAID Forward Report"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 94,
+ "key": "/2013/04/video-of-the-week-delivering-results",
+ "year": "2013",
+ "month": "04",
+ "slug": "video-of-the-week-delivering-results",
+ "original": "https://blog.usaid.gov/2013/04/video-of-the-week-delivering-results/",
+ "capture": "20230325100701",
+ "listed": true,
+ "first_good": "20130425063056",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20231003162115"
+}

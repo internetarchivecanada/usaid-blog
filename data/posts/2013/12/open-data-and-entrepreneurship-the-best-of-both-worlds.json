@@ -1,0 +1,114 @@
+{
+ "title": "Open Data and Entrepreneurship – The Best of Both Worlds",
+ "design": "later",
+ "author": "Ariel Smilowitz, Innovation and Development Alliances Intern",
+ "author_slug": "sgruber",
+ "date": "2013-12-12",
+ "html": "<p>The benefits of open data and transparency are uniquely visible within the entrepreneurial world. Data is what fuels innovators’ work; the more data available for them to use, the easier it is for them to create new tools, apps, projects, and programs, all of which can be geared towards boosting entrepreneurship. With this in mind, it is important for us to promote the idea that fusing the two – open data and entrepreneurship – will result in more positive, impactful results, and right now, the <a href=\"http://www.whitehouse.gov/innovationfellows\">Presidential Innovation Fellows</a> (PIF) program is doing a great job combining the best of both worlds.</p>\n<p>The White House PIF program pairs top innovators from non-profits, academia, and the private sector with top innovators in government to develop solutions that can save lives, increase effectiveness, and drive job creation. Each fellow is a part of the program for 6-13 months, working with the government on specific projects ranging from disaster response and recovery to cyber-physical systems to open data for development, and more.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-Robert.jpg\"><img-here n=\"0\"></a><figcaption>USAID’s Presidential Innovation Fellow Robert Baker presents on Open Data at Tech Camp. London, October 2013. Photo Credit: TechCamp Global</figcaption></figure>\n<p>This year, fourteen fellows are working on open data initiatives across the federal government with three focusing on global development. Erin Maneri Akred, working with the Department of Agriculture (USDA), is a data and analytics specialist who most recently worked at Accenture Technology Labs where she led efforts to build analytical capabilities used in healthcare applications. Vidya Spandana, working with the Millennium Challenge Corporation (MCC), is a paradigm example of an entrepreneur who made her business enterprise successful with open data; as a college undergraduate she co-founded the govtech startup DMV.org, a web platform that provides about 110 million Americans with government data and information. And USAID’s Rob Baker, on leave from his role as Operations Manager at Ushahidi and before that a developer at Oxfam, has founded and configured a free and open source platform to host and share data that can be used by any federal agency, and others.</p>\n<p>The fellows work with innovators in government to lead open data initiatives to get government open and host challenges and events to engage other entrepreneurs.  These include the Food Security Open Data Challenge, Global Development Data Jam, and most recently, the <a href=\"http://www.techcampglobal.org/\">Open Data TechCamp</a> held in London and organized in partnership with Department of State, USAID, Ernst&amp;Young, USDA, and MCC. The TechCamp connected civil society organizations from around the world with new and emerging technology resources, and provided a forum for the PIFs to connect with entrepreneurs and government officials passionate about using open data for global development.</p>\n<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2013/12/PIFs.jpg\"><img-here n=\"1\"></a><figcaption>USDA and MCC’s Presidential Innovation Fellows Erin Maneri Akred and Vidya Spandana consult with Eric Nelson, Director of the Department of State’s Office of eDiplomacy.<br>London, October 2013<br>Photo Credit: TechCamp Global</figcaption></figure>\n<p>The question that USAID and other development agencies are asking is how can open data relevant to development be made more accessible, useable, and knowable to entrepreneurs that can build out their organizations for their own development solutions?  Spandana provides the example of one project in Botswana that uses a mobile SMS tracking system to keep track of Rhino poachers. Because <a href=\"http://www.usaid.gov/botswana\">Botswana</a>’s economy is so dependent on tourism and natural resources, poaching has become a huge problem, especially for those entrepreneurs and people whose businesses rely on those sectors in order to thrive. Thus, those involved in the project were inspired to use open data to map out where poachers might be in an attempt to reduce poaching from occurring.</p>\n<p>The goal of the PIF program’s open data initiatives is to show why data is impactful – not only for entrepreneurs but for others as well – and make sure users are aware of its benefits.</p>\n<p>“We want to evangelize open data globally,” said Akred, “and we are stronger and more effective when we work together across fields and disciplines.”</p>\n<p><em>Click <a href=\"http://www.whitehouse.gov/innovationfellows\">here</a> to learn more the PIFs program, and if you’d like more information about the PIFs program and future rounds, feel free to send your inquiries <a href=\"mailto:opendata@usaid.gov\">here</a>.</em></p>\n<p><em>Follow <a href=\"https://twitter.com/WhiteHouseOSTP\">@WhiteHouseOSTP</a> to get the latest news and updates.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-Robert-240x184.jpg",
+   "alt": "USAID's Presidential Innovation Fellow Robert Baker presents on Open Data at Tech Camp. London, October 2013. Photo Credit: TechCamp Global",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-Robert-150x115.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-Robert-240x184.jpg"
+    ],
+    [
+     365,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-Robert.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-Robert.jpg"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-240x320.jpg",
+   "alt": "USDA and MCC’s Presidential Innovation Fellows Erin Maneri Akred and Vidya Spandana consult with Eric Nelson, Director of the Department of State's Office of eDiplomacy. London, October 2013 Photo Credit: TechCamp Global",
+   "srcset": [
+    [
+     112,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-112x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-240x320.jpg"
+    ],
+    [
+     345,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/PIFs-345x460.jpg"
+    ],
+    [
+     375,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/PIFs.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2013/12/PIFs.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "entrepreneur",
+   "name": "Entrepreneur"
+  },
+  {
+   "slug": "entrepreneurs",
+   "name": "Entrepreneurs"
+  },
+  {
+   "slug": "entrepreneurship",
+   "name": "Entrepreneurship"
+  },
+  {
+   "slug": "mcc",
+   "name": "MCC"
+  },
+  {
+   "slug": "millennium-challenge",
+   "name": "Millennium Challenge"
+  },
+  {
+   "slug": "millennium-challenge-corporation",
+   "name": "Millennium Challenge Corporation"
+  },
+  {
+   "slug": "pif",
+   "name": "PIF"
+  },
+  {
+   "slug": "presidential-innovation-fellows",
+   "name": "Presidential Innovation Fellows"
+  },
+  {
+   "slug": "usda",
+   "name": "USDA"
+  }
+ ],
+ "words": 688,
+ "key": "/2013/12/open-data-and-entrepreneurship-the-best-of-both-worlds",
+ "year": "2013",
+ "month": "12",
+ "slug": "open-data-and-entrepreneurship-the-best-of-both-worlds",
+ "original": "https://blog.usaid.gov/2013/12/open-data-and-entrepreneurship-the-best-of-both-worlds/",
+ "capture": "20230519215459",
+ "listed": true,
+ "first_good": "20131216051844",
+ "captures": 37,
+ "later_status": "200",
+ "later_ts": "20240416100959"
+}

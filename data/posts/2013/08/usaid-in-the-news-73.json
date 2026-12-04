@@ -1,0 +1,95 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-08-10",
+ "html": "<p><a href=\"http://www.informationweek.com/government/mobile/usaid-rewards-atrocity-prevention-mobile/240159299\">Information Week</a> reports on “the latest cutting-edge tools generated from an ongoing series of high-tech competitions sponsored by the U.S. Agency for International Development (USAID) and Humanity United. These technologies and an array of other applications are products of USAID’s Tech Challenge for Atrocity Prevention, a program designed to support the Obama Administration’s strategy for preventing mass atrocities such as genocide and ethnic cleansing.”</p>\n<p><a href=\"http://www.google.com/hostednews/afp/article/ALeqM5hKoaunrM907sFUW8Oy_-bMrrrNfA?docId=CNG.ff134c3c3242e2563cb7419afde4a30a.671\"><img-here n=\"0\">AFP</a> reports on National Security Advisor Susan Rice’s call “for more ‘eureka moments’ and ‘unorthodox partnerships'” in a speech that closed out the third Saving Lives at Birth grand challenge event. And during the same event, The <a href=\"http://www.theatlantic.com/international/archive/2013/08/can-a-soccer-ball-save-a-womans-life/278260/\">Atlantic</a> got Administrator Shah’s take on why USAID is working towards ending infant deaths: “Fragile countries need to start this demographic transition …. You cannot have a successful society if women are dying of childbirth and if children go off to live with relatives or in orphanages.”</p>\n<p>The <a href=\"http://www.nation.com.pk/pakistan-news-newspaper-daily-english-online/business/03-Aug-2013/smart-meters-to-save-100-megawatts-of-electricity\">Nation</a> (in Pakistan) reported that USAID installed “smart meters” on “incoming and outgoing feeders” at nine state-owned electric utility facilities, which allow distribution companies around Pakistan to “anticipate and manage energy loads” so they can reliably serve the public’s energy needs. This has allowed 100 megawatts of electricity to be saved.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/08/slab-240x191.jpg",
+   "alt": "slab",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/slab-150x119.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/slab-240x191.jpg"
+    ],
+    [
+     370,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/slab.jpg"
+    ]
+   ],
+   "align": "alignright"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afp",
+   "name": "AFP"
+  },
+  {
+   "slug": "human-trafficking",
+   "name": "Human Trafficking"
+  },
+  {
+   "slug": "humanity-united",
+   "name": "Humanity United"
+  },
+  {
+   "slug": "information-week",
+   "name": "Information Week"
+  },
+  {
+   "slug": "nation",
+   "name": "Nation"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  },
+  {
+   "slug": "saving-lives-at-birth",
+   "name": "Saving Lives at Birth"
+  },
+  {
+   "slug": "susan-rice",
+   "name": "Susan Rice"
+  },
+  {
+   "slug": "tech-challenge",
+   "name": "Tech Challenge"
+  },
+  {
+   "slug": "tech-challenge-for-atrocity-prevention",
+   "name": "Tech Challenge for Atrocity Prevention"
+  }
+ ],
+ "words": 200,
+ "key": "/2013/08/usaid-in-the-news-73",
+ "year": "2013",
+ "month": "08",
+ "slug": "usaid-in-the-news-73",
+ "original": "https://blog.usaid.gov/2013/08/usaid-in-the-news-73/",
+ "capture": "20230328150004",
+ "listed": true,
+ "first_good": "20140916150902",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240522234456"
+}

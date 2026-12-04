@@ -1,0 +1,50 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-05-25",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/05/LG_Girl_apple_Chris_Thomas.jpg\"><img-here n=\"0\"></a><figcaption>This photo was chosen as a finalist in the FrontLines photo contest. A young Malian girl looks happy to have an apple and good health after receiving polio vaccine, vitamin A, a de-worming pill, and a second measles shot in the village of Segou, about 250 kilometers southeast of Bamako on the inland Niger Delta. More than 2.8 million children under age 5 in Mali were protected against measles, polio, vitamin A deficiency, intestinal worms, and malaria under a unique partnership between the Government of Mali, USAID, the Canadian Red Cross, the Nothing But Nets campaign, Malaria No More, and other organizations and groups.  Photo credit: Chris Thomas, USAID  </figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/05/LG_Girl_apple_Chris_Thomas.jpg",
+   "alt": "",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/05/LG_Girl_apple_Chris_Thomas.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "photo-contest",
+   "name": "Photo contest"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "vaccines",
+   "name": "Vaccines"
+  }
+ ],
+ "words": 109,
+ "key": "/2011/05/picture-of-the-week-14",
+ "year": "2011",
+ "month": "05",
+ "slug": "picture-of-the-week-14",
+ "original": "https://blog.usaid.gov/2011/05/picture-of-the-week-14/",
+ "capture": "20230601030942",
+ "listed": true,
+ "first_good": "20110526044855",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20241221180457"
+}

@@ -1,0 +1,90 @@
+{
+ "title": "Creating an AIDS-Free Generation through Science and Technology",
+ "design": "later",
+ "author": "David Stanton, Director of the Office of HIV/AIDS",
+ "author_slug": "lpa-admin",
+ "date": "2014-02-04",
+ "html": "<p>Last year, the United States government provided testing and counseling for more than 57 million people through the <a href=\"http://www.pepfar.gov/index.htm\">President’s Emergency Plan for AIDS Relief (PEPFAR)</a>. The program enrolled more than four million men in voluntary medical circumcision programs and supported more than five million orphans and vulnerable children in countries with some of the highest rates of HIV and AIDS. These are just a few of the remarkable achievements that PEPFAR has made over the past decade—a small testament to the hard work of so many who are committed to and work tirelessly every day to achieve an AIDS-free generation. These great achievements, however, would not be possible without inspiring advances in science and technology.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Credit: International Partnership for Microbicides</figcaption></figure>\n<p>For the first time, the U.S. Agency for International Development (USAID) – through its <a href=\"http://www.usaid.gov/who-we-are/organization/independent-offices/office-science-and-technology\">Office of Science and Technology –</a> has created an awards program that embodies the agency’s commitment to supporting innovation in science and technology applications. The <a href=\"http://www.usaid.gov/pioneers-prize\">Pioneers Prize</a> pays tribute to technological advances that offer innovative solutions to critical issues facing global development. By utilizing science, technology and innovation, USAID is working toward its mission to end extreme poverty and promote resilient democratic societies.</p>\n<p>As a key implementer of PEPFAR, <a href=\"http://www.usaid.gov/what-we-do/global-health/hiv-and-aids\">USAID’s work in HIV and AIDS</a> was well-recognized with this year’s Pioneer Prizes. Awarded three grand prizes, the Office of HIV/AIDS, along with its partners, has been able to share the transformative nature of its work with the rest of the global health and development community.</p>\n<p>Among the grand prize winners is the <em><a href=\"http://www.usaid.gov/pioneers-prize/dttu\">Delivery Team Topping Up</a></em> (DTTU) program, which uses vendor-managed inventory principles to “top up” supplies, such as condoms and HIV test kits, at public health facilities. To date, the program has serviced 1,800 clinics in Zimbabwe.</p>\n<p><em><a href=\"http://www.usaid.gov/pioneers-prize/place-method&quot;\">The PLACE Method</a></em>, also a recipient, applies new technologies in HIV and STI testing, spatial mapping, epidemiologic theory and empiric evidence to address the problem of obtaining valid information that can prevent the spread of infections in sex workers and injecting drug users. It targets geographic areas with high rates of infection and the venues where people at high-risk meet. It then uses low-cost GPS receivers and Google Earth to identify gaps in prevention programs.</p>\n<p>Finally, <em><a href=\"http://www.usaid.gov/pioneers-prize/tenofovir\">Tenofovir gel</a></em>, a vaginally applied antiretroviral microbicide used to prevent HIV infection, gives women an alternative method to keep themselves safe during unprotected sex. Tested in the CAPRISA 004 trial, Tenofovir gel reduced HIV acquisition by an estimated 39 percent overall and by 54 percent in women with high gel adherence. While still awaiting the results of an ongoing confirmatory trial, regulatory approval, and scale-up, the CAPRISA 004 trial demonstrated for the first time that a microbicide has the potential to drastically reduce HIV infection for women.</p>\n<p>With these awarded innovations, it is clear that USAID’s work toward HIV and AIDS prevention through PEPFAR remains essential to achieving our mission of ending extreme poverty. With the commitment, innovative spirit, creativity and hard work of our partners, USAID is continuously using science and technology in unprecedented ways to make great strides toward an AIDS-free generation.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/02/tenofovir-gel.jpg",
+   "alt": "Women can use this ARV-based vaginal gel to protect themselves against HIV. International Partnership for Microbicides",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/02/tenofovir-gel-150x136.jpg"
+    ],
+    [
+     220,
+     "https://blog.usaid.gov/wp-content/uploads/2014/02/tenofovir-gel.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "caprisa-004",
+   "name": "CAPRISA 004"
+  },
+  {
+   "slug": "hiv-vaccine",
+   "name": "HIV Vaccine"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  },
+  {
+   "slug": "pepfar",
+   "name": "PEPFAR"
+  },
+  {
+   "slug": "pioneer-prize",
+   "name": "Pioneer Prize"
+  },
+  {
+   "slug": "science-and-technology",
+   "name": "Science and Technology"
+  },
+  {
+   "slug": "south-africa",
+   "name": "South Africa"
+  },
+  {
+   "slug": "uganda",
+   "name": "Uganda"
+  },
+  {
+   "slug": "zimbabwe",
+   "name": "Zimbabwe"
+  }
+ ],
+ "words": 515,
+ "key": "/2014/02/creating-an-aids-free-generation-through-science-and-technology",
+ "year": "2014",
+ "month": "02",
+ "slug": "creating-an-aids-free-generation-through-science-and-technology",
+ "original": "https://blog.usaid.gov/2014/02/creating-an-aids-free-generation-through-science-and-technology/",
+ "capture": "20230602142238",
+ "listed": true,
+ "first_good": "20140410061131",
+ "captures": 34,
+ "later_status": "200",
+ "later_ts": "20241212222746"
+}

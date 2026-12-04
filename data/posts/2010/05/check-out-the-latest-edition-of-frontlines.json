@@ -1,0 +1,51 @@
+{
+ "title": "Check out the latest edition of Frontlines",
+ "design": "later",
+ "author": "Angela Rucker",
+ "author_slug": "arucker",
+ "date": "2010-05-27",
+ "html": "<p><a href=\"http://www.usaid.gov/press/frontlines/\"><img-here n=\"0\"></a></p>\n<p>Check out the latest edition of USAID’s premier publication, <a href=\"http://www.usaid.gov/press/frontlines/\">FrontLines</a> for these stories:</p>\n<p><a href=\"http://www.usaid.gov/press/frontlines/fl_apr10/p01_climate100401.html\">Climate change</a> is prompting developing countries to take action and USAID experts are backing several of those efforts</p>\n<p>An <a href=\"http://www.usaid.gov/press/frontlines/fl_apr10/p06_thailand100412.html\">international sting operation</a> that led to the arrest of ivory traffickers selling elephant tusks on the internet is hailed as a major victory by Thai and U.S. officials</p>\n<p>In post-earthquake Haiti, USAID will focus <a href=\"http://www.usaid.gov/press/frontlines/fl_apr10/p01_haiti100402.html\">reconstruction assistance</a> on health care, economic growth, agriculture and infrastructure</p>\n<p>New <a href=\"http://www.usaid.gov/press/frontlines/fl_apr10/p10_sudan100421.html\">girls’ school in Sudan</a> named in honor of two murdered USAID/Sudan staffers</p>\n<p>Good medicine: <a href=\"http://www.usaid.gov/press/frontlines/fl_apr10/p05_breaking100409.html\">Hip Hop Therapy Project in Uganda</a> mixes dance and youth empowerment</p>\n<p>Read these stories and everything else in the new issue of FrontLines<br>\n<a href=\"http://www.usaid.gov/press/frontlines/\">here</a>.  If you would like to automatically receive Frontlines every month, you can subscribe <a href=\"http://www.usaid.gov/frontlines/subscribe/\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/April-10-Frontlines.jpg",
+   "alt": "April 2010 Frontlines",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/April-10-Frontlines-300x101.jpg"
+    ],
+    [
+     853,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/April-10-Frontlines.jpg"
+    ]
+   ],
+   "align": "alignleft"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "uncategorized",
+   "name": "Uncategorized"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  }
+ ],
+ "words": 131,
+ "key": "/2010/05/check-out-the-latest-edition-of-frontlines",
+ "year": "2010",
+ "month": "05",
+ "slug": "check-out-the-latest-edition-of-frontlines",
+ "original": "https://blog.usaid.gov/2010/05/check-out-the-latest-edition-of-frontlines/",
+ "capture": "20230605171822",
+ "listed": true,
+ "first_good": "20100904174650",
+ "captures": 25,
+ "later_status": "-",
+ "later_ts": "20230928012650"
+}

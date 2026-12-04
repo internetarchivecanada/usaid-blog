@@ -1,0 +1,56 @@
+{
+ "title": "Video of the Week: “Development Credit Authority & Food Security”",
+ "design": "later",
+ "author": "Stephanie Grosser",
+ "author_slug": "sgruber",
+ "date": "2012-07-16",
+ "html": "<video-here kind=\"youtube\" id=\"AxmpcnzznBw\"></video-here>\n<p>USAID’s <a href=\"http://www.usaid.gov/dca\">Development Credit Authority</a> designs and delivers investment alternatives that unlock private financing in support of U.S. development objectives.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "AxmpcnzznBw"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "development-credit",
+   "name": "Development Credit"
+  },
+  {
+   "slug": "finance",
+   "name": "finance"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "loans",
+   "name": "loans"
+  }
+ ],
+ "words": 19,
+ "key": "/2012/07/video-of-the-week-development-credit-authority-food-security",
+ "year": "2012",
+ "month": "07",
+ "slug": "video-of-the-week-development-credit-authority-food-security",
+ "original": "https://blog.usaid.gov/2012/07/video-of-the-week-development-credit-authority-food-security/",
+ "capture": "20230320085247",
+ "listed": true,
+ "first_good": "20120724033855",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20250103025931"
+}

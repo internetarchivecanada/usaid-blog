@@ -1,0 +1,74 @@
+{
+ "title": "In Progress: How USAID is increasing transparency and modernizing information",
+ "design": "later",
+ "author": "USAID",
+ "author_slug": "lpa-admin",
+ "date": "2014-01-13",
+ "html": "<p>On May 9, 2013, President Barack Obama issued <a href=\"http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-\">Executive Order #13642</a> “Making Open &amp; Machine Readable the New Default for Government Information.”  The Executive Order was accompanied by the Office of Management and Budget’s <a href=\"http://www.whitehouse.gov/sites/default/files/omb/memoranda/2013/m-13-13.pdf\">Open Data Policy (M-13-13)</a>, which provides guidance on implementing the Executive Order, while maintaining protections for national and operational security, and individual privacy. The Executive Order is intended to ensure that U.S. Government information is made available and accessible to the public to drive transparency, economic growth, and innovation.</p>\n<p>USAID responded to the Executive Order in two ways.  We compiled each of the first set of deliverables spelled out in the Open Data Policy but, more importantly, we defined and developed the processes for opening Agency program and management data on into the future.  With nearly 200 data assets (defined as a collection of data elements or datasets that make sense to group together), USAID’s Open Data Listing (<a href=\"http://www.usaid.gov/data\">www.usaid.gov/data</a>) is USAID’s entry point for available, useable, and accessible development data.</p>\n<figure class=\"alignright\"><a href=\"http://www.usaid.gov/data\"><img-here n=\"0\"></a><figcaption>Click here to view USAID’s Open Data Listing</figcaption></figure><br>\nUSAID’s Open Data Listing hosts data assets relevant to global development available for anyone to access, compare, and analyze against other relevant data and keep the findings, or better yet, share with others.  We have already published data assets describing USAID’s budget and financial flows, performance monitoring data, survey data used in planning, monitoring and evaluating development programs, and ten years of monthly prices of crops and produce across twenty-five countries.  This is a small sample of the many data assets we plan to publish.\n<p>USAID is committed to learning what types of data would be most useful to open and make available; how to improve our methods of getting the data to you; and how to better document and annotate the data.  We welcome suggestions via our <a href=\"https://github.com/usaid\">Github</a> site and our <a href=\"http://www.usaid.gov/comment\">online feedback form</a>.</p>\n<p>The Executive Order’s emphasis on transparency and increasing accessibility to information is core to USAID’s values, and USAID is thrilled to enhance this part of its mission.  To ensure that inclusiveness and transparency is core to our implementation of the Open Data Policy, USAID has created a special governance committee with intra-agency representation to coordinate the management and dissemination of its data.</p>\n<p>USAID’s Open Data Listing and Github site provide the public with a forum to engage and participate in the work of international development.   By working together collaboratively across fields, specialties, countries, and regions, we will identify the most sustainable solutions to eradicate extreme poverty and achieve our global development goals.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/01/open-data-240x171.png",
+   "alt": "Click here to view USAID's Open Data Listing",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/open-data-150x107.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/open-data-240x171.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/open-data-460x329.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/open-data-600x429.png"
+    ],
+    [
+     1009,
+     "https://blog.usaid.gov/wp-content/uploads/2014/01/open-data.png"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "science-and-technology",
+   "name": "Science and Technology"
+  },
+  {
+   "slug": "transparency",
+   "name": "Transparency"
+  }
+ ],
+ "words": 423,
+ "key": "/2014/01/in-progress-how-usaid-is-increasing-transparency-and-modernizing-information",
+ "year": "2014",
+ "month": "01",
+ "slug": "in-progress-how-usaid-is-increasing-transparency-and-modernizing-information",
+ "original": "https://blog.usaid.gov/2014/01/in-progress-how-usaid-is-increasing-transparency-and-modernizing-information/",
+ "capture": "20230330025349",
+ "listed": true,
+ "first_good": "20140124075243",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240617211938"
+}

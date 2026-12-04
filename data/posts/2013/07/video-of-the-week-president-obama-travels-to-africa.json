@@ -1,0 +1,48 @@
+{
+ "title": "Video of the Week: President Obama Travels to Africa",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-07-08",
+ "html": "<video-here kind=\"youtube\" id=\"xmLzHWsvoYM\"></video-here>\n\n<p>Last week, the First Family traveled to Africa, for a three country, four stop visit that started in Dakar, Senegal and ended in Dar es Salaam, Tanzania with stops in Johannesburg and Cape Town, South Africa sandwiched in between. There were drums and dancing, crowds and ceremonial pomp and circumstance, meetings, forums, summits and town halls, and moving trips to both Goree and Robben Islands. Learn more from the <a href=\"http://www.whitehouse.gov/photos-and-video/video/2013/07/04/west-wing-week-070513-or-dispatches-africa-rising\">White House</a>.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "xmLzHWsvoYM"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "obama",
+   "name": "Obama"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 72,
+ "key": "/2013/07/video-of-the-week-president-obama-travels-to-africa",
+ "year": "2013",
+ "month": "07",
+ "slug": "video-of-the-week-president-obama-travels-to-africa",
+ "original": "https://blog.usaid.gov/2013/07/video-of-the-week-president-obama-travels-to-africa/",
+ "capture": "20230330082145",
+ "listed": true,
+ "first_good": "20140911114321",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240227133718"
+}

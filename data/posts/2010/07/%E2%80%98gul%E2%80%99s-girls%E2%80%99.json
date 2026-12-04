@@ -1,0 +1,75 @@
+{
+ "title": "‘Gul’s Girls’",
+ "design": "later",
+ "author": "Zack Taylor",
+ "author_slug": "lpa-admin",
+ "date": "2010-07-04",
+ "html": "<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/07/Guls-Girls.jpg\"><img-here n=\"0\"></a><figcaption>Denied an education herself, one local woman works tirelessly for her local school with USAID support.</figcaption></figure>\n<p><a href=\"http://www.usaid.gov/results-data/success-stories/gul%E2%80%99s-girls-educating-girls-pakistan\">Gul Laila</a> can’t read or write, but she still arrives at the local school early every morning. Before heading off to her regular day job as a domestic worker, she stops by the school to ensure all the teachers have shown up for work. Once a real problem, faculty absenteeism has no longer been an issue since the School Management Committee elected Gul as its chairwoman.</p>\n<p>Denied an education herself, Gul now works tirelessly to make sure that her daughters and all the other girls of this remote village in Pakistan’s Azad Jammu and Kashmir (AJK) region have access to school.</p>\n<p>“When I was growing up, we girls were often discriminated against.” Gul said. “Our parents sent our brothers to school, while asking us to cook for them and<br>\nclean their uniforms. … I don’t want our daughters to have the kind of lives we had. I want them to be educated and make their own decisions.” (Read more <a href=\"http://www.usaid.gov/results-data/success-stories/gul%E2%80%99s-girls-educating-girls-pakistan\">here</a>.)</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/07/Guls-Girls-300x298.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Guls-Girls-150x150.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Guls-Girls-300x298.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Guls-Girls-1024x1019.jpg"
+    ],
+    [
+     1764,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/Guls-Girls.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/07/Guls-Girls.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  }
+ ],
+ "words": 177,
+ "key": "/2010/07/‘gul’s-girls’",
+ "year": "2010",
+ "month": "07",
+ "slug": "‘gul’s-girls’",
+ "original": "https://blog.usaid.gov/2010/07/%E2%80%98gul%E2%80%99s-girls%E2%80%99/",
+ "capture": "20230327191451",
+ "listed": true,
+ "first_good": "20100906160907",
+ "captures": 21,
+ "later_status": "200",
+ "later_ts": "20231209235405"
+}

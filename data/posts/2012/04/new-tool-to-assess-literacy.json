@@ -1,0 +1,62 @@
+{
+ "title": "New Tool to Assess Literacy",
+ "design": "later",
+ "author": "Alison Cohen",
+ "author_slug": "lpa-admin",
+ "date": "2012-04-19",
+ "html": "<p>A free electronic tool is now available to quickly and accurately measure the reading progress of young children in the developing world. An adaptation of USAID’s paper-based Early Grade Reading Assessment (EGRA), the new tool called eEGRA runs in Microsoft’s Excel spreadsheet software, available free on most computers. The new tool was demonstrated for international literacy experts and policymakers March 13<sup>th</sup>, at the Washington offices of <a href=\"http://www.edc.org/\">Education Development Center (EDC)</a> which developed eEGRA.</p>\n<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/2012/04/new-tool-to-assess-literacy/eegra/\"><img-here n=\"0\"></a><figcaption>eEGRA puts valid, reliable reading results into the hands of teachers. Photo Credit: Rojessa Tiamson-Saceda</figcaption></figure>\n<p>One of the benefits of eEGRA is that results are available immediately after a student has completed a test, instantly providing the classroom teacher or headmaster with a snapshot of the student’s reading progress. By comparison, data from the paper test can take six months to analyze, and because it is developed at the national or district level, is rarely seen or used by teachers.</p>\n<p>In addition, the electronic test automates time calculations and restricts data entry mistakes by eliminating the need to interpret hand-written scores. It also standardizes the delivery of test instructions via audio playback, ensuring all students receive the same information. Because it is in electronic format, eEGRA uses less paper and comes with the capability to back up and save data.</p>\n<p>“We are already finding that eEGRA is revolutionizing how we assess the reading skills of young children,” said EDC Vice President Nancy Devine. “It allows teachers to identify whether students have developed key skills for their grade level, and this in turn allows them to identify what remediation efforts, if any, are required. eEGRA directly links assessment and classroom practice.”</p>\n<p>First conceptualized in 2009, eEGRA was developed for an Excel platform in the spring of 2010, and then field tested in the Philippines. That field study established that eEGRA scores learners as accurately as its paper-based counterpart and the use of a laptop does not inhibit testing. eEGRA was first presented at USAID’s M4Ed4Dev conference in August 2010 and has been available free and in open-source format since that time. To date, it has been used by development partners to assess student learning in three countries, in three languages.</p>\n<p>“We continue to refine the tool with new features and improved performance,” said EDC’s Helen Boyle. “Our ultimate goal is to put reliable, valid reading assessments into the hands of teachers around the globe, enabling them to deliver more effective instruction to their students.”</p>\n<p>Click <a href=\"http://eegra.edc.org\">here</a> to learn more or download and begin using the free assessment tool.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/04/eegra-300x131.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/04/eegra-300x131.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/04/eegra-550x240.jpg"
+    ],
+    [
+     629,
+     "https://blog.usaid.gov/wp-content/uploads/2012/04/eegra.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "literacy",
+   "name": "Literacy"
+  },
+  {
+   "slug": "reading",
+   "name": "Reading"
+  }
+ ],
+ "words": 422,
+ "key": "/2012/04/new-tool-to-assess-literacy",
+ "year": "2012",
+ "month": "04",
+ "slug": "new-tool-to-assess-literacy",
+ "original": "https://blog.usaid.gov/2012/04/new-tool-to-assess-literacy/",
+ "capture": "20230325213152",
+ "listed": true,
+ "first_good": "20120428115735",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240527105724"
+}

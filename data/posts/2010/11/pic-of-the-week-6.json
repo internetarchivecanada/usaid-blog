@@ -1,0 +1,67 @@
+{
+ "title": "Pic of the Week: Afghan Boy Sits in Sunshine",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-11-18",
+ "html": "<p><img-here n=\"0\">A Hazara Afghan boy sits in the sunshine in Bamiyan. Bamiyan, some 124 miles northwest of Kabul, stands in a deep green and lush valley stretching 100 kilometers through central <a href=\"http://www.usaid.gov/afghanistan\">Afghanistan</a>, on the former Silk Road which once linked China with Central Asia and beyond. The town was home to nearly 2,000-year-old Buddha statues before they were destroyed by the Taliban, months before their regime was toppled in a US-led invasion in late 2001. Photo is from AFP Photo/Shah Marai.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/11/bhlonde1-1024x680.jpg",
+   "alt": "A Hazara Afghan boy",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/11/bhlonde1-300x199.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/11/bhlonde1-1024x680.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "central-asia",
+   "name": "Central Asia"
+  },
+  {
+   "slug": "pic-of-the-week",
+   "name": "Pic of the Week"
+  }
+ ],
+ "words": 81,
+ "key": "/2010/11/pic-of-the-week-6",
+ "year": "2010",
+ "month": "11",
+ "slug": "pic-of-the-week-6",
+ "original": "https://blog.usaid.gov/2010/11/pic-of-the-week-6/",
+ "capture": "20210618060840",
+ "listed": false,
+ "first_good": "20101121055616",
+ "captures": 20,
+ "later_status": "",
+ "later_ts": ""
+}

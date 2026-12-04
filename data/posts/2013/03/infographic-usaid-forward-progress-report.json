@@ -1,0 +1,83 @@
+{
+ "title": "INFOGRAPHIC: USAID Forward Progress Report",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-03-26",
+ "html": "We have accomplished a lot over the last few years: increasing our funding to local organizations, companies, and institutions by more than 50%; leveraging $525 million in private capital through our <a href=\"http://www.usaid.gov/what-we-do/economic-growth-and-trade/development-credit-authority-putting-local-wealth-work\">Development Credit Authority</a> last year alone; and creating a worldwide network of seven <a href=\"http://www.usaid.gov/div\">development innovation</a> labs. We invite you to take a look and share with your friends who might be interested in our new model of development that puts us on a path to deliver more innovative and sustainable results. And if you’d like to learn more, please take a look at the <a href=\"http://www.usaid.gov/usaidforward\">USAID Forward Report</a> that we released last week, as well as Administrator Shah’s <a href=\"http://www.usaid.gov/news-information/speeches/remarks-administrator-rajiv-shah-usaid-forward-progress-event\">remarks</a>.\n\n<a href=\"http://www.usaid.gov/usaidforward/infographic-by-the-numbers\"><img-here n=\"0\"></a>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/03/forward-infographic_thumb.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/forward-infographic_thumb-150x131.jpg"
+    ],
+    [
+     230,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/forward-infographic_thumb.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "administrator-shah",
+   "name": "Administrator Shah"
+  },
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "development-credit-authority",
+   "name": "Development Credit Authority"
+  },
+  {
+   "slug": "infographic",
+   "name": "Infographic"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "reform",
+   "name": "reform"
+  },
+  {
+   "slug": "usaid-forward",
+   "name": "USAID Forward"
+  },
+  {
+   "slug": "usaid-forward-report",
+   "name": "USAID Forward Report"
+  }
+ ],
+ "words": 110,
+ "key": "/2013/03/infographic-usaid-forward-progress-report",
+ "year": "2013",
+ "month": "03",
+ "slug": "infographic-usaid-forward-progress-report",
+ "original": "https://blog.usaid.gov/2013/03/infographic-usaid-forward-progress-report/",
+ "capture": "20230609015807",
+ "listed": true,
+ "first_good": "20130425062127",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240624203425"
+}

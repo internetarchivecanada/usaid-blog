@@ -1,0 +1,48 @@
+{
+ "title": "Video of the Week: Voices of TB",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2012-11-02",
+ "html": "<video-here kind=\"youtube\" id=\"486LhTeJ7QI\"></video-here>\n<p>This moving three-minute video features the powerful voices of TB survivors from around the world.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "486LhTeJ7QI"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "tb",
+   "name": "TB"
+  },
+  {
+   "slug": "tuburculosis",
+   "name": "Tuburculosis"
+  }
+ ],
+ "words": 15,
+ "key": "/2012/11/video-of-the-week-voices-of-tb",
+ "year": "2012",
+ "month": "11",
+ "slug": "video-of-the-week-voices-of-tb",
+ "original": "https://blog.usaid.gov/2012/11/video-of-the-week-voices-of-tb/",
+ "capture": "20230323121428",
+ "listed": true,
+ "first_good": "20121111105302",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20231003181722"
+}

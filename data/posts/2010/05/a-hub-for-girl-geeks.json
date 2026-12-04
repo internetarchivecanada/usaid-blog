@@ -1,0 +1,64 @@
+{
+ "title": "A Hub for Girl Geeks",
+ "design": "later",
+ "author": "Ben Hubbard",
+ "author_slug": "ben-hubbard",
+ "date": "2010-05-16",
+ "html": "<video-here kind=\"youtube\" id=\"vGDtLSeKObo\"></video-here>\n<p>In yesterday’s meeting with <a href=\"http://blog.usaid.gov/2010/05/silicon-valley-in-the-savannah-2/\">technology entrepreneurs</a>, we learned about a new innovation hub in Nairobi that’s serving as an incubation space for the local tech community.</p>\n<p>Needless to say, we were intrigued. So today I decided to investigate and paid a visit to the <a href=\"http://www.ihub.co.ke/\">iHub</a> –a modern, open and light filled community workspace where programmers, tech entrepreneurs, investors<br> and mentors gather to brainstorm, problem solve, and incubate some of Kenya’s next technology creations and companies.</p>\n<p>Expecting to find the still under construction workspace empty or closed on a Saturday afternoon, I instead found a group of young women huddled around a conference table with their laptops.  They call themselves the <a href=\"http://akirachix.com/\">Akirachix</a>, a self described group of young “girl geeks” with aspirations for one day dominating this growing industry. They’re empowering Kenya’s new crop of “tech ladies” by creating a support network for girl programmers and bringing in resources and mentors to give their ideas some legs.</p>\n<p>After talking to the group and touring the space, I caught up with Linnet Kwamboka who explained Akirachix in her own words:</p>\n<p>Venture capitalists, take note. If you’re smart you’ll keep an eye on these girl geeks. They just got started, but they are on the move — and they’ll be powering this country’s future.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "vGDtLSeKObo"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  }
+ ],
+ "words": 213,
+ "key": "/2010/05/a-hub-for-girl-geeks",
+ "year": "2010",
+ "month": "05",
+ "slug": "a-hub-for-girl-geeks",
+ "original": "https://blog.usaid.gov/2010/05/a-hub-for-girl-geeks/",
+ "capture": "20230329152840",
+ "listed": true,
+ "first_good": "20100521114951",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240415015455"
+}

@@ -1,0 +1,78 @@
+{
+ "title": "Global Tiger Day",
+ "design": "later",
+ "author": "Asia Bureau",
+ "author_slug": "sgruber",
+ "date": "2013-07-30",
+ "html": "<p>Global Tiger Day is an opportunity every July 29<sup>th</sup> to raise awareness of the need to protect our last remaining tigers for future generations.</p>\n<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/2013/07/global-tiger-day/my-beautiful-picture-2/\"><img-here n=\"0\"></a><figcaption>A tiger in Nepal. Photo Credit: USAID</figcaption></figure>\n<p>The greatest threat to tiger survival is poaching. Trafficking of wildlife is the third largest area of illegal trade after arms and drugs, often for organized crime and terrorist organizations. It also directly harms the environment and natural resources as wildlife populations decline and ecosystems are altered.</p>\n<p>USAID is working in several countries across Asia to reverse this devastating trend.</p>\n<p>In Indonesia, the United States is partnering with four local NGOs in Sumatra to protect Sumatran tigers from poaching, habitat degradation and conflict with humans – the most serious threats to their survival. We’re also working to preserve habitats for a number of other Sumatran species, including orangutans, elephants and rhinos, through better forestry management. The population of Sumatran tigers is estimated to be as low as 250 tigers.</p>\n<p>In <a href=\"http://www.usaid.gov/nepal\">Nepal</a>, we’re working to create a new international standard for wildlife conservation by taking conservation genetics to a whole new level. A national DNA database being created with support from USAID catalogues extremely detailed genetic data on the endangered Bengal tigers, so that law enforcement agencies can determine where confiscated parts might have originated and crack down on an entire smuggling operation. And, it helps conservationists and researchers in their work to protect the animals and their habitats.</p>\n<p>USAID is also a partner in INTERPOL’s Project Predator initiative. Launched in November 2011, this partnership unites the efforts of police, customs and wildlife officials in support of enhanced governance and law enforcement capacity in the 13 countries in Asia where wild tigers can still be found. Last year during one Project Predator operation in Bhutan, China, India and Nepal, officials arrested over 50 individuals and confiscated big cat skins, body parts and other wildlife products. To learn more, visit INTERPOL’s Project Predator <a href=\"http://www.interpol.int/Crime-areas/Environmental-crime/Projects/Project-Predator\">website</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/07/tiger1-460x368.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/tiger1-150x120.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/tiger1-240x192.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/tiger1-460x368.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/tiger1-600x480.jpg"
+    ],
+    [
+     800,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/tiger1.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "conservation",
+   "name": "conservation"
+  },
+  {
+   "slug": "global-tiger-day",
+   "name": "global tiger day"
+  },
+  {
+   "slug": "nepal",
+   "name": "Nepal"
+  },
+  {
+   "slug": "tiger",
+   "name": "tiger"
+  }
+ ],
+ "words": 326,
+ "key": "/2013/07/global-tiger-day",
+ "year": "2013",
+ "month": "07",
+ "slug": "global-tiger-day",
+ "original": "https://blog.usaid.gov/2013/07/global-tiger-day/",
+ "capture": "20230325173754",
+ "listed": true,
+ "first_good": "20140102132842",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240416110332"
+}

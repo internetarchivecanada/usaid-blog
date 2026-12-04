@@ -1,0 +1,67 @@
+{
+ "title": "Picture of the Week: Afghan Women Participate in Elections",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-09-28",
+ "html": "<p><img-here n=\"0\"></p>\n<p>Afghan women in Kabul proudly show their blue fingers as evidence of their vote in the 2010 Parliamentary Elections. Photo is from Courtney Body, USAID/<a href=\"http://www.usaid.gov/afghanistan\">Afghanistan</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/09/Burqa-Vote-1024x680.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/09/Burqa-Vote-300x199.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/09/Burqa-Vote-1024x680.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "democracy",
+   "name": "Democracy"
+  },
+  {
+   "slug": "voting",
+   "name": "Voting"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 27,
+ "key": "/2010/09/afghan-women-elections",
+ "year": "2010",
+ "month": "09",
+ "slug": "afghan-women-elections",
+ "original": "https://blog.usaid.gov/2010/09/afghan-women-elections/",
+ "capture": "20210623064147",
+ "listed": false,
+ "first_good": "20151009071503",
+ "captures": 11,
+ "later_status": "",
+ "later_ts": ""
+}

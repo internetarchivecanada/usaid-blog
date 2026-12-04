@@ -1,0 +1,71 @@
+{
+ "title": "Pic of the Week – Healthy Moms and Babies in Kenya",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-05-18",
+ "html": "<p><img-here n=\"0\"></p>\n<p>USAID is  supporting <a href=\"http://pdf.usaid.gov/pdf_docs/PNADR655.pdf\">health  training of mothers</a> in Kenya. The programs encourage women to consider  delivering their children in a hospital, rather than at home. Women who deliver  at home face greater risk of complications and infections, and their babies are  less likely to be fully vaccinated. In areas where USAID programs are in place,  hospital deliveries have nearly doubled.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/05/Improving-Mothers-and-Infants-Health.jpg",
+   "alt": "Improving Mothers and Infants Health",
+   "srcset": [
+    [
+     225,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/Improving-Mothers-and-Infants-Health-225x300.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/05/Improving-Mothers-and-Infants-Health.jpg"
+    ]
+   ],
+   "align": "alignleft"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "pic-of-the-week",
+   "name": "Pic of the Week"
+  },
+  {
+   "slug": "prenatal-care",
+   "name": "Prenatal care"
+  },
+  {
+   "slug": "women-and-girls",
+   "name": "Women and Girls"
+  }
+ ],
+ "words": 60,
+ "key": "/2010/05/usaid-pic-of-the-week-healthy-moms-and-babies-in-kenya",
+ "year": "2010",
+ "month": "05",
+ "slug": "usaid-pic-of-the-week-healthy-moms-and-babies-in-kenya",
+ "original": "https://blog.usaid.gov/2010/05/usaid-pic-of-the-week-healthy-moms-and-babies-in-kenya/",
+ "capture": "20230321081203",
+ "listed": true,
+ "first_good": "20100905234259",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20231210172436"
+}

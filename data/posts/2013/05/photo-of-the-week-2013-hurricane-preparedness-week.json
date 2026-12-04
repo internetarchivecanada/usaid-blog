@@ -1,0 +1,115 @@
+{
+ "title": "Photo of the Week: 2013 Hurricane Preparedness Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-28",
+ "html": "<p><img-here n=\"0\"></p>\n<p>As America saw with Hurricane Sandy, it takes just one bad storm to wreak havoc, kill and injure hundreds and inflict billions of dollars of damages. If one hurricane can do so much damage in the U.S., imagine the impact of similar storms on less developed countries.</p>\n<p>Forecasters are predicting an active 2013 Atlantic hurricane season. During this week, we will be highlighting USAID’s work—through its <a href=\"http://www.usaid.gov/who-we-are/organization/bureaus/bureau-democracy-conflict-and-humanitarian-assistance/office-us\">Office of U.S. Foreign Disaster Assistance</a>—to prepare disaster-prone countries and communities in <a href=\"http://www.usaid.gov/where-we-work/latin-american-and-caribbean\">Latin America and the Caribbean</a> for hurricanes.</p>\n<p>The photo above is of children playing in the streets of a camp for internally displaced people in Port-au-Prince, Haiti after Hurricane Tomas made landfall in November 2010. Photo is from Kendra Helmer/USAID.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/5149361917_386620a966-460x271.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/5149361917_386620a966-150x88.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/5149361917_386620a966-240x141.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/5149361917_386620a966-460x271.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/5149361917_386620a966.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "hurricane",
+   "name": "hurricane"
+  },
+  {
+   "slug": "hurricane-preparedness-week",
+   "name": "Hurricane Preparedness Week"
+  },
+  {
+   "slug": "hurricane-sandy",
+   "name": "Hurricane Sandy"
+  },
+  {
+   "slug": "hurricane-tomas",
+   "name": "Hurricane Tomas"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "office-of-us-foreign-disaster-assistance",
+   "name": "Office of US Foreign Disaster Assistance"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "port-au-prince",
+   "name": "Port-au-Prince"
+  }
+ ],
+ "words": 119,
+ "key": "/2013/05/photo-of-the-week-2013-hurricane-preparedness-week",
+ "year": "2013",
+ "month": "05",
+ "slug": "photo-of-the-week-2013-hurricane-preparedness-week",
+ "original": "https://blog.usaid.gov/2013/05/photo-of-the-week-2013-hurricane-preparedness-week/",
+ "capture": "20230325181946",
+ "listed": true,
+ "first_good": "20150912112820",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20231210180745"
+}

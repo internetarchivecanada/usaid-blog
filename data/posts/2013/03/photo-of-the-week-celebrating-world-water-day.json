@@ -1,0 +1,74 @@
+{
+ "title": "Photo of the Week: Celebrating World Water Day",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2013-03-19",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2013/03/photo-of-the-week-celebrating-world-water-day/phot-of-the-week-water/\"><img-here n=\"0\"></a><figcaption>In Niger, a nine year old girl with a brother or sister on her back and about 25 pounds of water on her head. She just walked 3.2 miles one way to fetch this dirty water. She does this three times a day — everyday. Photo Credit: Gil Garcetti</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/03/phot-of-the-week-water-288x460.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     94,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/phot-of-the-week-water-94x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/phot-of-the-week-water-240x382.jpg"
+    ],
+    [
+     288,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/phot-of-the-week-water-288x460.jpg"
+    ],
+    [
+     535,
+     "https://blog.usaid.gov/wp-content/uploads/2013/03/phot-of-the-week-water.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "water-and-sanitation",
+   "name": "Water and Sanitation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "sanitation",
+   "name": "Sanitation"
+  },
+  {
+   "slug": "water",
+   "name": "Water"
+  },
+  {
+   "slug": "world-water-day",
+   "name": "World Water Day"
+  }
+ ],
+ "words": 49,
+ "key": "/2013/03/photo-of-the-week-celebrating-world-water-day",
+ "year": "2013",
+ "month": "03",
+ "slug": "photo-of-the-week-celebrating-world-water-day",
+ "original": "https://blog.usaid.gov/2013/03/photo-of-the-week-celebrating-world-water-day/",
+ "capture": "20230323185100",
+ "listed": true,
+ "first_good": "20130423034240",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20230930040608"
+}

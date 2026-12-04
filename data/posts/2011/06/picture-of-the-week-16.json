@@ -1,0 +1,67 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2011-06-08",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/06/haiti-vaccine.jpg\"><img-here n=\"0\"></a><figcaption>A young girl gets typhoid/diptheria vaccination at a medical clinic at Petionville golf club on July 13, 2010, in Port-au-Prince. USAID/OFDA funds 12 mobile and static International Medical Corps clinics that target rural and displaced populations in and around Port-au-Prince, Petit Goave and Leogane. Photo by Kendra Helmer/USAID</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/06/haiti-vaccine-233x300.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     233,
+     "https://blog.usaid.gov/wp-content/uploads/2011/06/haiti-vaccine-233x300.jpg"
+    ],
+    [
+     389,
+     "https://blog.usaid.gov/wp-content/uploads/2011/06/haiti-vaccine.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/06/haiti-vaccine.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "vaccines",
+   "name": "Vaccines"
+  }
+ ],
+ "words": 48,
+ "key": "/2011/06/picture-of-the-week-16",
+ "year": "2011",
+ "month": "06",
+ "slug": "picture-of-the-week-16",
+ "original": "https://blog.usaid.gov/2011/06/picture-of-the-week-16/",
+ "capture": "20230401053310",
+ "listed": true,
+ "first_good": "20110612175640",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240417100935"
+}

@@ -1,0 +1,133 @@
+# One country or territory per line: the name shown, then other spellings the blog's tags used, separated by |.
+# A post is listed under a country only when the blog itself gave it a tag or topic with one of these names.
+Afghanistan
+Albania
+Algeria
+Angola
+Argentina
+Armenia
+Azerbaijan
+Bangladesh
+Barbados
+Belarus
+Belize
+Benin
+Bhutan
+Bolivia
+Bosnia and Herzegovina|Bosnia|Bosnia-Herzegovina|Bosnia & Herzegovina|BiH
+Botswana
+Brazil
+Bulgaria
+Burkina Faso
+Burma|Myanmar|Burma (Myanmar)
+Burundi
+Cambodia
+Cameroon
+Cape Verde|Cabo Verde
+Central African Republic|CAR
+Chad
+Chile
+China
+Colombia
+Comoros
+Costa Rica
+Côte d’Ivoire|Cote d'Ivoire|Côte d'Ivoire|Cote d’Ivoire|Ivory Coast|Cote dIvoire
+Croatia
+Cuba
+Cyprus
+Democratic Republic of the Congo|DRC|Democratic Republic of Congo|DR Congo|D.R. Congo|The Democratic Republic of Congo
+Djibouti
+Dominican Republic
+Ecuador
+Egypt
+El Salvador
+Eritrea
+Ethiopia
+Fiji
+Gabon
+Georgia
+Ghana
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+India
+Indonesia
+Iran
+Iraq
+Israel
+Jamaica
+Japan
+Jordan
+Kazakhstan
+Kenya
+Kosovo
+Kyrgyzstan|Kyrgyz Republic|Kyrgyz
+Laos|Lao PDR
+Lebanon
+Lesotho
+Liberia
+Libya
+Macedonia|North Macedonia
+Madagascar
+Malawi
+Malaysia
+Maldives
+Mali
+Mauritania
+Mauritius
+Mexico
+Moldova
+Mongolia
+Montenegro
+Morocco
+Mozambique
+Namibia
+Nepal
+Nicaragua
+Niger
+Nigeria
+North Korea
+Pakistan
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines|The Philippines
+Republic of the Congo|Congo-Brazzaville|Republic of Congo
+Romania
+Russia
+Rwanda
+Senegal
+Serbia
+Sierra Leone
+Solomon Islands
+Somalia
+South Africa
+South Korea
+South Sudan|Southern Sudan
+Sri Lanka
+Sudan
+Swaziland|Eswatini
+Syria
+Tajikistan
+Tanzania
+Thailand
+The Gambia|Gambia
+Timor-Leste|East Timor|Timor Leste
+Togo
+Tunisia
+Turkey
+Turkmenistan
+Uganda
+Ukraine
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam|Viet Nam
+West Bank and Gaza|West Bank|Gaza|West Bank/Gaza|West Bank & Gaza|Palestine|Palestinian Territories
+Yemen
+Zambia
+Zimbabwe

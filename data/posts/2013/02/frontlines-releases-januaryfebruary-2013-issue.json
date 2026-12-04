@@ -1,0 +1,109 @@
+{
+ "title": "FrontLines Releases January/February 2013 Issue",
+ "design": "later",
+ "author": "Angela Rucker",
+ "author_slug": "arucker",
+ "date": "2013-02-13",
+ "html": "<p><img-here n=\"0\"></p>\n<p>Read the latest edition of USAID’s <em><a href=\"http://www.usaid.gov/news-information/frontlines/risk-resilience-and-media\">FrontLines</a></em> to learn how the Agency is helping communities become more resilient to new and long standing crises, and how training and other assistance to journalists and media organizations in developing countries helps create well-informed citizens. Some highlights from the Risk, <a href=\"http://www.usaid.gov/resilience\">Resilience</a> &amp; Media edition:</p>\n<figure class=\"alignright\"><img-here n=\"1\"><figcaption>A Maasai father and son tend to their cattle in Kitengela, Kenya. Photo credit: ILRI/Stevie Mann</figcaption></figure>\n<ul>\n<li>Carrying a paralyzed neighbor to safety on her back was just one of the heroic moves by a <a href=\"http://www.usaid.gov/news-information/frontlines/risk-resilience-and-media/second-time-around-bangladesh-finds-success\">Bangladeshi grandmother</a> whose USAID disaster training kicked in during 2007’s Cyclone Sidr, one of the strongest storms of its kind on record.</li>\n<li>Since men with rifles uprooted their lives in 2000, the <a href=\"http://www.usaid.gov/news-information/frontlines/risk-resilience-and-media/colombians-displaced-conflict-new-land-laws\">Afro-Colombians</a> who lived in Mampujan have been hoping to reclaim their land — and now a ruling from the country’s high court is paving the road for their return.</li>\n<li>Senegalese farmers are worrying less about <a href=\"http://www.usaid.gov/news-information/frontlines/risk-resilience-and-media/surplus-senegal-even-without-rains\">fickle rains </a>that lead to drought and instead embracing “conservation farming” to grow the food they and their country need to thrive.</li>\n<li><a href=\"http://www.usaid.gov/news-information/frontlines/risk-resilience-and-media/east-africas-dryland-herders-take-out-policy\">Purchasing insurance</a> seems an ideal tool for building resilience in developing countries — if insurers are willing to take a chance on you. That is slowly happening in places where a perfect storm of recurring weather disasters and stubborn poverty has made insurers skittish to enter the market.</li>\n<li>A hip, hero hacker with a huge following is <a href=\"http://www.usaid.gov/news-information/frontlines/risk-resilience-and-media/hero-hacker-inspires-kenyas-comic-book-fans\">setting Kenyan youth on notice</a> that they have the power to change not only their own lives, but the trajectory of their country. Though DJ Boyie is a comic book character, his out-sized influence has attracted high-level support, including from USAID.</li>\n</ul>\n\nIf you want an e-mail reminder in your inbox when the latest issue of FrontLines has been posted online, please <a href=\"http://transition.usaid.gov/cgi-bin/listserv.cgi\">subscribe</a>.",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-460x70.png",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-150x23.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-240x36.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-460x70.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-600x92.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD.png"
+    ]
+   ],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/02/E-Africa_Maasai-father-and-son-RESIZED-240x160.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/E-Africa_Maasai-father-and-son-RESIZED-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/E-Africa_Maasai-father-and-son-RESIZED-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/E-Africa_Maasai-father-and-son-RESIZED-460x306.jpg"
+    ],
+    [
+     472,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/E-Africa_Maasai-father-and-son-RESIZED.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bangladesh",
+   "name": "Bangladesh"
+  },
+  {
+   "slug": "colombia",
+   "name": "Colombia"
+  },
+  {
+   "slug": "cyclone-sidr",
+   "name": "Cyclone Sidr"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "media",
+   "name": "Media"
+  },
+  {
+   "slug": "resilience",
+   "name": "Resilience"
+  }
+ ],
+ "words": 294,
+ "key": "/2013/02/frontlines-releases-januaryfebruary-2013-issue",
+ "year": "2013",
+ "month": "02",
+ "slug": "frontlines-releases-januaryfebruary-2013-issue",
+ "original": "https://blog.usaid.gov/2013/02/frontlines-releases-januaryfebruary-2013-issue/",
+ "capture": "20221127184157",
+ "listed": true,
+ "first_good": "20130214112647",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20240610075420"
+}

@@ -1,0 +1,152 @@
+{
+ "title": "Who Stole My Cow? Open Data and Praedial Larceny",
+ "design": "later",
+ "author": "Matthew McNaughton, Open Innovation and Development Consultant at the World Bank, and Director of the SlashRoots Foundation",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-30",
+ "html": "<p>On December 23, 2012, thirty-two cows were stolen from a farm in Trelawny, Jamaica. By the time the story was picked up by a <a href=\"http://jamaica-gleaner.com/gleaner/20130207/business/business6.html\">national newspaper </a>three months later, the farm had been practically shut down, with only six of the original twenty-two workers still employed. Praedial larceny — the theft of agricultural produce and livestock — is widely acknowledged as a major threat to <a href=\"http://www.usaid.gov/what-we-do/agriculture-and-food-security\">agricultural production and food security</a> in developing countries. It robs legitimate producers, stifles incentives for farming entrepreneurs and adversely affects the poor. In Jamaica, this scourge deprives farmers of more than JA$5 billion (US$52 million) each year. The Rural Area Development Authority (RADA), an agency of Jamaica’s Ministry of Agriculture, has demonstrated a strong commitment to using open data to combat this economic drain and improve the resilience of the island’s agricultural industry.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Stanford Political science professor talking with farmer in Cornation Market in Kingston, Jamaica about praedial larceny. Photo credit: Matthew McNaughton</figcaption></figure>\n<p>At its core, praedial larceny thrives on information asymmetries that limit coordination between stakeholders, such as farmers, law enforcement, and buyers of produce. The free flow and accessibility of information about registered farmers, their production, incidences of theft and linkages between production and market are all a part of the information ecosystem that is needed to combat this challenge.</p>\n<p>It is within this context that I am excited by the G-8 International Open Agriculture Data Conference and the U.S. Government and USAID’s commitment to supporting agriculture open data. While the value of data is derived from its usage, the principle of ‘openness’ is founded on access and participation. Having more relevant and timely access to data for not only policy makers and data scientists, but also farmers, innovators and other intermediaries, will help to create the solutions needed to prevent threats to food security.</p>\n<p>Over the last three years RADA has collaborated with universities, NGOs, and entrepreneurs, including the Mona School of Business &amp; Management, the <a href=\"http://www.caribbeanopeninstitute.org/\">Caribbean Open Institute</a>, and the<a href=\"http://www.slashroots.org/\"> SlashRoots Foundation</a>, to publish agriculture open data through<a href=\"http://data.caribbeanopeninstitute.org/\"> APIs</a> and develop a number of proof of concept applications and visualizations to improve extension services and policy making. They partnered in<a href=\"http://www.developingcaribbean.org/\"> Developing The Caribbean</a>, a regional open data conference and code sprint that spanned six islands this year, where they released<a href=\"http://data.caribbeanopeninstitute.org/\"> data</a> and helped define<a href=\"http://www.developingcaribbean.org/problems\"> problem statements</a> to development challenges, along with government agencies from across the Caribbean. The event attracted over 200 volunteers software developers and domain experts in agriculture, tourism and data journalism, who generated over twenty-five prototypes in response to thirty problem statements.</p>\n<figure class=\"alignleft\"><img-here n=\"1\"><figcaption>Testing low tech prototypes in largest market in Jamaica after two day workshop to collaborative build solutions with users. Photo credit: Matthew McNaughton</figcaption></figure>\n<p>Looking forward to further collaboration with RADA focused on specific development challenges, such as praedial larceny, one thing is clear: open government data in agriculture will be critical to breaking down the silos that typically create governance bottlenecks. This requires focusing not aggregate macro datasets, but instead opening small, service level indicators, originating from any development partner, that can provide “just in time” data to inform decision making. Early program prototypes include employment opportunities as data collectors for at-risk youth, and mobile farmer ID verification for law enforcement and buyers of produce.</p>\n<p>To this end, we’re embracing open data that not only helps to catalyze innovation outside of government, but also lowers the barriers for RADA and the farmers they serve, to explore new ways of collaborate to solve the problems that impact them both.</p>\n<p><em>Matthew McNaughton (<a href=\"http://www.twitter.com/mamcnaughton\">@mamcnaughton</a>) is an Open Innovation &amp; Development Consultant at the World Bank, and Director of the SlashRoots Foundation, a Caribbean Civic tech non-profit, aiming to accelerate the evolution of the technology ecosystem in the region. SlashRoots is collaborating with the Caribbean Open Institute to launch the Code For The Caribbean Fellowship program. CftC is a member of the Code For All Network, Code For America’s International Program.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/04/jeremy_prototype-460x305.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/jeremy_prototype-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/jeremy_prototype-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/jeremy_prototype-460x305.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/jeremy_prototype-600x398.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/04/prototype_2-460x305.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/prototype_2-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/prototype_2-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/prototype_2-460x305.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/prototype_2-600x398.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "african-agriculture-capital-fund",
+   "name": "African Agriculture Capital Fund"
+  },
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "api",
+   "name": "API"
+  },
+  {
+   "slug": "caribbean-open-institute",
+   "name": "Caribbean Open Institute"
+  },
+  {
+   "slug": "cows",
+   "name": "cows"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "farmers",
+   "name": "Farmers"
+  },
+  {
+   "slug": "jamaica",
+   "name": "jamaica"
+  },
+  {
+   "slug": "livestock",
+   "name": "Livestock"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "praedial-larceny",
+   "name": "praedial larceny"
+  },
+  {
+   "slug": "rada",
+   "name": "RADA"
+  },
+  {
+   "slug": "rural-area-development-authority",
+   "name": "Rural Area Development Authority"
+  },
+  {
+   "slug": "slashroots-foundation",
+   "name": "Slashroots Foundation"
+  },
+  {
+   "slug": "software-developers",
+   "name": "software developers"
+  }
+ ],
+ "words": 656,
+ "key": "/2013/04/who-stole-my-cow-open-data-and-praedial-larceny",
+ "year": "2013",
+ "month": "04",
+ "slug": "who-stole-my-cow-open-data-and-praedial-larceny",
+ "original": "https://blog.usaid.gov/2013/04/who-stole-my-cow-open-data-and-praedial-larceny/",
+ "capture": "20230328161535",
+ "listed": true,
+ "first_good": "20131117121823",
+ "captures": 41,
+ "later_status": "200",
+ "later_ts": "20230929212156"
+}

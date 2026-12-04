@@ -1,0 +1,126 @@
+{
+ "title": "Getting it Right: Using Real-Time Data to Inform Smarter, More Responsive Aid",
+ "design": "later",
+ "author": "Stephanie Grosser, Senior Advisor, Data Technology and Communications, USAID",
+ "author_slug": "lpa-admin",
+ "date": "2013-12-16",
+ "html": "<p>In this era of unprecedented connectivity, the private sector excels at using digital data to better understand its customers.  There is opportunity for our and other organizations involved in international development to use the analysis of digital data to better understand the real-time needs of populations who benefit from their programs.</p>\n<p><a href=\"http://www.usaid.gov\">The United States Agency for International Development (USAID)</a>, through its <a href=\"http://www.usaid.gov/dca\">Development Credit Authority</a> (DCA), just completed a <a href=\"http://unglobalpulse.org/Kenyan-access-finance\">pilot feasibility study</a> with the <a href=\"http://www.unglobalpulse.org/\">United Nations Global Pulse</a> (UNGP) to examine the potential of capturing and analyzing digital data to inform the development of new programs on financial inclusion.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2013/12/UNGPImage1.jpg\"><img-here n=\"0\"></a><figcaption>Categorization of general loan tweets between January 1, 2013 and March 14, 2013.</figcaption></figure>\n<p>UNGP is known for exploring how the explosion of new digital data can be leveraged as a resource for sustainable development while advocating privacy protecting frameworks to enable the responsible use of big data for development. At USAID’s DCA, we wanted to see if we could collect data that would tell us real-time constraints for entrepreneurs trying to access finance.</p>\n<p><strong>Understanding Digital Footprints</strong></p>\n<p>First we needed to have a better understanding of the digital footprint of rural entrepreneurs in <a href=\"http://www.usaid.gov/kenya\">Kenya</a>, the country we selected for our pilot. If we knew where people were contributing online, in the digital space, we could monitor those areas to collect accurate data to feed into our future development work. To gain a better understanding of the digital footprint of our loan beneficiaries, we interviewed a small sample group about their usage of various digital tools, and asked them about the terms they use when talking about accessing loans.</p>\n<p>We then used these terms and keywords to build filters to monitor social media chatter about financial inclusion, and deployed our monitors through Twitter and Google search trends.</p>\n<p><strong>Sentiment Analysis</strong></p>\n<p>We were able to utilize the <em>ForSight </em>platform, thanks to a research partnership between UNGP and social media analytics Crimson Hexagon, to conduct sentiment analysis of online conversation. Sentiment analysis relies on language clues to measure the overall “feeling” of tweets.  This made it possible to see how people reacted to new financial products, relevant news stories, and even financial institutions.  By retroactively analyzing online discourse, we could even analyze how sentiment around access to finance changed over time, and during high profile events such as the 2012 elections in Kenya.</p>\n<p>We were able to divide digital discourse into general or negative buckets, and see how those feelings changed over the time period of our analysis.  Paired with our keyword filters, this provided a new digital picture of financial inclusion in Kenya.</p>\n<p><strong>Looking Forward</strong></p>\n<p>As it turned out, limited digital chatter about loans prevented us from identifying variance in needs for loans across sectors or geographic regions. However, opportunities to do this type of analysis expand almost daily, as more people have access to social media.</p>\n<p>For USAID’s Development Credit Authority, we recognize that other data collection methods may prove more informative and relevant to our work on financial inclusion – such “scraping” bank websites to better understand financial services being offered at any given time, or utilizing mobile surveys.</p>\n<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2013/12/USAID-DCA-Kalangala-Business-Owner-Portraits-_MG_3872.jpg\"><img-here n=\"1\"></a><figcaption>An entrepreneur in East Africa who received local, private financing with the help of a DCA credit guarantee.</figcaption></figure>\n<p>But the potential for using digital data in the development space- from monitoring disease outbreaks to listening to the chatter in a country just before an election- can be game changing.  This project and the <a href=\"http://unglobalpulse.org/Kenyan-access-finance\">resulting report</a> were a first step to define obstacles and opportunities, and shed more light on the processes behind analyzing digital data. The more the development community understands the ways this data can be utilized, the more we can experiment in this space.  After all, to meet our objectives of ending global poverty, we can no longer risk ignoring the largest data-sets out there- those created directly by the people we are trying to reach.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/12/UNGPImage1-240x154.jpg",
+   "alt": "UNGPImage1",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/UNGPImage1-150x96.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/UNGPImage1-240x154.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/UNGPImage1-460x296.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/UNGPImage1-600x386.jpg"
+    ],
+    [
+     1162,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/UNGPImage1.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2013/12/UNGPImage1.jpg"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/12/USAID-DCA-Kalangala-Business-Owner-Portraits-_MG_3872-460x306.jpg",
+   "alt": "An entrepreneur in East Africa who received local, private financing with the help of a DCA credit guarantee.",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/USAID-DCA-Kalangala-Business-Owner-Portraits-_MG_3872-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/USAID-DCA-Kalangala-Business-Owner-Portraits-_MG_3872-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/USAID-DCA-Kalangala-Business-Owner-Portraits-_MG_3872-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/USAID-DCA-Kalangala-Business-Owner-Portraits-_MG_3872-600x399.jpg"
+    ],
+    [
+     2000,
+     "https://blog.usaid.gov/wp-content/uploads/2013/12/USAID-DCA-Kalangala-Business-Owner-Portraits-_MG_3872.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2013/12/USAID-DCA-Kalangala-Business-Owner-Portraits-_MG_3872.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "2012-elections",
+   "name": "2012 elections"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "dca",
+   "name": "DCA"
+  },
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "development-credit-authority",
+   "name": "Development Credit Authority"
+  },
+  {
+   "slug": "entrepreneur",
+   "name": "Entrepreneur"
+  },
+  {
+   "slug": "forsight",
+   "name": "Forsight"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "ungp",
+   "name": "UNGP"
+  },
+  {
+   "slug": "united-nations-global-pulse",
+   "name": "United Nations Global Pulse"
+  }
+ ],
+ "words": 645,
+ "key": "/2013/12/getting-it-right-using-real-time-data-to-inform-smarter-more-responsive-aid",
+ "year": "2013",
+ "month": "12",
+ "slug": "getting-it-right-using-real-time-data-to-inform-smarter-more-responsive-aid",
+ "original": "https://blog.usaid.gov/2013/12/getting-it-right-using-real-time-data-to-inform-smarter-more-responsive-aid/",
+ "capture": "20230519051615",
+ "listed": true,
+ "first_good": "20131222172735",
+ "captures": 48,
+ "later_status": "301",
+ "later_ts": "20241224043155"
+}

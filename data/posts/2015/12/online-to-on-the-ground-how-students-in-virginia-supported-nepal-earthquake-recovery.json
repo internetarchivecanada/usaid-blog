@@ -1,0 +1,104 @@
+{
+ "title": "Online to On the Ground: How Students in Virginia Supported Nepal Earthquake Recovery",
+ "design": "later",
+ "author": "Hannah Dempsey",
+ "author_slug": "lpa-admin",
+ "date": "2015-12-28",
+ "html": "<figure class=\"aligncenter\"><a href=\"https://blog.usaid.gov/wp-content/uploads/2015/12/Classroom-e1451318977743.png\"><img-here n=\"0\"></a><figcaption>Students and staff from AidData and the College of William &amp; Mary participating in a Crisis Mapping event in April, 2015. / Hannah Dempsey, AidData</figcaption></figure>\n<p>A massive 7.8 magnitude earthquake hit Nepal just as I was finalizing plans to spend the summer working there.</p>\n<p>At the time, I was a student at the College of William &amp; Mary and a <a href=\"http://aiddata.org/blog/aiddatas-summer-fellows-put-data-to-work-for-development\">Summer Fellow </a>with the AidData Center for Development Policy, a research and innovation lab that helps the development community improve transparency by mapping where funds and efforts flow. The geospatial data tools we create help universities, think tanks and civil society organizations make better decisions about aid allocation, coordination and evaluation.</p>\n<p>In the midst of planning for my trip to Nepal, the earthquake struck, leaving 9,000 people dead, entire villages flattened and hundreds of thousands homeless. After receiving news that our friends and colleagues were safe, my classmates and I looked for a way to help Nepal from our campus in Virginia.</p>\n<p>Our solution? Crisis mapping from our laptops.</p>\n<p>As student researchers at AidData, our day-to-day focus is tracking, analyzing and mapping development finance data. With specialized data skills, we were ready and equipped to rapidly collect, process and send spacial data to the people in Nepal who needed it. We partnered with USAID and other organizations to identify areas of Nepal in need of assistance, and mapped this information so that responders, community members and others could take action.</p>\n<p>Within 48 hours of the earthquake, my student team started Tweeting to recruit other students to data mapping trainings on our campus.</p>\n<p><strong>Disaster mappers needed</strong></p>\n<p>More than 50 students responded to our call to action. We mobilized volunteers quickly, teaching them how to use the<a href=\"http://hotosm.org/\"> Humanitarian OpenStreetMap Team</a> (HOT) platform to create and edit online maps of humanitarian and natural disasters — Nepal’s earthquake, in this case.</p>\n<p>Volunteers meticulously combed through aerial images of the Nepali landscape for buildings, roads and residential areas damaged by the earthquake. Along with thousands of other mappers around the globe, we also examined satellite images to pinpoint areas of destruction outside of Kathmandu and provide data on where shelters were. Over the next five months, volunteers at William &amp; Mary provided more than 111,000 updates to the map.</p>\n<figure class=\"aligncenter\"><a href=\"https://blog.usaid.gov/wp-content/uploads/2015/12/map-e1451319053641.png\"><img-here n=\"1\"></a><figcaption>Satellite maps created through the AidData Nepal Info Portal played an important role in recovery efforts in Nepal. / AidData’s Nepal Info Portal</figcaption></figure>\n<p>One challenge we faced was how to make all of our data, along with geo-referenced news reports and YouTube videos of the damage, accessible to policymakers and first responders. Save the Children and USAID helped us get our data where it was needed, informing the efforts of and keeping them out of harm during search and rescue operations.</p>\n<p>Even though the immediate needs of the earthquake have subsided, our work continues. Inspired by the mapping fervor following the Nepal disaster, students began organizing open-source ”mapathons” and even created an OpenStreetMap club to further develop their skills so that they will be ready to mobilize the next time the call for disaster assistance goes out.</p>\n<p>I was amazed by how quickly and easily students could plug into global efforts, make tangible differences and help the lives of strangers halfway across the globe.</p>\n<p>This experience spurred my passion for using data to positively impact global development and I look forward to doing even more to uplift humanity through this type of work in the future.</p>\n<h3>ABOUT THE AUTHOR</h3>\nHannah Dempsey is a Research Assistant with AidData and a Senior at the College of William &amp; Mary, one of eight university-based Development Labs that is a part of the U.S. Global Development Lab’s Higher Education Solutions Network (HESN).\n\n<hr>\n\n<h3>MORE PROJECT INFORMATION:</h3>\n<p>The AidData Center for Development Policy is one of eight <a href=\"https://www.usaid.gov/hesn\">USAID Higher Education Solutions Network </a>(HESN) university-based Development Labs. As part of the U.S. Global Development Lab, HESN is the Lab’s flagship program to engage universities in global development using science, technology and innovation-focused approaches. AidData, based at the College of William &amp; Mary, is made up of full-time staff as well as a cohort of student research assistants that collectively work to improve development outcomes by making development finance data more accessible and actionable.</p>\n<h3>RELATED LINKS:</h3>\n<ul>\n<li>Learn more about <a href=\"https://www.usaid.gov/hesn\">USAID’s Higher Education Solutions Network</a></li>\n<li>Explore how <a href=\"http://aiddata.org/nepal-relief\">AidData</a> contributed to disaster response efforts in Nepal</li>\n<li>Follow <a href=\"https://twitter.com/AidData?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor\">@AidData</a>; On <a href=\"https://www.facebook.com/aiddata/\">Facebook</a></li>\n</ul>",
+ "images": [
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2015/12/Classroom-e1451318977743.png",
+   "alt": "",
+   "srcset": [],
+   "full": "https://blog.usaid.gov/wp-content/uploads/2015/12/Classroom-e1451318977743.png"
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2015/12/map-e1451319053641.png",
+   "alt": "",
+   "srcset": [],
+   "full": "https://blog.usaid.gov/wp-content/uploads/2015/12/map-e1451319053641.png"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "global-development-lab",
+   "name": "Global Development Lab"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "adidata-center-for-development-policy",
+   "name": "AdiData Center for Development Policy"
+  },
+  {
+   "slug": "college-of-william-mary",
+   "name": "College of William & Mary"
+  },
+  {
+   "slug": "crisis-mapping",
+   "name": "crisis mapping"
+  },
+  {
+   "slug": "data",
+   "name": "Data"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "earthquake-response",
+   "name": "earthquake response"
+  },
+  {
+   "slug": "humanitarian-assistance-2",
+   "name": "humanitarian assistance"
+  },
+  {
+   "slug": "napal",
+   "name": "Napal"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "words": 725,
+ "key": "/2015/12/online-to-on-the-ground-how-students-in-virginia-supported-nepal-earthquake-recovery",
+ "year": "2015",
+ "month": "12",
+ "slug": "online-to-on-the-ground-how-students-in-virginia-supported-nepal-earthquake-recovery",
+ "original": "https://blog.usaid.gov/2015/12/online-to-on-the-ground-how-students-in-virginia-supported-nepal-earthquake-recovery/",
+ "capture": "20230516012849",
+ "listed": true,
+ "first_good": "20160120063454",
+ "captures": 42,
+ "later_status": "200",
+ "later_ts": "20241004231629"
+}

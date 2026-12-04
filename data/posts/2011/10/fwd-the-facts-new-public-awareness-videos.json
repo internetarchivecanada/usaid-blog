@@ -1,0 +1,56 @@
+{
+ "title": "FWD the Facts: New Public Awareness Videos",
+ "design": "later",
+ "author": "FWD Campaign Team",
+ "author_slug": "sgrosser",
+ "date": "2011-10-26",
+ "html": "<p>One month after USAID announced the FWD (famine, war, and drought) <a href=\"http://action.usaid.gov\">public awareness campaign</a> at the Social Good summit, we are officially launching the campaign across the country though celebrity public service announcements (PSAs) developed with the Ad Council.</p>\n<p>You will likely start seeing these PSAs on television, but we wanted you to see one first from us.  In this 30-second PSA, listen to Uma Thurman, Josh Hartnett, Geena Davis, and Chanel Iman speak about the crisis and the campaign to ask that people forward the facts.</p>\n<p>If you haven’t visited <a href=\"http://action.usaid.gov\">FWD</a>, I encourage you to do so. Starting today you will see several new features including refreshed content, weekly featured actions, and sharable public service announcements.</p>\n<video-here kind=\"youtube\" id=\"55PmeNBtSPk\"></video-here>\n<p>Visit the <a href=\"http://www.youtube.com/user/USaidVideo\">USAID YouTube page</a> to see all our new videos.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "55PmeNBtSPk"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "drought",
+   "name": "Drought"
+  },
+  {
+   "slug": "famine",
+   "name": "Famine"
+  },
+  {
+   "slug": "fwd",
+   "name": "FWD"
+  },
+  {
+   "slug": "horn-of-africa",
+   "name": "Horn of Africa"
+  },
+  {
+   "slug": "public-awareness",
+   "name": "Public Awareness"
+  }
+ ],
+ "words": 129,
+ "key": "/2011/10/fwd-the-facts-new-public-awareness-videos",
+ "year": "2011",
+ "month": "10",
+ "slug": "fwd-the-facts-new-public-awareness-videos",
+ "original": "https://blog.usaid.gov/2011/10/fwd-the-facts-new-public-awareness-videos/",
+ "capture": "20230329142221",
+ "listed": true,
+ "first_good": "20111103061959",
+ "captures": 32,
+ "later_status": "200",
+ "later_ts": "20241217130336"
+}

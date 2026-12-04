@@ -1,0 +1,59 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-01-11",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/01/jimmy-carter.jpg\"><img-here n=\"0\"></a><figcaption>Former U.S. President Jimmy Carter January 11 at a referendum polling center at Juba University with former First Lady Rosalynn Carter and a Sudanese poll worker. USAID is among a community of donors supporting the Carter Center's international observation of the southern Sudan referendum. Photo: Angela Stephens/USAID</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/jimmy-carter-300x199.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/jimmy-carter-300x199.jpg"
+    ],
+    [
+     720,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/jimmy-carter.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/01/jimmy-carter.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "polling",
+   "name": "polling"
+  },
+  {
+   "slug": "referendum",
+   "name": "referendum"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  }
+ ],
+ "words": 47,
+ "key": "/2011/01/picture-of-the-week-8",
+ "year": "2011",
+ "month": "01",
+ "slug": "picture-of-the-week-8",
+ "original": "https://blog.usaid.gov/2011/01/picture-of-the-week-8/",
+ "capture": "20221205043547",
+ "listed": true,
+ "first_good": "20110112082100",
+ "captures": 22,
+ "later_status": "-",
+ "later_ts": "20231007225448"
+}

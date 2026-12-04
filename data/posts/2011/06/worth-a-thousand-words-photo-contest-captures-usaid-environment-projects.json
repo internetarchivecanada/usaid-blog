@@ -1,0 +1,78 @@
+{
+ "title": "Worth a Thousand Words: Photo Contest Captures USAID Environment Projects",
+ "design": "later",
+ "author": "Scott Gruber",
+ "author_slug": "sgruber",
+ "date": "2011-06-06",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/01/Frontlines-header.png\"><img-here n=\"0\"></a></p>\n<p>Never heard of a dugong? This photo took top-10 honors in the most recent FrontLines <a href=\"http://www.flickr.com/photos/usaid_images/sets/72157626908361226/\">photo contest</a>. Dugongs, a type of large marine mammal caught by the residents of Maliangin, Malaysia, are now released within the Maliangin marine sanctuary as a result of the USAID and World Wildlife Fund Coral Triangle Support Partnership. The collaboration helped support community education and awareness. Members of this community now understand the importance of protecting endangered species and the benefits of marine sanctuaries, and their efforts will help increase biodiversity and conserve the marine environment.</p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/06/Robecca-Jumin1-Gambar_Dugong_597_hi-res.jpg\"><img-here n=\"1\"></a><figcaption>Dugong being released into the Maliangin marine sanctuary.  Photo credit: Robecca Jumin/ WWF-Malaysia</figcaption></figure>\n<p>Check out winners from the <a href=\"http://www.usaid.gov/press/frontlines/fl_apr11/FL_apr11.html\">FrontLines</a> environment photo contest to find out ways USAID, its partners and local communities are working to conserve the environment and mitigate climate change – including helping protecting the habitat of dugongs. This year, to celebrate Earth Day on April 22 and World Environment Day on June 5, FrontLines and USAID’s Bureau for Economic Growth, Agriculture and Trade teamed up for a photo contest focused on the environment. The winning images depict wildlife and their habitats, conservation efforts and activities that aim to address climate change. The contest attracted nearly 150 photos from all areas of the globe and from a wide range of USAID projects.</p>\n<p><em>See the <a href=\"http://www.flickr.com/photos/usaid_images/sets/72157626908361226/\">winning photos</a>.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/Frontlines-header.png",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/Frontlines-header-300x69.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/Frontlines-header.png"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/01/Frontlines-header.png",
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/06/Robecca-Jumin1-Gambar_Dugong_597_hi-res-e1307375281177.jpg",
+   "alt": "",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/06/Robecca-Jumin1-Gambar_Dugong_597_hi-res.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "malaysia",
+   "name": "Malaysia"
+  },
+  {
+   "slug": "photo-contest",
+   "name": "Photo contest"
+  },
+  {
+   "slug": "wildlife",
+   "name": "wildlife"
+  }
+ ],
+ "words": 221,
+ "key": "/2011/06/worth-a-thousand-words-photo-contest-captures-usaid-environment-projects",
+ "year": "2011",
+ "month": "06",
+ "slug": "worth-a-thousand-words-photo-contest-captures-usaid-environment-projects",
+ "original": "https://blog.usaid.gov/2011/06/worth-a-thousand-words-photo-contest-captures-usaid-environment-projects/",
+ "capture": "20230321021859",
+ "listed": true,
+ "first_good": "20111017182804",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20231211035437"
+}

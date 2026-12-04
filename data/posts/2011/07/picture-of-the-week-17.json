@@ -1,0 +1,54 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-07-26",
+ "html": "<p>This photo was among the top vote-getters in the recent environment-themed photo contest sponsored by <a href=\"http://blog.usaid.gov/2011/07/usaids-frontlines-junejuly-2011/\">FrontLines</a> and USAID’s Bureau for Economic Growth, Agriculture and Trade. To see this photo and more than 50 images from recent photo contests, visit the new <a href=\"http://www.usaid.gov/news-information/frontlines/archive/photo-contest\">FrontLines Photo Contest Archive</a>.</p>\n<p>Learn more about the next <a href=\"http://www.usaid.gov/news-information/frontlines/archive/photo-contest\">FrontLines photo contest</a>, which marks the Agency’s 50th anniversary.<br>\nThe deadline to submit your photos is August 15.</p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/07/st-peteresburg-e1311694624468.jpg\"><img-here n=\"0\"></a><figcaption>A USAID-funded project in St. Petersburg, Russia, demonstrates practical ways people can conserve resources and save energy. This roof garden, against the background of a grim city landscape, was created by the building’s residents. They united in an eco-group – a small sustainable community that implements the principles of resource saving and lives by the slogan “Start saving the planet in your kitchen.” In the basement of their building, they breed California worms that produce compost, which is used for growing vegetables on the roof. Roof Gardening Club Chairperson Anna Sokol, pictured reclining at the rooftop garden, does not complain about her tiny pension: “Many residents of our building cannot afford a dacha, so why can’t we go up on our own roof and start working for ourselves.”  Photo Credit: Dmitry Feklisov</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/07/st-peteresburg-e1311694708340.jpg",
+   "alt": "",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/07/st-peteresburg-e1311694624468.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "uncategorized",
+   "name": "Uncategorized"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "photo-contest",
+   "name": "Photo contest"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "words": 202,
+ "key": "/2011/07/picture-of-the-week-17",
+ "year": "2011",
+ "month": "07",
+ "slug": "picture-of-the-week-17",
+ "original": "https://blog.usaid.gov/2011/07/picture-of-the-week-17/",
+ "capture": "20230530044100",
+ "listed": true,
+ "first_good": "20111017034158",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20240527033653"
+}

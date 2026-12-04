@@ -1,0 +1,88 @@
+{
+ "title": "Keeping our Promise on Aid Transparency",
+ "design": "later",
+ "author": "Rajiv Shah",
+ "author_slug": "rshah",
+ "date": "2013-07-30",
+ "html": "<p>I am proud to announce a significant step forward in our efforts to deliver development results more transparently and effectively than ever before. For the first time ever, you can visit the <a href=\"http://www.foreignassistance.gov\">Foreign Assistance Dashboard</a> and check out how our partners have spent our dollars.</p>\n<figure class=\"alignleft\"><a href=\"http://blog.usaid.gov/2013/01/at-datajam-innovators-and-entrepreneurs-unleash-open-data-for-global-development/usaid-rajiv-shah-official-portrait/\"><img-here n=\"0\"></a><figcaption>Rajiv Shah serves as Administrator at USAID</figcaption></figure>\n<p>Today’s <a href=\"http://www.usaid.gov/news-information/press-releases/first-ever-detailed-financial-data-set-foreign-assistance-dashboard\">unprecedented release of new financial data</a>  includes over 30 database fields and nearly 53,000 records—all from the first three quarters of fiscal year 2013. Never before has our Agency published spending data so comprehensively and so soon after the close of the quarter.</p>\n<p>This release is just the latest in a series of important changes we have made to advance President Obama’s unparalleled commitment to transparency and our own <a href=\"http://www.usaid.gov/usaidforward\">USAID Forward reform agenda</a>. Under President Obama’s leadership, the United States has created <a href=\"http://foreignassistance.gov/\">foreignassistance.gov</a>, signed onto the <a href=\"http://eiti.org/\">Extractive Industries Transparency Initiative</a>, and joined the <a href=\"http://www.aidtransparency.net/\">International Aid Transparency Initiative</a> (IATI), which showcases our data in an open, timely, and internationally compatible format. The data that we are adding today will be converted to this format and reported to the IATI registry, helping the U.S. government meet the commitments that we made at the Fourth High-Level Forum on Aid Effectiveness in Busan in November 2011.</p>\n<p>Our <a href=\"http://www.usaid.gov/results-and-data/progress-data/transparency\">commitment to transparency</a>has not only helped strengthen accountability and improve communication; it has also had a direct impact on the way we work every day. A few months ago, we opened up some of the data behind our Famine Early Warning Systems Network, which monitors factors like rainfall, market prices, and incomes around the world. Within weeks of making that information public, small businesses in Kenya were using the data in a new way—empowering farmers in remote villages with the information they need to negotiate better prices for their crops.</p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2013/07/keeping-our-promise-on-aid-transparency/map-2/\"><img-here n=\"1\"></a><figcaption>With today’s unprecedented release of new financial data on the Foreign Assistance Dashboard, you can see timely information about what, where, how and with whom we spend our development dollars.</figcaption></figure>\n<p>Most importantly, we want our data to be easy to understand, use, and share.  In May, President Obama signed an <a href=\"http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-\">Executive Order</a> making government information</p>\n<p>open and machine readable as the new default. In support of this vision, we have created <a href=\"http://www.usaid.gov/results-and-data/mobile-apps\">apps for the iPhone and iPad</a> so you can explore our high-quality project evaluations, Demographic Health Surveys results for more than 80 countries, and a USAID map of our programs around the world.  In fact, I recently had the opportunity to show these apps to President Obama while we were traveling in Africa, and he was excited about the even greater potential we have to open our wealth of data to millions of entrepreneurs, innovators, and students around the world.</p>\n<p>I encourage you to explore the data, download our apps, and think creatively about ways you can help us harness the power of information to end extreme poverty around the world.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/01/Rajiv-Shah-165x210.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     117,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/Rajiv-Shah-165x210-117x150.jpg"
+    ],
+    [
+     165,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/Rajiv-Shah-165x210.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/07/map1-460x283.png",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/map1-150x92.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/map1-240x148.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/map1-460x283.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/map1-600x370.png"
+    ],
+    [
+     624,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/map1.png"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "cross-cutting-programs",
+   "name": "Cross-Cutting Programs"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "foreign-assistance",
+   "name": "Foreign Assistance"
+  },
+  {
+   "slug": "transparency",
+   "name": "Transparency"
+  }
+ ],
+ "words": 482,
+ "key": "/2013/07/keeping-our-promise-on-aid-transparency",
+ "year": "2013",
+ "month": "07",
+ "slug": "keeping-our-promise-on-aid-transparency",
+ "original": "https://blog.usaid.gov/2013/07/keeping-our-promise-on-aid-transparency/",
+ "capture": "20230325041801",
+ "listed": true,
+ "first_good": "20130808073458",
+ "captures": 42,
+ "later_status": "200",
+ "later_ts": "20240611062442"
+}

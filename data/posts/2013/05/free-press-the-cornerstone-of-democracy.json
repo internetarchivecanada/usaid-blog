@@ -1,0 +1,150 @@
+{
+ "title": "Free Press: The Cornerstone of Democracy",
+ "design": "later",
+ "author": "Jill Moss and Mark Koenig, USAID, Center of Excellence on Democracy, Human Rights and Governance",
+ "author_slug": "lpa-admin",
+ "date": "2013-05-03",
+ "html": "<p>Today marks two decades since the United Nations General Assembly designated May 3 as <a href=\"http://www.unesco.org/new/?id=46282\">World Press Freedom Day</a> to celebrate press freedom and raise awareness about threats to media independence around the world.  A free press plays a vital role in democratic societies, enabling the open exchange of information and opinions among ordinary citizens, businesses, citizen associations, political parties, and governments. Free and open media systems give voice to citizens, truth test candidates and political parties during elections, inform policy debates in legislatures, investigate corruption, hold public officials accountable, enable <a href=\"http://www.usaid.gov/what-we-do/democracy-human-rights-and-governance\">democratic governance</a> and facilitate more effective development.</p>\n<p>Yet the global struggle for press freedoms remains a work in progress. According to the latest <a href=\"http://www.freedomhouse.org/report-types/freedom-press\">Freedom House reports</a>, the sobering reality is that more than one-third of all global citizens live under highly state-controlled media and information environments classified as “not free”.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>In Mozambique, USAID supports the five-year, $10 million Media Strengthening Program to promote a free, open, diverse, and self-sustaining media sector. Photo Credit: IREX</figcaption></figure>\n<p>In nearly 35 countries, USAID provides <a href=\"http://www.usaid.gov/what-we-do/democracy-human-rights-and-governance/supporting-vibrant-civil-society-independent-media\">media development assistance</a>, tailoring initiatives to local conditions and prevalent challenges. Using a multi-pronged strategy, USAID aims to strengthen journalists’ skills, build economic self-sustainability of media outlets, and legally protect press independence.</p>\n<p>Since 2002, USAID has been instrumental in building a freer, more professional media in <a href=\"http://www.usaid.gov/afghanistan\">Afghanistan</a>. Once very isolated, the Afghan people now enjoy unprecedented access to quality local newscasts (such as the national radio news program <em>Salam Watandar</em>) and international education and entertainment media. With USAID support, a national network of nearly 50 Afghan-owned and operated radio stations has emerged, reaching virtually all corners of the country. USAID also provided the initial seed capital for the highly successful independent television network <em>Tolo TV</em>, which now reaches over two-thirds of the population.</p>\n<p>In <a href=\"http://www.usaid.gov/burma\">Burma</a>, USAID has worked for over a decade with more than 1,000 Burmese journalists, starting with support on the Thai-Burmese border in 2001 and extending inside Burma since 2003. Journalists trained in the program’s early years have now gone on to become leaders of the media industry, as part of both the local print media and the media in exile. USAID’s media program responded to almost every major development in the country: it equipped Burmese journalists with training and key support to cover the Saffron Revolution in 2007, Cyclone Nargis in 2008, the constitutional referendum in 2008, and the elections of 2010-2012.</p>\n<p>In Eastern Europe, the USAID-funded Regional Investigative Journalism Network helps connect practicing investigative journalists across borders who seek to uncover corruption, organized crime, and others engaged in the criminal services industry.</p>\n<p>In eight countries throughout the Middle East and North Africa, the “<a href=\"http://www.icfj.org/videos/building-digital-gateway-better-lives\">Building a Digital Gateway to Better Lives</a>” program empowers professional and citizen journalists, giving them hands-on experience with digital tools to design and implement multimedia projects that report on public service issues affecting citizens’ everyday lives. Almost 300 journalists have participated in the program so far, with results felt throughout the region. Gripping stories of the abuse of children with disabilities in <a href=\"http://www.usaid.gov/jordan\">Jordan</a>, human rights violations in Lebanese prisons, corruption in the <a href=\"http://www.usaid.gov/west-bank-and-gaza\">West Bank/Gaza</a>, polluted drinking water in Iraq, and detecting unexploded landmines in <a href=\"http://www.usaid.gov/morocco\">Morocco</a> have attracted significant public interest and response.</p>\n<p>Today and every day, USAID applauds the brave work of journalists, editors, and the increasing millions of “citizen reporters” throughout the world in their common pursuit to freely gather, report, analyze, and share news. We also commend the media activists who advocate for media development and freedom despite challenging and sometimes dangerous conditions. We salute you.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/05/worldpressfreedomday-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/worldpressfreedomday-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/worldpressfreedomday-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/worldpressfreedomday-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/05/worldpressfreedomday-600x400.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan"
+  },
+  {
+   "slug": "burma",
+   "name": "Burma"
+  },
+  {
+   "slug": "citizen-engagement",
+   "name": "Citizen Engagement"
+  },
+  {
+   "slug": "democracy",
+   "name": "Democracy"
+  },
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "free-press",
+   "name": "free press"
+  },
+  {
+   "slug": "freedom-house",
+   "name": "Freedom House"
+  },
+  {
+   "slug": "jordan",
+   "name": "Jordan"
+  },
+  {
+   "slug": "journalists",
+   "name": "journalists"
+  },
+  {
+   "slug": "media",
+   "name": "Media"
+  },
+  {
+   "slug": "media-activists",
+   "name": "media activists"
+  },
+  {
+   "slug": "media-development",
+   "name": "media development"
+  },
+  {
+   "slug": "media-independence",
+   "name": "media independence"
+  },
+  {
+   "slug": "morocco",
+   "name": "Morocco"
+  },
+  {
+   "slug": "multimedia",
+   "name": "multimedia"
+  },
+  {
+   "slug": "news",
+   "name": "news"
+  },
+  {
+   "slug": "press",
+   "name": "Press"
+  },
+  {
+   "slug": "reporters",
+   "name": "reporters"
+  },
+  {
+   "slug": "unesco",
+   "name": "UNESCO"
+  },
+  {
+   "slug": "west-bank",
+   "name": "West Bank"
+  },
+  {
+   "slug": "west-bank-gaza",
+   "name": "West Bank and Gaza"
+  },
+  {
+   "slug": "world-press-freedom-day",
+   "name": "World Press Freedom Day"
+  }
+ ],
+ "words": 596,
+ "key": "/2013/05/free-press-the-cornerstone-of-democracy",
+ "year": "2013",
+ "month": "05",
+ "slug": "free-press-the-cornerstone-of-democracy",
+ "original": "https://blog.usaid.gov/2013/05/free-press-the-cornerstone-of-democracy/",
+ "capture": "20210730202217",
+ "listed": false,
+ "first_good": "20130510154111",
+ "captures": 29,
+ "later_status": "200",
+ "later_ts": "20240728203720"
+}

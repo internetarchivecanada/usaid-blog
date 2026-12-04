@@ -1,0 +1,76 @@
+{
+ "title": "Video of the Week: Education in Ghana",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-22",
+ "html": "<video-here kind=\"youtube\" id=\"lqGKuNTmUZI\"></video-here>\n<p>In <a href=\"http://www.usaid.gov/ghana\">Ghana</a>, most children attend school but the quality of <a href=\"http://www.usaid.gov/what-we-do/education\">education</a> is very poor. Many schools have no classroom buildings, so many classes are held under a tree or some other makeshift space. This is a problem in rainy season when children are sent home until the skies clear. Also, rain brings mud and mud brings illness.</p>\n<p>Many teachers are poorly trained, if they have any training at all. Many students don’t have enough books, and children often walk long distances to the nearest school. Some children even bring their own desks and chair to school every day.</p>\n<p>To address these issues, USAID’s education program is building 69 new latrines, 118 kindergarten, elementary and junior high schools and rehabilitating over 100 schools. Funding is also training teachers, supporting students with necessary school supplies, like pens, pencils and notebooks. The schools are also working with their communities to support the students and the school administration.</p>\n<p>The impact of USAID’s investments is dramatic. For example, at the Suhyen school, three new classroom blocks are in place and the community is stepping up to support the teachers, the students and the administration.</p>\n<p>Ghana is committed to cutting illiteracy in half in the next 5 years.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "lqGKuNTmUZI"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "ghana",
+   "name": "Ghana"
+  },
+  {
+   "slug": "illiteracy",
+   "name": "illiteracy"
+  },
+  {
+   "slug": "literacy",
+   "name": "Literacy"
+  },
+  {
+   "slug": "primary-school",
+   "name": "primary school"
+  },
+  {
+   "slug": "secondary-school",
+   "name": "secondary school"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 203,
+ "key": "/2013/04/video-of-the-week-education-in-ghana",
+ "year": "2013",
+ "month": "04",
+ "slug": "video-of-the-week-education-in-ghana",
+ "original": "https://blog.usaid.gov/2013/04/video-of-the-week-education-in-ghana/",
+ "capture": "20220618214528",
+ "listed": true,
+ "first_good": "20130512010319",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20240227131129"
+}

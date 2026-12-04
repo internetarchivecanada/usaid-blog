@@ -1,0 +1,31 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Zach Taylor",
+ "author_slug": "sgruber",
+ "date": "2012-03-16",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/03/photo-of-the-week-3/senegal-girl-with-kids/\"><img-here n=\"0\"></a><figcaption>A village girl from Kedougou, Senegal, gets acquainted with two new friends. USAID’s Agro-Nutrition new animal grant program under Feed the Future called Pass on the Gift helps catalyze animal husbandry in some of the Senegal’s most vulnerable villages with gifts of ruminants, bovines, and poultry. Once the gifts are bred successfully, beneficiaries pass on the new livestock to fellow villagers. Photo: USAID</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/03/Senegal-girl-with-kids-366x550.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [],
+ "tags": [],
+ "words": 63,
+ "key": "/2012/03/photo-of-the-week-3",
+ "year": "2012",
+ "month": "03",
+ "slug": "photo-of-the-week-3",
+ "original": "http://blog.usaid.gov/2012/03/photo-of-the-week-3/",
+ "capture": "20130602113955",
+ "listed": false,
+ "first_good": "20120710035459",
+ "captures": 4,
+ "later_status": "404",
+ "later_ts": "20220528003827"
+}

@@ -1,0 +1,63 @@
+{
+ "title": "Voting Begins in the Southern Sudan Referendum",
+ "design": "later",
+ "author": "Diana Harper",
+ "author_slug": "lpa-admin",
+ "date": "2011-01-10",
+ "html": "<p>On Sunday, voting began in the historic southern <a href=\"http://www.usaid.gov/sudan\">Sudan</a> referendum.  Through January 15, southern Sudanese will cast their ballots to determine whether the region will stay unified with the north or secede and become an independent country.  More than 3.9 million people are registered to vote in Sudan, and more than 60,000 are registered in eight countries that have large populations of southern Sudanese, including the United States.</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/01/line.jpg\"><img-here n=\"0\"></a><figcaption>Southern Sudanese wait to vote in Juba on the first of seven days of polling for the referendum that will decide whether southern Sudan will remain united with northern Sudan or will secede and form a new nation. The referendum is part of the 2005 Comprehensive Peace Agreement. Credit: Angela Stephens/USAID</figcaption></figure>\n<p>President Obama wrote in a <em>New York Times</em> <a href=\"http://www.nytimes.com/2011/01/09/opinion/09obama.html\">op-ed</a> on Saturday, “Not every generation is given the chance to turn the page on the past and write a new chapter in history. Yet today — after 50 years of civil wars that have killed two million people and turned millions more into refugees — this is the opportunity before the people of southern Sudan.”  The White House also released a <a href=\"http://www.whitehouse.gov/the-press-office/2011/01/09/statement-president-sudan\">written statement</a> yesterday in praise of the referendum and its implications for the peace process.</p>\n<p>On Saturday, Senator John Kerry and U.S. Special Envoy to Sudan Scott Gration held a press conference in Sudan.  On the importance of the vote, Senator Kerry said:</p>\n<p>“What happens in Sudan – some people may be scratching their heads in some parts of the world and say, ‘Well how does this affect me?’  The truth is that the stability of Sudan is important to all of us.  In a world that has become increasingly more complicated, increasingly more volatile, increasingly more extreme in various places, we want to see Sudan — north and south — contribute to global stability, and become a partner for peace all around the world.  That’s the future that we can grab onto tomorrow, and we’re proud to be here today to help contribute to it.”</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/01/line-300x199.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/line-300x199.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/line-1024x680.jpg"
+    ],
+    [
+     2048,
+     "https://blog.usaid.gov/wp-content/uploads/2011/01/line.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/01/line.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "referendum",
+   "name": "referendum"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  }
+ ],
+ "words": 335,
+ "key": "/2011/01/voting-begins-in-the-southern-sudan-referendum",
+ "year": "2011",
+ "month": "01",
+ "slug": "voting-begins-in-the-southern-sudan-referendum",
+ "original": "https://blog.usaid.gov/2011/01/voting-begins-in-the-southern-sudan-referendum/",
+ "capture": "20230203232025",
+ "listed": true,
+ "first_good": "20110111113319",
+ "captures": 25,
+ "later_status": "302",
+ "later_ts": "20240615024249"
+}

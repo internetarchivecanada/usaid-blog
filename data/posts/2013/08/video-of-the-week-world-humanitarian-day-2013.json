@@ -1,0 +1,80 @@
+{
+ "title": "Video of the Week: Kid President’s Day at UN for World Humanitarian Day 2013",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-08-19",
+ "html": "<video-here kind=\"youtube\" id=\"nOqxzZkm4dQ\"></video-here>\n<p>On this <a href=\"http://blog.usaid.gov/2013/08/world-humanitarian-day-2013-honoring-those-who-serve/\">World Humanitarian Day</a>, USAID salutes the brave men and women around the world who risk their lives saving the lives of others. The U.N. is kicking off a one-month campaign called <a href=\"http://www.worldhumanitarianday.org\"><em>The World Needs More</em></a>to inspire governments, civil society and organizations to turn words into action and raise awareness of humanitarian needs around the world.</p>\n<p>What do you think the world needs more of?</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "nOqxzZkm4dQ"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "aid",
+   "name": "Aid"
+  },
+  {
+   "slug": "foreign-aid",
+   "name": "foreign aid"
+  },
+  {
+   "slug": "foreign-assistance",
+   "name": "Foreign Assistance"
+  },
+  {
+   "slug": "humanitarian",
+   "name": "Humanitarian"
+  },
+  {
+   "slug": "humanitarian-assistance-2",
+   "name": "humanitarian assistance"
+  },
+  {
+   "slug": "un",
+   "name": "UN"
+  },
+  {
+   "slug": "united-nations",
+   "name": "United Nations"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  },
+  {
+   "slug": "whd2013",
+   "name": "WHD2013"
+  },
+  {
+   "slug": "world-humanitarian-day",
+   "name": "World Humanitarian Day"
+  }
+ ],
+ "words": 68,
+ "key": "/2013/08/video-of-the-week-world-humanitarian-day-2013",
+ "year": "2013",
+ "month": "08",
+ "slug": "video-of-the-week-world-humanitarian-day-2013",
+ "original": "https://blog.usaid.gov/2013/08/video-of-the-week-world-humanitarian-day-2013/",
+ "capture": "20230323012913",
+ "listed": true,
+ "first_good": "20130825040058",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240227130827"
+}

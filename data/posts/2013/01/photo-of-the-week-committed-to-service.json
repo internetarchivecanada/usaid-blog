@@ -1,0 +1,90 @@
+{
+ "title": "Photo of the Week: Committed to Service",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-01-23",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2013/01/photo-of-the-week-committed-to-service/natldayofservice/\"><img-here n=\"0\"></a><figcaption>USAID Administrator Rajiv Shah and daughter at MLK National Day of Service. Photo credit: Anna Gohmann/USAID</figcaption></figure>\n<p>Administrator Rajiv Shah and daughter, Amna Shah, build care packages on the <a href=\"http://www.2013pic.org/service\">National Day of Service</a>on January 19 in honor of <a href=\"http://mlkday.gov/index.php\">Dr. Martin Luther King Jr</a>. USAID Staff joined people across the nation participated in service projects this past weekend, meeting the challenge to make service a part of our everyday lives.</p>\n<p>Visit <a href=\"http://www.serve.gov/\">serve.gov</a> to find ways to volunteer all year long.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/01/NatlDayofService-460x460.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/NatlDayofService-150x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/NatlDayofService-240x240.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/NatlDayofService-460x460.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/01/NatlDayofService-600x600.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "martin-luther-king",
+   "name": "Martin Luther King"
+  },
+  {
+   "slug": "mlk",
+   "name": "MLK"
+  },
+  {
+   "slug": "national-day-of-service",
+   "name": "National Day of Service"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  },
+  {
+   "slug": "serve",
+   "name": "Serve"
+  },
+  {
+   "slug": "service",
+   "name": "Service"
+  },
+  {
+   "slug": "volunteering",
+   "name": "Volunteering"
+  }
+ ],
+ "words": 80,
+ "key": "/2013/01/photo-of-the-week-committed-to-service",
+ "year": "2013",
+ "month": "01",
+ "slug": "photo-of-the-week-committed-to-service",
+ "original": "https://blog.usaid.gov/2013/01/photo-of-the-week-committed-to-service/",
+ "capture": "20230530085216",
+ "listed": true,
+ "first_good": "20130226114043",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240523010213"
+}

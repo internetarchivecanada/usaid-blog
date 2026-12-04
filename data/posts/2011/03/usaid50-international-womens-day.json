@@ -1,0 +1,61 @@
+{
+ "title": "USAID@50 – International Women’s Day",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-03-10",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg\"><img-here n=\"0\"></a></p>\n<p><em>By: Abby Sugrue and Laura Rodriguez, USAID</em></p>\n<p>We were rummaging through historic USAID materials in the basement of the Ronald Reagan Building and found this photo of a young nurse and a baby.  We couldn’t find a project name, date, title, or country – just “USAID” scrawled in pencil on the back.  Still, the image stayed with us, especially as we were preparing to commemorate the 100th anniversary of International Women’s Day.</p>\n<p>This week USAID, along with the Government of Norway, the Bill &amp; Melinda Gates Foundation, Grand Challenges Canada, and The World Bank launched <a href=\"http://savinglivesatbirth.net\">Saving Lives at Birth:  A Grand Challenge for Development</a>, to seek innovative prevention and treatment approaches for pregnant women and newborns in rural, low-resource settings. Saving lives at birth is one of the most critical challenges we face in developing countries.  Finding new technologies, such as low-cost infant resuscitation devices or incubators, and new approaches to improve birth outcomes for mothers and newborns would not only alleviate suffering, but would also have a significant impact on public health and economic productivity.</p>\n<p>In honor of maternal and child health workers around the world who are saving lives, we hope you enjoy this photo.</p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/03/Nurse.jpg\"><img-here n=\"1\"></a><figcaption>This photo of a nurse feeding a newborn was recently found in archived USAID materials.</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "alt": "USAID 50th anniversary banner",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/03/Nurse-e1299792542556.jpg",
+   "alt": "Nurse feeding a newborn.  Photo found in archived USAID materials.",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/03/Nurse.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "child-health",
+   "name": "Child health"
+  },
+  {
+   "slug": "international-womens-day",
+   "name": "International Womens Day"
+  },
+  {
+   "slug": "maternal-health",
+   "name": "Maternal Health"
+  }
+ ],
+ "words": 213,
+ "key": "/2011/03/usaid50-international-womens-day",
+ "year": "2011",
+ "month": "03",
+ "slug": "usaid50-international-womens-day",
+ "original": "https://blog.usaid.gov/2011/03/usaid50-international-womens-day/",
+ "capture": "20230325050225",
+ "listed": true,
+ "first_good": "20110314031931",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240416204144"
+}

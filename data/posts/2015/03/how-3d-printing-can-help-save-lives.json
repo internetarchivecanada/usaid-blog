@@ -1,0 +1,127 @@
+{
+ "title": "How 3D Printing Can Help Save Lives",
+ "design": "later",
+ "author": "Heather Freitag",
+ "author_slug": "rhohmann",
+ "date": "2015-03-16",
+ "html": "<p>It takes just 6 inches of moving water to knock a person to the ground. Flash floods, as their name suggests, come on quickly. But given the proper tools, experts can make flood predictions using real-time measurements and give warnings to get people out of harm’s way.</p>\n<p>The problem is, many flood-prone countries cannot afford enough of these expensive weather systems to properly monitor the weather.</p>\n<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>Floods were the most deadly natural disaster in 2013, accounting for nearly half of the natural disaster-related deaths. / Ben Hemingway, USAID/OFDA</figcaption></figure>\n<p>Since 1997, USAID’s Office of U.S. Foreign Disaster Assistance (USAID/OFDA) has been partnering with the National Oceanic and Atmospheric Administration (NOAA) to find an affordable way to help developing countries predict and prepare for bad weather. Recently, they’ve been looking for ways to improve weather observation.</p>\n<p>Commercial weather stations can have a price tag in the tens of thousands of dollars, with maintenance and repairs piling on additional costs. Repairs also require expensive technicians, if replacement parts are even available. To make matters worse, critical pieces often become discontinued, forcing countries to purchase a completely new weather station</p>\n<p>New technology is providing a solution. As it turns out, 3D printers are able to produce almost all the parts needed to manufacture reliable, accurate weather stations. Add in low-cost electronic sensors, and you’ve got a station–all for around $200.</p>\n<p>Kelly Sponberg, a program manager with the University Corporation for Atmospheric Research (UCAR) Joint Office of Science Support (JOSS) working with NOAA, spearheaded the Micro-Manufacturing and Assembly project to develop a range of affordable meteorological tools.</p>\n<p>“In the U.S., weather is very accessible,” Sponberg said. “You can turn on the news, look online, or use an app on your phone. It’s easy to take for granted the ability to check the weather. But in many developing countries, weather forecasting has been limited because of the high cost of weather systems. I wanted to change that by finding an affordable way for countries to predict and prepare for weather.”</p>\n<p>The 3D printing technology will be showcased this week at the 3rd UN World Conference on Disaster Risk Reduction in Sendai, Japan, where thousands have gathered to discuss the best ways to reduce the catastrophic toll of disasters.</p>\n<figure class=\"aligncenter\"><img-here n=\"1\"><figcaption>Don’t let its humble looks fool you – this 3D-printed weather station will help developing countries forecast weather-related disasters and save lives. / Kelly Sponberg, NOAA</figcaption></figure>\n<p>Here’s how it works. First, Martin Steinson, a UCAR JOSS project manager and mechanical engineer, creates 3D computer designs for every part of a weather station. Then, a microwave-sized 3D printer turns these designs into reality–melting thick coils of plastic into thin threads that layer on top of one another to form the components of a fully functional, sophisticated weather station. The printing is so precise that once all the pieces are printed, they can be assembled by hand and the new weather station finally brought online.</p>\n<video-here kind=\"vimeo\" id=\"121875204\"></video-here>\n<p>In the field, the station collects measurements related to temperature, pressure, humidity, rainfall and wind that are stored in a tiny computer about the size of an iPhone. From here, the data can be transmitted to weather experts, who will use it for their forecasts. As the program evolves, additional sensors may be added, like ones to take soil measurements, which could be used to help farmers increase their yields.</p>\n<figure class=\"aligncenter\"><img-here n=\"2\"><figcaption>Raspberry Pi, a computer the size of an iPhone, can hold a year’s worth of weather information collected from a 3D-printed station. / Heather Freitag, USAID/OFDA.</figcaption></figure>\n<p>“The bottom line is that 3D printing will help to save lives,” said Sezin Tokar, a hydrometeorologist with USAID/OFDA. “Not only can they provide countries with the ability to more accurately monitor for weather-related disasters, the data they produce can also help reduce the economic impact of disasters.”</p>\n<p>The 3D-printed weather stations are undergoing testing to make sure they are durable and will meet international standards. Once testing is complete, pilot projects will be established in one or two countries.</p>\n<p>The hope is that Zambia will become the first country to work with the Micro-Manufacturing and Assembly project. This summer, after receiving extensive training, Zambia’s National Weather Service will be provided with laptops loaded with the 3D designs for each individual part, along with several 3D printers and all the tools and materials required. Countries will have the flexibility to print additional weather stations whenever their budget allows. And if any piece breaks, partners will be able to print a new one. Then, Sponberg said, it’s “as simple as switching out a lightbulb.”</p>\n<p><em>From March 14 to 18, USAID staff have joined thousands at the Third UN World Conference on Disaster Risk Reduction in Sendai, Japan to discuss the best ways to reduce the catastrophic toll of disasters. In 2013 alone, natural disasters took the lives of more than 22,000 people, affected nearly 97 million others, and caused almost $118 billion in economic damages.</em></p>\n<h3>ABOUT THE AUTHOR</h3>\nHeather Freitag is an Online Communications Specialist with USAID’s Office of U.S. Foreign Disaster Assistance\n\n<h3>Related Links:</h3>\n<ul>\n<li>Check out more on our <a href=\"http://www.usaid.gov/what-we-do/working-crises-and-conflict/disaster-risk-reduction/resources\">disaster risk reduction efforts</a></li>\n<li>Learn more about the <a href=\"http://blog.usaid.gov/2015/03/new-steps-in-disaster-risk-reduction/\">Third U.N. World Conference on Disaster Risk Reduction</a> and check out the <a href=\"http://www.wcdrr.org/conference/programme\">agenda</a></li>\n<li>For updates during the conference, follow <a href=\"https://twitter.com/theofda\">@theOFDA </a>and <a href=\"https://twitter.com/search/?q=%23wcdrr%2C+OR+%23in4sendai\">#WCDRR</a></li>\n<li>Watch a live stream of the conference at <a href=\"http://webtv.un.org/\">UN Web TV</a></li>\n<li>Find out about other innovative DRR programs, like how we’re <a href=\"http://blog.usaid.gov/2013/05/how-rap-music-is-saving-lives-in-the-caribbean/\">using rap music to save lives in the Caribbean</a></li>\n</ul>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2015/03/thai-floods.jpg",
+   "alt": "Floods were the most deadly natural disaster in 2013, accounting for nearly half of the natural disaster-related deaths. / Ben Hemingway, USAID/OFDA",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/thai-floods-300x220.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/thai-floods-600x440.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/thai-floods.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2015/03/WeatherStation_KS.jpg",
+   "alt": "Don’t let its humble looks fool you - this 3D-printed weather station will help developing countries forecast weather-related disasters and save lives. / Kelly Sponberg, NOAA",
+   "srcset": [
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/WeatherStation_KS-200x150.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/WeatherStation_KS-300x225.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/WeatherStation_KS-600x450.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/WeatherStation_KS.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2015/03/IMG_1014.jpg",
+   "alt": "Raspberry Pi, a computer the size of an iPhone, can hold a year’s worth of weather information collected from a 3D-printed station. / Heather Freitag, USAID/OFDA.",
+   "srcset": [
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/IMG_1014-200x150.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/IMG_1014-300x225.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/IMG_1014-600x450.jpg"
+    ],
+    [
+     690,
+     "https://blog.usaid.gov/wp-content/uploads/2015/03/IMG_1014.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "kind": "vimeo",
+   "id": "121875204"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "3d-printing",
+   "name": "3D printing"
+  },
+  {
+   "slug": "disaster-risk-reduction",
+   "name": "Disaster Risk Reduction"
+  },
+  {
+   "slug": "drr",
+   "name": "DRR"
+  },
+  {
+   "slug": "natural-disasters",
+   "name": "natural disasters"
+  },
+  {
+   "slug": "resilience",
+   "name": "Resilience"
+  },
+  {
+   "slug": "sendai",
+   "name": "Sendai"
+  }
+ ],
+ "words": 900,
+ "key": "/2015/03/how-3d-printing-can-help-save-lives",
+ "year": "2015",
+ "month": "03",
+ "slug": "how-3d-printing-can-help-save-lives",
+ "original": "https://blog.usaid.gov/2015/03/how-3d-printing-can-help-save-lives/",
+ "capture": "20230727065249",
+ "listed": true,
+ "first_good": "20150320001113",
+ "captures": 48,
+ "later_status": "301",
+ "later_ts": "20250111123257"
+}

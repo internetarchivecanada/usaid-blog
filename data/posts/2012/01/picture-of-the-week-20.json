@@ -1,0 +1,62 @@
+{
+ "title": "Picture of the Week: Helping Newborns in Azerbaijan",
+ "design": "later",
+ "author": "Vugar Naghiyev, USAID/Azerbaijan",
+ "author_slug": "lpa-admin",
+ "date": "2012-01-27",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/01/picture-of-the-week-20/1-kg/\"><img-here n=\"0\"></a><figcaption>Aishan, pictured with her mom Narmina. Photo credit: Arunas Liubsys  USAID Primary Health Care Strengthening Project</figcaption></figure>\n<p>Aishan weighed only 1kg when she was born. Narmina’s delivery was a special case, requiring an emergency Cesarean section. Aishan was born premature and required critical care to help her breathe and intravenous feeding to support her growth. Thanks to the quick thinking of the skilled staff at the <a href=\"http://www.usaid.gov/where-we-work/europe-and-eurasia/azerbaijan\">Azerbaijan</a> Republican Perinatal Center, both mom and baby are healthy and thriving today.</p>\n<p>USAID’s support to train the Center’s obstetricians, neonatologists, midwives, and nurses in routine delivery and newborn care and managing complications contributed to the successful outcome. USAID’s partnership with the Ministry of Health and Republican Perinatal Center already has helped save the lives of many babies, including Aishan.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/01/1-kg.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/1-kg-300x199.jpg"
+    ],
+    [
+     448,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/1-kg.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "europe-and-eurasia",
+   "name": "Europe and Eurasia"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "azerbaijan",
+   "name": "Azerbaijan"
+  },
+  {
+   "slug": "maternal-health",
+   "name": "Maternal Health"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  }
+ ],
+ "words": 125,
+ "key": "/2012/01/picture-of-the-week-20",
+ "year": "2012",
+ "month": "01",
+ "slug": "picture-of-the-week-20",
+ "original": "https://blog.usaid.gov/2012/01/picture-of-the-week-20/",
+ "capture": "20221001195345",
+ "listed": true,
+ "first_good": "20120209005850",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240617154831"
+}

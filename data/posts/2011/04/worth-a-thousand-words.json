@@ -1,0 +1,70 @@
+{
+ "title": "Worth a Thousand Words",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2011-04-08",
+ "html": "<p><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg\"><img-here n=\"0\"></a></p>\n<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/04/pink-kids.jpg\"><img-here n=\"1\"></a><figcaption>This image captured top honors in the latest FrontLines photo contest. These rural schoolchildren participate in the USAID-funded Southern Sudan Interactive Radio Instruction project, which uses radio to broadcast interactive student lessons. The lessons, based on Southern Sudan’s primary school syllabus, complement classroom instruction in literacy, English, mathematics, and life skills for grades one through four. July 2010. Photo Credit: Karl Grobl, Education Development Center Inc.</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "alt": "USAID 50th anniversary banner",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/12/50th-anniversary-white.jpg",
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/04/pink-kids.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/04/pink-kids-300x199.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2011/04/pink-kids.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/04/pink-kids.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "50th-anniversary",
+   "name": "50th Anniversary"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "children",
+   "name": "Children"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "words": 66,
+ "key": "/2011/04/worth-a-thousand-words",
+ "year": "2011",
+ "month": "04",
+ "slug": "worth-a-thousand-words",
+ "original": "https://blog.usaid.gov/2011/04/worth-a-thousand-words/",
+ "capture": "20230602220448",
+ "listed": true,
+ "first_good": "20110409123828",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20240522235723"
+}

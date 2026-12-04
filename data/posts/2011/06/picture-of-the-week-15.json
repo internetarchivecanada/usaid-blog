@@ -1,0 +1,67 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-06-01",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/06/240013_221856641165873_171088886242649_884424_8206516_o.jpg\"><img-here n=\"0\"></a><figcaption>USAID is providing food, including sorghum shown here at Majak Aher near Turalei, Warrap State, and other emergency assistance to Sudanese displaced by fighting in the Abyei Area. Photo Credit: USAID/Donna Kerner</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/06/240013_221856641165873_171088886242649_884424_8206516_o-300x199.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/06/240013_221856641165873_171088886242649_884424_8206516_o-300x199.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2011/06/240013_221856641165873_171088886242649_884424_8206516_o-1024x680.jpg"
+    ],
+    [
+     2048,
+     "https://blog.usaid.gov/wp-content/uploads/2011/06/240013_221856641165873_171088886242649_884424_8206516_o.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/06/240013_221856641165873_171088886242649_884424_8206516_o.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "humanitarian-assistance-2",
+   "name": "humanitarian assistance"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  }
+ ],
+ "words": 32,
+ "key": "/2011/06/picture-of-the-week-15",
+ "year": "2011",
+ "month": "06",
+ "slug": "picture-of-the-week-15",
+ "original": "https://blog.usaid.gov/2011/06/picture-of-the-week-15/",
+ "capture": "20230401042544",
+ "listed": true,
+ "first_good": "20110625040025",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20240522234112"
+}

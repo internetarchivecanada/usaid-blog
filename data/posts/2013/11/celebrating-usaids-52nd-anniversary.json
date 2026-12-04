@@ -1,0 +1,62 @@
+{
+ "title": "Celebrating USAID’s 52nd Anniversary",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-11-01",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2013/11/celebrating-usaids-52nd-anniversary/baby-2/\"><img-here n=\"0\"></a><figcaption>A child eats food delivered by USAID. Photo Credit: USAID</figcaption></figure>\n<p>On November 1, we celebrate our 52nd birthday as an agency. Two years ago, we celebrated USAID turning 50. This year, we took a look back at some of our progress and see how our programs will continue to advance in the coming years. This past week, we focused on highlighting our work in the following areas:</p>\n<ul>\n<li> Partnerships</li>\n<li> Innovation</li>\n<li> Energy/Power Africa</li>\n<li>Resilience</li>\n<li>Food Aid</li>\n<li> Child Survival</li>\n<li>Ending Extreme Poverty</li>\n</ul>\n<p>We publicized our work on on social media using the hashtag:<a href=\"https://twitter.com/search?q=%23USAIDProgress&amp;src=tyah\"> #USAIDProgress</a>. Check out our <a href=\"http://storify.com/USAID/celebrating-52-years-of-usaidprogress\">Storify</a> Feed that shows some of the highlights on social media from the week .</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/11/baby-240x159.jpg",
+   "alt": "A child eats food delivered by USAID. Photo Credit: USAID",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/baby-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/baby-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/baby-460x306.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/baby.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "end-extreme-poverty",
+   "name": "end extreme poverty"
+  }
+ ],
+ "words": 110,
+ "key": "/2013/11/celebrating-usaids-52nd-anniversary",
+ "year": "2013",
+ "month": "11",
+ "slug": "celebrating-usaids-52nd-anniversary",
+ "original": "https://blog.usaid.gov/2013/11/celebrating-usaids-52nd-anniversary/",
+ "capture": "20230402063001",
+ "listed": true,
+ "first_good": "20131108153118",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20240304023240"
+}

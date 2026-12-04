@@ -1,0 +1,66 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Ezra Simon",
+ "author_slug": "lpa-admin",
+ "date": "2011-09-15",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2011/09/picture-of-the-week-18/img_0422-a-nagagwu-school-south-sudan-photo-by-ezra-simon-2/\"><img-here n=\"0\"></a><figcaption>As universal access to primary education takes shape in South Sudan, families are eager to send their children to school as long as qualified teachers are present. School girls in Nagagwu, Western Equatoria State of South Sudan on September 8, 2011. Photo Credit: Ezra Simon/USAID</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/09/IMG_0422-A-Nagagwu-School-South-Sudan-Photo-by-Ezra-Simon1-300x164.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2011/09/IMG_0422-A-Nagagwu-School-South-Sudan-Photo-by-Ezra-Simon1-300x164.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2011/09/IMG_0422-A-Nagagwu-School-South-Sudan-Photo-by-Ezra-Simon1-550x301.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan"
+  }
+ ],
+ "words": 45,
+ "key": "/2011/09/picture-of-the-week-18",
+ "year": "2011",
+ "month": "09",
+ "slug": "picture-of-the-week-18",
+ "original": "https://blog.usaid.gov/2011/09/picture-of-the-week-18/",
+ "capture": "20230401033945",
+ "listed": true,
+ "first_good": "20111015101803",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20240527023757"
+}

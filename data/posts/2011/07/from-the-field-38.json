@@ -1,0 +1,43 @@
+{
+ "title": "From the Field",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-07-18",
+ "html": "<p><em>Our weekly feature highlighting upcoming events at USAID Missions around the globe.</em></p>\n<p>In <a href=\"http://www.usaid.gov/east-africa-regional\">East Africa</a>, The East African Community (EAC) will hold a regional consultative forum on Electronic Single Window Systems in East Africa.  EAC is a regional intergovernmental organization of the Republics of Kenya, Uganda, the United Republic of Tanzania, Republic of Rwanda and Republic of Burundi EAC.  A Single Window System is a trade system that improves cross-border trade efficiency by streamlining customs information flows.  You can read more about <a href=\"http://unpan1.un.org/intradoc/groups/public/documents/UNECE/UNPAN019892.pdf\">Single Window Systems</a> (pdf, 331 KB) from the United Nations.</p>\n<p>In <a href=\"http://www.usaid.gov/iraq\">Iraq</a>, we will hold a Youth Employability Skills Training for beneficiaries of USAID’s <a href=\"http://www.usaid.gov/iraq/press-releases/usaid-helps-young-iraqi-entrepreneurs-create-businesses-and-jobs-0\">Iraqi Youth Initiative</a>.  The Iraqi Youth Initiative provides training in basic English, computer operation, interview skills, and business etiquette to prepare participants for interviews with local sponsors who offer three-month apprenticeship positions.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "from-the-field",
+   "name": "From the Field"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "east-africa",
+   "name": "East Africa"
+  },
+  {
+   "slug": "from-the-field",
+   "name": "From the Field"
+  },
+  {
+   "slug": "iraq",
+   "name": "Iraq"
+  }
+ ],
+ "words": 141,
+ "key": "/2011/07/from-the-field-38",
+ "year": "2011",
+ "month": "07",
+ "slug": "from-the-field-38",
+ "original": "https://blog.usaid.gov/2011/07/from-the-field-38/",
+ "capture": "20230605161115",
+ "listed": true,
+ "first_good": "20111016230551",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240520114326"
+}

@@ -1,0 +1,90 @@
+{
+ "title": "Access to Information = Access to Opportunity",
+ "design": "later",
+ "author": "Oleksandra Chuvakova, Community Affairs Coordinator, Microsoft Ukraine",
+ "author_slug": "lpa-admin",
+ "date": "2013-11-21",
+ "html": "<p>Technology is becoming increasingly important in all public services, but especially libraries. In an age where economic, educational, health, and social opportunities depend more and more on access to the Internet, lack of access means lack of opportunity.</p>\n<p>Microsoft decided that the <a href=\"http://www.usaid.gov/results-data/success-stories/libraries-citizen-access-points-connecting-ukrainian-citizens-their\">USAID Bibliomist project</a> was a great opportunity to partner with USAID, the International Research and Exchanges Board, the Bill and Melinda Gates Foundation in <a href=\"http://www.usaid.gov/ukraine\">Ukraine</a>, and the Ukrainian Library Association to spur the evolution of Ukraine’s libraries into modern information resource  and community centers. Microsoft donated $9 million in software to Ukraine’s public libraries as part of its global initiative to endow communities with accessible and useful technology. Today Bibliomist can proudly state that it has helped revive 10 percent of Ukraine’s libraries and firmly planted the seeds to rejuvenate many more. Only through such a broad-based partnership could such an endeavor be realized.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>A librarian assists a visitor in how to do an online search. Photo credit: USAID</figcaption></figure>\n<p>Libraries are sources not only of books but also information, so their importance is not waning. Libraries can use technology in a variety of ways. For instance, by supporting public access computers, we help ensure that those who do not have computers available to them at home, work, or school can still benefit from this critical technology. Using technology, libraries can also provide benefits to the community as a whole. For instance, libraries are well positioned to develop community assessments, which are studies that help a community identify its needs and then determine how to go about meeting them.</p>\n<p>Today Ukraine’s public libraries are working diligently to close both the digital and the opportunity gap: from giving free classes on resume-building to providing free access to technology. They are striving to provide services and workshops that address essential community needs, from increasing electoral literacy to promoting healthy lifestyles. As libraries discover better ways to deliver information via new media platforms and improve operational efficiencies, they will have a greater impact on a broader population.</p>\n<p>In supporting Ukraine’s libraries, our expectation is that Microsoft technologies will be a resource that both municipalities and local community groups will be able to use in their efforts to bridge the digital divide and make their communities stronger.</p>\n<p>Although there is much still to do, we’re inspired by what we’ve seen while working with Ukrainians: people taking the lead in changing not only their lives but the lives of those around them, making a real impact in their local communities and in Ukraine in general.</p>\n<p><em>Read more:</em></p>\n<ul>\n<li>USAID Success Story: <a href=\"http://www.usaid.gov/results-data/success-stories/libraries-citizen-access-points-connecting-ukrainian-citizens-their\">Libraries as Citizen Access Points: Connecting Ukrainian Citizens to Their Policy Makers</a></li>\n</ul>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/11/IMG_1732-240x160.jpg",
+   "alt": "A librarian assists a visitor in how to do an online search. Photo credit: USAID",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/IMG_1732-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/IMG_1732-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/IMG_1732-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/IMG_1732-600x400.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "europe-and-eurasia",
+   "name": "Europe and Eurasia"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "bibliomist",
+   "name": "Bibliomist"
+  },
+  {
+   "slug": "digital-divide",
+   "name": "digital divide"
+  },
+  {
+   "slug": "europe-and-eurasia",
+   "name": "Europe and Eurasia"
+  },
+  {
+   "slug": "libraries",
+   "name": "libraries"
+  },
+  {
+   "slug": "microsoft",
+   "name": "Microsoft"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "ukraine",
+   "name": "Ukraine"
+  },
+  {
+   "slug": "ukrainian-library-association",
+   "name": "Ukrainian Library Association"
+  }
+ ],
+ "words": 439,
+ "key": "/2013/11/access-to-information-equals-access-to-opportunity",
+ "year": "2013",
+ "month": "11",
+ "slug": "access-to-information-equals-access-to-opportunity",
+ "original": "https://blog.usaid.gov/2013/11/access-to-information-equals-access-to-opportunity/",
+ "capture": "20220116225120",
+ "listed": true,
+ "first_good": "20140715135015",
+ "captures": 23,
+ "later_status": "404",
+ "later_ts": "20220527234026"
+}

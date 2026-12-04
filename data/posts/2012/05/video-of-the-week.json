@@ -1,0 +1,60 @@
+{
+ "title": "Video of the Week: Empowering Maasai Women in Tanzania",
+ "design": "later",
+ "author": "Megan Johnson",
+ "author_slug": "lpa-admin",
+ "date": "2012-05-25",
+ "html": "<video-here kind=\"youtube\" id=\"_AKNBZ8i_6A\"></video-here>\n<p>USAID is helping Maasai women in Tanzania gain literacy and numeracy skills so that they can obtain land rights, start businesses, and become involved in local government. By 2011, more than 2,000 women had completed the program. Their new communication skills allow them to conduct business activities more easily and empower them to assert their rights. For the first time in their lives, these women are earning incomes independently through small enterprises and farming. One graduate of the program says, “It has helped me to mobilize other women because the program saw potential in us.”</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "_AKNBZ8i_6A"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "literacy",
+   "name": "Literacy"
+  },
+  {
+   "slug": "tanzania",
+   "name": "Tanzania"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 95,
+ "key": "/2012/05/video-of-the-week",
+ "year": "2012",
+ "month": "05",
+ "slug": "video-of-the-week",
+ "original": "https://blog.usaid.gov/2012/05/video-of-the-week/",
+ "capture": "20230325053434",
+ "listed": true,
+ "first_good": "20120704110628",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20231128203238"
+}

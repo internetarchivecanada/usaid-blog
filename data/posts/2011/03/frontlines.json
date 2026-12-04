@@ -1,0 +1,93 @@
+{
+ "title": "USAID’s Frontlines – February/March 2011",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-03-08",
+ "html": "<p><img-here n=\"0\"></p>\n<p>Read the latest edition of USAID’s premier publication, <em><a href=\"http://www.usaid.gov/frontlines\">FrontLines</a></em> for these stories:</p>\n<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2011/03/cute-child-e1299600866358.jpg\"><img-here n=\"1\"></a><figcaption>In this photo, a runner-up in FrontLines’ February/March 2011 photo contest, a child peers around the corner in the waiting room of the HIV Comprehensive Care Clinic of Meru District Hospital in Kenya’s Eastern Province, with two pediatricians standing in the background. The clinic has a newly renovated pediatric ward, with private rooms for HIV testing and counseling for children, pregnant women and families. A support group meets in one of the rooms for children infected and affected by HIV. See the winning image from the photo contest and nine other runner-up images taken by FrontLines readers on the FrontLines web page. And get your cameras ready: the deadline for the next FrontLines photo contest is April 1. Get more details at here. Photo credit: Mia Collis, Elizabeth Glaser Pediatric AIDS Foundation</figcaption></figure>\n<ul>\n<li>A trio of <a href=\"http://www.usaid.gov/press/frontlines/fl_feb11/FL_feb11_HTintro.html\">back-to-back disasters</a> in 2010 challenges the resilience of Haiti’s people</li>\n<li>Dial it up: <a href=\"http://www.usaid.gov/press/frontlines/fl_feb11/FL_feb11_HTmobile.html\">Mobile money services are coming to Haiti</a> with high aims to help consumers spend and bank better</li>\n<li>Deputy Administrator Donald Steinberg says <a href=\"http://www.usaid.gov/press/frontlines/fl_feb11/FL_feb11_WDSteinberg.html\">there’s a special role for women in key development areas</a>, including President Barack Obama’s top initiatives</li>\n<li>By backing <a href=\"http://www.usaid.gov/press/frontlines/fl_feb11/FL_feb11_WLoan.html\">loans for entrepreneurs</a>, USAID is helping women in developing countries build successful businesses</li>\n<li>Take a virtual tour of USAID programs in Brazil, Sudan, Kenya and the Philippines by clicking through a gallery of fabulous photos that captured top honors in the latest <em><a href=\"http://www.usaid.gov/press/frontlines/fl_feb11/FEB_PHOTO_GALLERY.html\">FrontLines photo contest</a></em></li>\n</ul>\n<p>Get these stories and more in the new issue of <em><a href=\"http://www.usaid.gov/frontlines\">FrontLines</a></em>. And, if you would like to automatically receive a reminder about the latest <em>FrontLines</em>, you can subscribe <a href=\"http://www.usaid.gov/frontlines/subscribe\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-460x70.png",
+   "alt": "FrontLines",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-150x23.png"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-240x36.png"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-460x70.png"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD-600x92.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/FL_HD.png"
+    ]
+   ],
+   "align": "aligncenter"
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2011/03/cute-child-300x199.jpg",
+   "alt": "",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2011/03/cute-child-e1299600866358.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "uncategorized",
+   "name": "Uncategorized"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "development",
+   "name": "Development"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "frontlines",
+   "name": "Frontlines"
+  },
+  {
+   "slug": "mobile-money",
+   "name": "mobile money"
+  },
+  {
+   "slug": "photos",
+   "name": "Photos"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  }
+ ],
+ "words": 279,
+ "key": "/2011/03/frontlines",
+ "year": "2011",
+ "month": "03",
+ "slug": "frontlines",
+ "original": "https://blog.usaid.gov/2011/03/frontlines/",
+ "capture": "20230329132746",
+ "listed": true,
+ "first_good": "20110308184712",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20240523000141"
+}

@@ -1,0 +1,75 @@
+{
+ "title": "New Issue of Frontlines: Youth and Technology",
+ "design": "later",
+ "author": "Angela Rucker, USAID FrontLines",
+ "author_slug": "sgruber",
+ "date": "2012-09-19",
+ "html": "<p><a href=\"http://blog.usaid.gov/2012/01/frontlines-democracy-human-rights-and-governance/frontlines-header-2/\"><img-here n=\"0\"></a></p>\n<p>Read the latest edition of USAID’s <a href=\"http://transition.usaid.gov/press/frontlines/fl_sep12/FL_sep12.html\"><em>FrontLines</em></a> to learn more about how the Agency is engaging youth around the world and how it is embracing mobile technology. Some highlights:</p>\n<ul>\n<li>Looking to <a href=\"http://transition.usaid.gov/press/frontlines/fl_sep12/FL_sep12_YOUTHINNOVATOR_INTRO.html\">young minds</a> for new ideas to old development challenges is producing fresh solutions. Just ask the young woman who is helping save newborns in Malawi with a jerry-rigged aquarium pump.</li>\n</ul>\n<ul>\n<li>They’re opening small businesses, building environmental awareness and learning the ins and outs of politics from the village council to Parliament. Through <a href=\"http://transition.usaid.gov/press/frontlines/fl_sep12/FL_sep12_KENYABUNGES.html\">youth-led community groups</a>, more than 700,000 of Kenya’s young people are preparing to become their country’s next generation of savvy citizens and influential leaders.</li>\n</ul>\n<ul>\n<li>SaysChris Locke: “The last two or three billion people in the world to access the Internet will do it via mobile phone.” Locke is the managing director of GSMA Development Fund, the development arm of the world’s largest mobile industry association. Read what else he has to say about the <a href=\"http://transition.usaid.gov/press/frontlines/fl_sep12/FL_sep12_LOCKE.html\">evolution of mobile technology in the developing world</a>.</li>\n</ul>\n<ul>\n<li>Before <a href=\"http://transition.usaid.gov/press/frontlines/fl_sep12/FL_sep12_PHILIPPINES.html\">mobile banking</a> came to rural areas of the Philippines, customers might take as long as six hours to journey to a bank branch to conduct business. Now it takes minutes and only their fingers do the traveling.</li>\n</ul>\n<p>If you want an e-mail reminder in your inbox when the latest issue of <a href=\"http://transition.usaid.gov/press/frontlines/fl_sep12/FL_sep12.html\"><em>FrontLines</em></a> has been posted online, subscribe <a href=\"http://transition.usaid.gov/cgi-bin/listserv.cgi\">here</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header.png",
+   "alt": "frontlines banner graphic",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header-300x69.png"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header-550x126.png"
+    ],
+    [
+     650,
+     "https://blog.usaid.gov/wp-content/uploads/2012/01/Frontlines-header.png"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "mobile",
+   "name": "mobile"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "words": 227,
+ "key": "/2012/09/usaid-frontlines-septemberoctober-2012",
+ "year": "2012",
+ "month": "09",
+ "slug": "usaid-frontlines-septemberoctober-2012",
+ "original": "https://blog.usaid.gov/2012/09/usaid-frontlines-septemberoctober-2012/",
+ "capture": "20230323105628",
+ "listed": true,
+ "first_good": "20120930073607",
+ "captures": 37,
+ "later_status": "",
+ "later_ts": ""
+}

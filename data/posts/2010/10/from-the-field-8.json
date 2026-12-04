@@ -1,0 +1,75 @@
+{
+ "title": "From the Field",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-10-04",
+ "html": "<p>In <a href=\"http://www.usaid.gov/madagascar\">Madagascar</a>, as part of the <a href=\"http://www.fightingmalaria.gov/\">President’s Malaria Initiative (PMI)</a>, we will launch an indoor residual spraying campaign (IRS).  The campaign will cover 16 districts in Madagascar, including 6 in the central highlands, and 10 in the northwest and southwest. IRS involves the coordinated, timely spraying of the inside walls of houses with insecticides. Mosquitoes are killed when they land on these sprayed walls, reducing malaria transmission.</p>\n<p>In <a href=\"http://www.usaid.gov/senegal\">Senegal</a>, a report of a study on the Feminization of HIV/AIDS in Senegal will be released.  According to the 2008 United Nations General Assembly Special Session (UNGASS) report, approximately two women are HIV positive for every HIV-positive man. This feminization of the epidemic is a sharp shift from the beginning of the epidemic, when the numbers of HIV-positive men were higher. Women 25 to 29 years of age now have the highest prevalence of any age group at 1.5 percent, according to the 2005 Senegal Demographic and Health Survey (SDHS), with the next highest group, men 35 to 39 years of age, at 0.7 percent.</p>\n<p>In <a href=\"http://www.usaid.gov/zimbabwe\">Zimbabwe</a>, we will launch the Promoting Recovery in Zimbabwe (PRIZE) Consortium.  The PRIZE consortium is an initiative funded through the <a href=\"http://www.usaid.gov/who-we-are/organization/bureaus/bureau-democracy-conflict-and-humanitarian-assistance/office-food\">Food for Peace</a> program to address the acute relief and recovery needs of Zimbabweans arising from economic, political and environmental shocks that have plagued Zimbabwe.  It provides emergency food aid and seeks to improve long term food security through agricultural program and development of community skills.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "from-the-field",
+   "name": "From the Field"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "food-for-peace",
+   "name": "Food for Peace"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  },
+  {
+   "slug": "malaria",
+   "name": "Malaria"
+  },
+  {
+   "slug": "pmi",
+   "name": "PMI"
+  },
+  {
+   "slug": "presidents-malaria-initiative",
+   "name": "President's Malaria Initiative"
+  },
+  {
+   "slug": "senegal",
+   "name": "Senegal"
+  },
+  {
+   "slug": "zimbabwe",
+   "name": "Zimbabwe"
+  }
+ ],
+ "words": 244,
+ "key": "/2010/10/from-the-field-8",
+ "year": "2010",
+ "month": "10",
+ "slug": "from-the-field-8",
+ "original": "https://blog.usaid.gov/2010/10/from-the-field-8/",
+ "capture": "20230402055958",
+ "listed": true,
+ "first_good": "20101007203116",
+ "captures": 28,
+ "later_status": "200",
+ "later_ts": "20241211181652"
+}

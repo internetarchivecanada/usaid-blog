@@ -1,0 +1,64 @@
+{
+ "title": "A Postcard from Dhaka",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-05-27",
+ "html": "<p>USAID Administrator Rajiv Shah’s visit to Bangladesh.</p>\n<video-here kind=\"youtube\" id=\"6s8FbJOjaew\"></video-here>\n<p><a href=\"http://www.usaid.gov/who-we-are/organization/rajiv-shah\">USAID Administrator, Dr. Rajiv Shah</a>, visited Bangladesh May 25-26<sup>th</sup> to participate in the opening of the Bangladesh Food Security Investment Forum, hosted by the Government of Bangladesh and launched by Prime Minister Sheikh Hasina. During his visit, he met with bilateral and multilateral development partners from the UN, FAO and DFID, as well as with the Prime Minister to discuss development issues and mutual cooperation.  After addressing a press conference where he highlighted President Obama’s new <a href=\"http://www.feedthefuture.gov/\"><em>Feed the Future</em> </a>initiative, Dr. Shah met with USAID staff working in the region.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "6s8FbJOjaew"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "bangladesh",
+   "name": "Bangladesh"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  }
+ ],
+ "words": 99,
+ "key": "/2010/05/a-postcard-from-dhaka",
+ "year": "2010",
+ "month": "05",
+ "slug": "a-postcard-from-dhaka",
+ "original": "https://blog.usaid.gov/2010/05/a-postcard-from-dhaka/",
+ "capture": "20230330084858",
+ "listed": true,
+ "first_good": "20100904174640",
+ "captures": 26,
+ "later_status": "200",
+ "later_ts": "20231211033306"
+}

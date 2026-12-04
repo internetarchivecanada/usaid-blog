@@ -1,0 +1,152 @@
+{
+ "title": "Communities in Cote d’Ivoire Benefit from USAID’s Investments",
+ "design": "later",
+ "author": "Andrea Halverson, Deputy Health Officer, USAID Cote d'Ivoire",
+ "author_slug": "lpa-admin",
+ "date": "2013-09-30",
+ "html": "<p>USAID is helping communities in rural <a href=\"http://www.usaid.gov/cote-divoire\">Cote d’Ivoire</a> develop <a href=\"http://www.usaid.gov/cote-divoire/economic-growth\">economic resiliency</a>. Through our partners SAVE the Children and AVSI, we are supporting several types of economic strengthening activities, all of which increase the productive resources available for families. Through this work, we target the families and caregivers of children orphaned or made vulnerable by <a href=\"http://www.usaid.gov/cote-divoire/global-health\">HIV/AIDS</a>.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>As they gathered for their savings group meeting, group members met us with a traditional welcome. Photo credit: Andrea Halverson, USAID</figcaption></figure>\n<p>In the mountainous, western city of Man, near Cote d’Ivoire’s border with <a href=\"http://www.usaid.gov/liberia\">Liberia</a>, we met women gathering for their regular community savings group meeting. This region was one of the hardest hit during Cote d’Ivoire’s civil unrest. With <a href=\"http://www.usaid.gov/endextremepoverty\">poverty</a> rates increasing over the past decade, savings groups combat a common problem in developing countries: lack of access to credit. Through these self-selected groups, members (usually all-women) will share a small portion of their money at each bi-monthly meeting, and are eligible to take loans, with interest, from this shared pool. At the end of the group sharing cycle, the amount saved is paid out to the group members. The additional money is making a difference in their lives and the lives of their children. Almost every woman uses her savings for school fees and school uniforms for her children.</p>\n<figure class=\"alignleft\"><img-here n=\"1\"><figcaption>Children watch as the community members cook the Attiéké, the final step in its production. Photo credit: Andrea Halverson, USAID</figcaption></figure>\n<p>In addition to savings groups, we also visited a community who had received start-up capital to fund a small business activity, producing a local delicacy called attiéké. Similar to couscous, attiéké is a fermented Ivoiran side dish, highly sought after in the region. Through the donation of a mill and a creative cassava partnership, the women had what they needed to start their small business. They are now making and selling attiéké. With pride, women told us of their informal distribution channels that stretched all the way to <a href=\"http://www.usaid.gov/mali\">Mali</a>. These and other investments are helping shape the future of Cote d’Ivoire, and reducing the vulnerability of Ivorian children by using profits to ensure they can enroll in school.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog-240x189.jpg",
+   "alt": "As they gathered for their savings group meeting, group members met us with a traditional welcome. Andrea Halverson. Photo credit: Andrea Halverson, USAID",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog-150x118.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog-240x189.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog-460x362.jpg"
+    ],
+    [
+     563,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog2-240x161.jpg",
+   "alt": "Children watch as the community members cook the Attiéké, the final step in its production. Photo credit: Andrea Halverson, USAID",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog2-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog2-240x161.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog2-460x308.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog2-600x402.jpg"
+    ],
+    [
+     614,
+     "https://blog.usaid.gov/wp-content/uploads/2013/09/savings-blog2.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "attieke",
+   "name": "attiéké"
+  },
+  {
+   "slug": "avsi",
+   "name": "AVSI"
+  },
+  {
+   "slug": "cassava",
+   "name": "cassava"
+  },
+  {
+   "slug": "cote-divoire",
+   "name": "Cote d'Ivoire"
+  },
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "extreme-poverty",
+   "name": "Extreme Poverty"
+  },
+  {
+   "slug": "hivaids",
+   "name": "HIV/AIDS"
+  },
+  {
+   "slug": "liberia",
+   "name": "Liberia"
+  },
+  {
+   "slug": "poverty",
+   "name": "Poverty"
+  },
+  {
+   "slug": "resilience",
+   "name": "Resilience"
+  },
+  {
+   "slug": "save-the-children",
+   "name": "Save the Children"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "words": 357,
+ "key": "/2013/09/communities-in-cote-divoire-benefit-from-usaids-investments",
+ "year": "2013",
+ "month": "09",
+ "slug": "communities-in-cote-divoire-benefit-from-usaids-investments",
+ "original": "https://blog.usaid.gov/2013/09/communities-in-cote-divoire-benefit-from-usaids-investments/",
+ "capture": "20230324231745",
+ "listed": true,
+ "first_good": "20131112081544",
+ "captures": 35,
+ "later_status": "200",
+ "later_ts": "20241225101148"
+}

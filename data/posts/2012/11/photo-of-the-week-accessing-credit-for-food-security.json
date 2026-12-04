@@ -1,0 +1,74 @@
+{
+ "title": "Photo of the Week: Accessing Credit for Food Security",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-11-05",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/2012/11/photo-of-the-week-accessing-credit-for-food-security/dca-photo/\"><img-here n=\"0\"></a><figcaption>Despite the importance of the agriculture sector in Ethiopia, access to credit is limited. USAID uses its Development Credit Authority to share risk with local banks, thus opening financing for underserved but credit-worthy borrowers. Photo Credit: Morgana Wingard</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/11/DCA-Photo-460x307.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/DCA-Photo-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/DCA-Photo-240x160.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/DCA-Photo-460x307.jpg"
+    ],
+    [
+     500,
+     "https://blog.usaid.gov/wp-content/uploads/2012/11/DCA-Photo.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "from-the-field",
+   "name": "From the Field"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  }
+ ],
+ "words": 38,
+ "key": "/2012/11/photo-of-the-week-accessing-credit-for-food-security",
+ "year": "2012",
+ "month": "11",
+ "slug": "photo-of-the-week-accessing-credit-for-food-security",
+ "original": "https://blog.usaid.gov/2012/11/photo-of-the-week-accessing-credit-for-food-security/",
+ "capture": "20221129070948",
+ "listed": true,
+ "first_good": "20130302095606",
+ "captures": 22,
+ "later_status": "",
+ "later_ts": ""
+}

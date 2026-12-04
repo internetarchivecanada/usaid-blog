@@ -1,0 +1,59 @@
+{
+ "title": "All Hands on Open Data: Mapping the Famine",
+ "design": "later",
+ "author": "Kate Gage, USAID Public Affairs",
+ "author_slug": "sgruber",
+ "date": "2011-09-23",
+ "html": "<p>USAID is starting to take a new approach to the data we release – from the types of data we release to the public, to the ways we actually release it.</p>\n<p>On Monday we launched a <a href=\"http://action.usaid.gov/\">new campaign</a> to raise awareness about the crisis in the Horn of Africa and, with it, released a set of <a href=\"http://action.usaid.gov/crisis.php\">open-source maps</a>. Sharing this data in an interactive format allows visitors to our site to visualize the crisis in a whole new way and will in turn, we hope, help to create new ideas and solutions for fighting famine and drought.</p>\n<p>Today, we want to highlight some of the ways other organizations have used this data released by USAID.</p>\n<p>If you have seen maps of the drought and subsequent famine in the Horn of Africa, including those from our <a href=\"http://action.usaid.gov/\">FWD campaign</a>, they probably include color-coded areas that show the extent and severity of crisis. The areas hardest hit by the drought and famine are usually shown in a deep red color and concentrated in southern Somalia, in regions currently inaccessible to humanitarian assistance.  You also may have seen maps showing a decline in vegetation and rainfall levels over the past year.</p>\n<p>The files and data used to make many of these maps come from two USAID-funded programs called the Famine Early Warning Systems Network, or <a href=\"http://www.fews.net/\">FEWS NET</a>, and the <a href=\"http://www.fsnau.org/\">Food Security and Nutrition Analysis Unit</a>, or FSNAU.  These two early warning systems use various data sources to provide timely and rigorous early warnings to the humanitarian community on emerging and evolving food security issues.</p>\n<p>We are pleased to see that many organizations have used this data over the last several months to spread the word about the drought and the millions of people affected.</p>\n<p>Yesterday the <a href=\"http://www.one.org/\">ONE Campaign</a> launched a beautiful <a href=\"http://one.org/us/actnow/horn.html/\">set of visualizations</a> using FEWS NET and FSNAU data and, specifically, layers that that were developed and made open source for USAID’s FWD campaign. Working with <a href=\"http://www.developmentseed.org/\">Development Seed</a>, the ONE Campaign added great features like a time slider to show the progression of the crisis and a tracker for donor country financial aid commitments.</p>\n<p><a href=\"http://www.interaction.org/\">InterAction</a>, the largest alliance of U.S.-based international non-governmental organizations, recently launched <a href=\"http://ngoaidmap.org/\">NGO AID Map</a> to track member projects responding to the famine. Their tag line is “Who is Doing What, Where.” On Tuesday, they took the FEWS NET <a href=\"http://tiles.mapbox.com/usaid-horn/map/map_1316100684907\">food insecurity</a> data and overlaid members’ response efforts, allowing the viewer to see how the response and the crisis are aligned. The map is a powerful resource for educated donors.</p>\n<p>A few weeks ago the <a href=\"http://www.wfp.org/\">United Nations World Food Programme</a> created a similar map on a page they call  <a href=\"http://horn.wfp.org/\"><em>Battling Hunger in the Horn of Africa</em></a>. Showing WFP programming over the drought and famine information, they add some key facts and figures to highlight the suffering and severity of the situation.</p>\n\n<p>WFP also did a great job of making their map embeddable, which you can do by visiting <a href=\"http://horn.wfp.org/\">their site</a>.</p>\n<p>Others have found additional ways of presenting FEWS NET data and creating maps and visualizations to help the public better understand the crisis. We were excited to see that <a href=\"http://www.esri.com/\">ESRI</a>, a geographic information systems software company, has launched <a href=\"http://mapstories.esri.com\">MapStories</a>, a series of maps designed to tell geographic stories about current events. They have recently released a set of maps to <a href=\"http://mapstories.esri.com/hornofafrica/\">tell the story of the famine</a>, and their use of FEWS NET drought and vegetation data is combined with stunning satellite imagery of refugee camps in Ethiopia. The <a href=\"http://www.guardiannews.com/\">Guardian’</a>s excellent <a href=\"http://www.guardian.co.uk/global-development/interactive/2011/sep/06/famine-somalia-dadaab-refugee-interactive?CMP=twt_gu\">visualization work</a> takes us into the refugee experience in the Dadaab camps in Kenya.</p>\n<p>The data isn’t only useful in telling a story; it also saves lives. Because of the warnings from FEWS NET and FSNAU in the summer of 2010, USAID and the international community were alerted that the drought would be severe, and we were able to pre-position critical food and supplies in the region.</p>\n<p>To learn more about the work that USAID is doing to open up famine-related data for visualizations, read our <a href=\"http://blog.usaid.gov/2011/09/mapping-the-famine-with-open-data-and-open-source-tools/\">recent blog post</a> or visit <a href=\"http://www.usaid.gov/data\">www.usaid.gov/data</a></p>\n<p>For more information about famine data, visit <a href=\"http://www.fews.net/\">www.fews.net</a> and <a href=\"http://www.fsnau.org\">www.fsnau.org</a>. Also, read our <a href=\"http://www.usaid.gov/press/frontlines/fl_mar09/p2_fews.html\">FrontLines article</a>.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "fwd",
+   "name": "FWD"
+  },
+  {
+   "slug": "gis",
+   "name": "GIS"
+  },
+  {
+   "slug": "horn-of-africa",
+   "name": "Horn of Africa"
+  },
+  {
+   "slug": "mapping",
+   "name": "Mapping"
+  },
+  {
+   "slug": "maps",
+   "name": "maps"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  }
+ ],
+ "words": 700,
+ "key": "/2011/09/all-hands-on-open-data-mapping-the-famine",
+ "year": "2011",
+ "month": "09",
+ "slug": "all-hands-on-open-data-mapping-the-famine",
+ "original": "https://blog.usaid.gov/2011/09/all-hands-on-open-data-mapping-the-famine/",
+ "capture": "20230602214117",
+ "listed": true,
+ "first_good": "20111002103023",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240610105145"
+}

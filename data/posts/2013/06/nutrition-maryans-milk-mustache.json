@@ -1,0 +1,114 @@
+{
+ "title": "Maryan’s Milk Mustache",
+ "design": "later",
+ "author": "Camilla Klein and Rehema Bashir, Save the Children",
+ "author_slug": "lpa-admin",
+ "date": "2013-06-07",
+ "html": "<p><em>During the first week of June, IMPACT will be highlighting <em>the key role of nutrition in <a href=\"http://www.usaid.gov/what-we-do/global-health\">Global Health</a>. </em></em></p>\n<p>Three-year-old Maryan is wearing a pretty blue headscarf and a milk mustache.</p>\n<p>She is drinking one of the 30 cups of milk that Save the Children provides monthly to each of the nearly 11,000 women and children enrolled in its milk voucher program.</p>\n<p>Successive droughts in the country have taken their toll on Wajir, in the northeast region of <a href=\"http://www.usaid.gov/kenya\">Kenya</a>. As water sources dried up and crops failed, the livestock that the people have always depended on for their livelihoods perished. Milk became increasingly rare and children began to show signs of hunger.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Three-year-old Maryan drinks milk. Her mother Habiba (left) enrolled her in Save the Children’s milk voucher program when she showed signs of malnutrition. Photo credit: Susan Warner. February 2013</figcaption></figure>\n<p>A survey taken in October 2012, found one in four children to be malnourished. To address this, Save the Children launched a <a href=\"http://www.usaid.gov/what-we-do/global-health/nutrition\">nutrition</a> project funded by USAID, which gives the local dairy industry a boost by issuing milk vouchers to those who need it the most. The vouchers, coupled with nutritional supplements, are distributed to malnourished pregnant women, breastfeeding mothers and children under the age of five. The vouchers can be traded for milk at the market, which traders and pastoralists can redeem for money. The cash infusion is slowly rehabilitating the pastoral economy as investments in livestock, fodder and veterinary services increase.</p>\n<p>Today Maryan’s milk mustache is framed by cheeks that are round and full, but this wasn’t always so. When she first enrolled in the program a few months ago she was weaker and thinner than her peers. Her upper arm circumference, one of the measures used to determine nutritional status, had shown her to be moderately undernourished. After three months in the program her weight increased by 10%, an astonishing gain, when one factors in an illness that set her back slightly in February.</p>\n<p>“The program has helped my child. She is more playful and happier and even though she is not fat, she is quite strong.” says Habiba Osman, Maryan’s mother.</p>\n<p>Though Maryan remains somewhat slender, “she has shown great progress in terms of her weight gain,” says Saadia Ibrahim Musa, the community health worker who first treated Maryan at the local health clinic, where Habiba brought her for a screening in October last year.</p>\n<p>Habiba and Maryan see Saadia regularly now, since they walk to the health clinic, where the supplements and vouchers are distributed, twice weekly. There, Habiba also attends nutrition classes with other Wajir mothers. “We discuss the dangers of malnutrition to a child’s development, the importance of feeding a child a balanced diet, and the importance of handling food in a hygienic manner,” says Saadia.</p>\n<p>“Saadia has taught me a lot of things,” says Habina, “I now know to take Maryan to the hospital as soon as I notice something is wrong and how important it is not to share Maryan’s [nutritional] supplements with anyone else in the household as this makes her recovery more difficult.</p>\n<p>The changes are visible throughout the community. “The children are happier and more playful now. The mothers are happy as their children now get the milk they couldn’t afford before the project. The traders involved in the project have increased their incomes and their lives are better. Everyone is happy,” says Habiba. “And Maryan loves the milk!”</p>\n<p>Learn more about USAID’s efforts to <a href=\"http://www.usaid.gov/what-we-do/global-health/nutrition\">improve nutrition</a>.</p>\n<p><em>Follow USAID (<a href=\"https://twitter.com/USAID\">@USAID</a>) on Twitter and use #GHMatters to join in the conversation about global health issues including nutrition.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/06/maryan-240x160.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/maryan-150x100.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/maryan-240x160.jpg"
+    ],
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2013/06/maryan.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "global-health-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "child-health",
+   "name": "Child health"
+  },
+  {
+   "slug": "food-vouchers",
+   "name": "Food vouchers"
+  },
+  {
+   "slug": "gh-matters",
+   "name": "GH Matters"
+  },
+  {
+   "slug": "global-health",
+   "name": "Global Health"
+  },
+  {
+   "slug": "global-nutrition",
+   "name": "global nutrition"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "malnutrition",
+   "name": "malnutrition"
+  },
+  {
+   "slug": "milk",
+   "name": "Milk"
+  },
+  {
+   "slug": "milk-voucher",
+   "name": "milk voucher"
+  },
+  {
+   "slug": "nutrition",
+   "name": "Nutrition"
+  },
+  {
+   "slug": "save-the-children",
+   "name": "Save the Children"
+  }
+ ],
+ "words": 603,
+ "key": "/2013/06/nutrition-maryans-milk-mustache",
+ "year": "2013",
+ "month": "06",
+ "slug": "nutrition-maryans-milk-mustache",
+ "original": "https://blog.usaid.gov/2013/06/nutrition-maryans-milk-mustache/",
+ "capture": "20230530073154",
+ "listed": true,
+ "first_good": "20130625164043",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20231210002801"
+}

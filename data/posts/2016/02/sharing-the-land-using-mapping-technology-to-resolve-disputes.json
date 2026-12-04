@@ -1,0 +1,85 @@
+{
+ "title": "Sharing the Land: Using Mapping Technology to Resolve Disputes",
+ "design": "later",
+ "author": "Archip Lobo",
+ "author_slug": "rhohmann",
+ "date": "2016-02-09",
+ "html": "<p>In my country, the Democratic Republic of the Congo, land is the lifeblood of the population: It nourishes people, allowing them to prosper and grow. However, ineffective management of this land has also led to conflict and violence.</p>\n<p>Today’s technologies offer an opportunity for citizens to be better tenants of the land.</p>\n<p>As the project manager for the <a href=\"http://condevcenter.org/sharing-the-land-using-gis-to-diminish-local-land-disputes-in-eastern-congo/\">Sharing the Land</a> initiative, I work with a team to help local communities improve the way they manage land ownership and address disputes. GPS data gathered from satellites is one tool that we’ve introduced to solve land-based conflicts. We also use household surveys to gather information on conflict, a family’s assets or demographics.</p>\n<p>Once the team has plotted this information on interactive maps using Geographic Information Systems (GIS), anyone with internet access can visualize and better understand land ownership in the city of Beni in North Kivu province. Our goal is to have these interactive maps up and running from both a public website and the<a href=\"http://www.ucbc.org/\"> Christian Bilingual University of Congo</a> library.</p>\n<figure class=\"aligncenter\"><img-here n=\"0\"><figcaption>The city of Beni in North Kivu, Democratic Republic of the Congo. / Christina Mukongoma</figcaption></figure>\n<h4>The Makings of Conflict</h4>\n<p>Land conflict has a long history in eastern Congo. In the late 19th century, King Leopold of Belgium’s tyrannous rule disregarded the authority of existing leaders and claimed vacant land for his own use, laying the foundation for the development of two overlapping systems of land management. Even after his reign, tension remained between land controlled by customary authorities and land controlled by the state, which only grew worse in the early 1970s when new land laws were introduced.</p>\n<p>To this day, this issue has never been fully resolved. Weak laws and poor land management continue to hinder economic development and urban planning in my city, Beni.</p>\n<p>Growing up in Ituri in the Orientale province of northeast Congo, my family and I experienced inexplicable torture. The summary execution of civilians, the abuse of human rights, and the destruction of property by armed groups divided my city.</p>\n<p>Knowing this violence in my community was preventable inspired me to take action. As a student at the Christian Bilingual University of Congo, I found others who were seeking community-based solutions to conflict.</p>\n<figure class=\"aligncenter\"><img-here n=\"1\"><figcaption>Sharing the Land Project Manager Archip Lobo (far right) with team member Ali (center) in Beni, Democratic Republic of the Congo. / Christina Mukongoma</figcaption></figure>\n<h4>The Start of Something Good</h4>\n<p>In 2014, several protests over existing land management practices in Beni prompted my university’s Integrated Research Institute to learn more about land conflict in the city. Together, we began to plan.</p>\n<p>First, we came up with the idea of using GIS software to map land parcels, creating layers to track the differences in state ownership and historical ownership. The immediate benefit of this would be twofold: It would help clarify the land purchasing process, while also giving the land authority a better platform for managing land ownership data.</p>\n<p>Before we could put our plan into action, the Sharing the Land project needed support. Our team won a Transformative Solutions Grant from the <a href=\"http://condevcenter.org/\">Center on Conflict and Development</a> (ConDev) at Texas A&amp;M University last year, financing the first phase of our land mapping initiative.</p>\n<p>ConDev is part of the <a href=\"https://www.usaid.gov/hesn\">U.S. Global Development Lab’s Higher Education Solutions Network</a>, which unites seven universities applying science, technology and innovation to address development needs.</p>\n<p>Our partnership with ConDev has helped us collect information from both high-tech sources and community members. We first tried using an unmanned aerial vehicle to capture high-resolution aerial imagery, but later switched to a method using GIS and GPS technology, community organizing, and networking to create a base map of Beni.</p>\n<p>We also gathered land ownership information from the records of the customary chiefs and state technical services, as well as through household surveys we conducted with landowners and tenants in the Masiani neighborhood.</p>\n<p>Using QGIS and ArcGIS software, we’re not only mapping roads, streams and buildings but also conducting advanced data analysis that incorporates demographic and household information from the surrounding area.</p>\n<figure class=\"alignright\"><img-here n=\"2\"><figcaption>A Sharing the Land team member uses a GPS device to collect data points for mapping Beni’s Masiani neighborhood. / Christina Mukongoma</figcaption></figure>\n<p>To successfully change land management, we are sharing our data with policy makers, mediators, and the public to help resolve arguments over land and prevent future conflicts.</p>\n<p>A series of workshops and radio programs that we hosted last spring brought together community leaders, government-associated technical professionals, civil society organization representatives, lawyers and young people. We formed focus groups to better understand the causes and consequences of land conflict.</p>\n<p>Support from ConDev and USAID set us on the path to achieving our ultimate goal:  formalizing our database and becoming the go-to resource for land information in eastern Congo.</p>\n<p>To date we have mapped a total of 531 land parcels and documented 29 cases of conflict in our database, but our work is not yet finished.</p>\n<p>In early 2016, we plan to partner with <a href=\"http://unhabitat.org/\">UN-Habitat</a> to provide land administration training to government officials in North Kivu, South Kivu and Orientale provinces in an effort to strengthen urban planning.</p>\n<p>I hope that these future leaders of the DRC will <em>not</em> become bad managers of the state, or agents of further violence and crime in our communities, but rather agents of change.</p>\n<figure class=\"aligncenter\"><img-here n=\"3\"><figcaption>Sharing the Land Project Manager Archip Lobo (second from left) poses with other Integrated Research Institute members. / Christina Mukongoma</figcaption></figure>\n<h3>ABOUT THE AUTHOR</h3>\nArchip Lobo is the project manager for Sharing the Land. He graduated from the Christian Bilingual University of Congo in 2014, where he worked on research to better understand problems in the community and propose solutions.\n\n<h3>RELATED LINKS:</h3>\n<ul>\n<li>Learn more about <a href=\"http://iriucbc.org/current-projects/sharing-the-land/\">Sharing the Land</a>’s activities</li>\n<li>Watch a video about <a href=\"http://condevcenter.org/sharing-the-land-using-gis-to-diminish-local-land-disputes-in-eastern-congo/\">Sharing the Land</a></li>\n<li>Learn about <a href=\"http://condevcenter.org/sharing-the-land/\">ConDev’s work</a> with Sharing the Land</li>\n<li>Read about the <a href=\"https://www.usaid.gov/hesn\">U.S. Global Development Lab’s Higher Education Solutions Network</a></li>\n<li>Follow <a href=\"https://twitter.com/condevcenter\">@ConDevCenter</a></li>\n<li>Follow <a href=\"https://twitter.com/usaidafrica\">@USAIDAfrica</a>; on <a href=\"https://www.facebook.com/USAID\">Facebook</a>, <a href=\"https://www.flickr.com/photos/usaidafrica\">Flickr</a> and <a href=\"https://www.youtube.com/user/USAIDAfrica\">YouTube</a></li>\n</ul>",
+ "images": [
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/02/IMG_1054-e1455029495676.jpg",
+   "alt": "The city of Beni in North Kivu, Democratic Republic of the Congo. / Christina Mukongoma",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/02/IMG_2604-nice-e1455029621787.jpg",
+   "alt": "Sharing the Land Project Manager Archip Lobo (far right) with team member Ali (center) in Beni, Democratic Republic of the Congo. / Christina Mukongoma",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/02/STL-GPS-e1455029795571.png",
+   "alt": "A Sharing the Land team member uses a GPS device to collect data points for mapping Beni’s Masiani neighborhood. / Christina Mukongoma",
+   "srcset": []
+  },
+  {
+   "src": "https://blog.usaid.gov/wp-content/uploads/2016/02/STL-Team-1.png",
+   "alt": "Sharing the Land Project Manager Archip Lobo (second from left) poses with other Integrated Research Institute members. / Christina Mukongoma",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2016/02/STL-Team-1-300x189.png"
+    ],
+    [
+     571,
+     "https://blog.usaid.gov/wp-content/uploads/2016/02/STL-Team-1.png"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "drc",
+   "name": "DRC"
+  },
+  {
+   "slug": "gis",
+   "name": "GIS"
+  },
+  {
+   "slug": "mapping",
+   "name": "Mapping"
+  },
+  {
+   "slug": "sharing-the-land",
+   "name": "Sharing the Land"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "words": 986,
+ "key": "/2016/02/sharing-the-land-using-mapping-technology-to-resolve-disputes",
+ "year": "2016",
+ "month": "02",
+ "slug": "sharing-the-land-using-mapping-technology-to-resolve-disputes",
+ "original": "https://blog.usaid.gov/2016/02/sharing-the-land-using-mapping-technology-to-resolve-disputes/",
+ "capture": "20230619134534",
+ "listed": true,
+ "first_good": "20160404194721",
+ "captures": 42,
+ "later_status": "200",
+ "later_ts": "20240716185541"
+}

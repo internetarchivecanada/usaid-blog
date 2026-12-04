@@ -1,0 +1,93 @@
+{
+ "title": "Coding for Hunger: Not Development as Usual",
+ "design": "later",
+ "author": "Dr. Maura O'Neill, Chief Innovation Officer and Senior Counselor to the Administrator",
+ "author_slug": "sgruber",
+ "date": "2012-12-10",
+ "html": "<figure class=\"alignright\"><a href=\"http://blog.usaid.gov/2012/12/coding-for-hunger-not-development-as-usual/maura-2/\"><img-here n=\"0\"></a><figcaption>Dr. Maura O'Neill is the chief innovation officer and senior counselor to the administrator at USAID. Photo Credit: USAID</figcaption></figure>\n<p><em><strong>This post originally appeared on <a href=\"http://globalfoodforthought.typepad.com/global-food-for-thought/2012/12/commentary-series-coding-for-hunger-not-development-as-usual.html\">Global Food for Thought</a>.</strong></em></p>\n\n<p>Barbara’s mother was desperate – there was nothing in the house to feed her children or herself.  All that remained was a bag of seed that she’d been planning to sow on her small plot of land.  Could the seeds be eaten as food?  She could no longer look at her children whose bodies were aching from hunger.</p>\n<p>There was one huge risk: the seeds contained potentially lethal pesticides intended to encourage higher yields. As countless mothers have done, she tested the seeds on herself.  Barbara and her siblings watched fearfully as their mother ate a handful.  Would she die, become ill, or just be fine?</p>\n<p>Even if eating the seeds led to survival, there would be no crops to harvest in six months.  Would they starve later?  Years after this harrowing experience, Barbara palpably captured this moment in her book, <em><a href=\"http://www.amazon.com/Change-Me-into-Zeuss-Daughter/dp/B000C4T082\">Change Me into Zeus’s Daughter</a></em>.</p>\n<p>In Alabama that night, nobody got sick.  But we must do better by our neighbors in the U.S. and globally.</p>\n<p>One billion people suffer from chronic hunger and face terrible choices daily.  A billion is a hard word to grasp, but imagine if every man, woman, and child in the largest cities in the U.S. – including Chicago, New York, Los Angeles, Houston, Seattle, Atlanta – would never get enough to eat or had a chance to thrive.</p>\n<p>Technology and business have recently brought dramatic global improvements in areas like health, agricultural productivity.  Through social media, we can harness crowd-sourced wisdom and rapid diffusion networks to imagine a day in our lifetime where families everywhere can take pride in the accomplishments of their healthy children.</p>\n<p>What are we seeing in this tech cauldron that’s knocking our socks off?  Kat Townsend, a Special Assistant for Engagement at USAID, worked with The Chicago Council to choose six examples using big data, videos, and randomized control trials to reduce hunger.  USAID showcased these examples at a Council event on <a href=\"http://www.thechicagocouncil.org/files/Global_Agriculture/Initiative_Events/FY_12/Sessions/Food_Security.aspx\">food security at the G8</a> to demonstrate how low-cost technologies can accelerate and scale food security.</p>\n<p>I’m especially excited about <a href=\"http://www.digitalgreen.org/\">Digital Green</a>, founded by young Indian entrepreneur Rikin Gandhi.  Digital Green enables local farmers make short videos giving specific advice on many topics, with viewers rating videos just as we push ‘Like’ on Facebook. Farmers now watch nearly 2,500 relevant videos- which average 11,000 viewers per video- on their cellphones. Talk about a social diffusion network!</p>\n<p>In September, USAID together with Nathaniel Manning – a White House Presidential Innovation Fellow from technology superstar <a href=\"http://www.ushahidi.com/\">Ushahidi</a> – ran a weekend Hackathon for Hunger. Global teams of brilliant data geeks pounded out code on big data sets to solve hunger challenges.  <a href=\"http://www.palantir.com/\">Palantir</a> used data compiled by the <a href=\"http://www.grameenfoundation.org/\">Grameen Foundation</a> on crop blights, soil, and farmer feedback to generate a real-time heat map that helps farmers identify where crop infestations are happening.  Farmers also receive warning messages about looming crop diseases and where they may strike, giving farmers the chance to harvest early. PinApple’s website helps farmers can input their location for suggestions on the best crops to plant based on elevation, soil PH and annual rainfall.</p>\n<p>We can’t solve food security by the mere push of a button from a programmer in Maputo or a policymaker in Bangladesh. What technology can do is bring information and tools to farmers, processors, and consumers in remote corners of the world. Data point by data point, we’re reaching those who need it most…one video and SMS at a time.</p>\n<p>Tell us what other technologies or social media techniques you’re seeing that could defeat hunger. Disagree if you have your reasons.  We all have much to learn from one another.</p>\n\n<p>Leave your thoughts here or continue the conversation on Twitter. Join me @<a href=\"https://twitter.com/MauraAtUSAID\">MauraAtUSAID </a>and follow Bertini and Glickman @<a href=\"http://twitter.com/globalagdev\">GlobalAgDev</a>; USAID @<a href=\"http://twitter.com/usaid\">usaid</a>; USAID’s Feed the Future Initiative @<a href=\"http://twitter.com/FeedtheFuture\">FeedtheFuture</a>; Ushahidi @<a href=\"https://twitter.com/Ushahidi\">Ushahidi</a>; Project Open Data @<a href=\"https://twitter.com/ProjectOpenData\">ProjectOpenData</a>; Palantir Technologies @<a href=\"https://twitter.com/palantirtech\">palantirTech</a>; PinApple @<a href=\"https://twitter.com/PinApple\">PinApple</a>, Kat Townsend @<a href=\"https://twitter.com/DiploKat\">DiploKat</a>; and Nat Manning @<a href=\"https://twitter.com/natpmanning\">NatPManning</a>.</p>\n<p><em>Maura O’Neill is the chief innovation officer and senior counselor to the administrator at USAID. In the public, private and academic sectors, she has created entrepreneurial and public policy solutions for some of the toughest problems in the fields of energy, education, infrastructure financing and business development. She earned her PhD at the University of Washington, where her research focused on narrowmindedness and the errors it leads to in science, medicine, business and political decision making.</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/12/Maura.jpg",
+   "alt": "",
+   "srcset": []
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "barbara-robinette-moss",
+   "name": "Barbara Robinette Moss"
+  },
+  {
+   "slug": "counselor-maura-oneill",
+   "name": "Counselor Maura O'Neill"
+  },
+  {
+   "slug": "digital-green",
+   "name": "Digital Green"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "g8",
+   "name": "G8"
+  },
+  {
+   "slug": "global-hunger",
+   "name": "global hunger"
+  },
+  {
+   "slug": "grameen-foundation",
+   "name": "Grameen Foundation"
+  },
+  {
+   "slug": "hunger",
+   "name": "Hunger"
+  },
+  {
+   "slug": "palantir",
+   "name": "Palantir"
+  },
+  {
+   "slug": "pinapple",
+   "name": "PinApple"
+  },
+  {
+   "slug": "the-chicago-council",
+   "name": "The Chicago Council"
+  },
+  {
+   "slug": "ushahidi",
+   "name": "Ushahidi"
+  }
+ ],
+ "words": 776,
+ "key": "/2012/12/coding-for-hunger-not-development-as-usual",
+ "year": "2012",
+ "month": "12",
+ "slug": "coding-for-hunger-not-development-as-usual",
+ "original": "https://blog.usaid.gov/2012/12/coding-for-hunger-not-development-as-usual/",
+ "capture": "20230321070608",
+ "listed": true,
+ "first_good": "20121221171449",
+ "captures": 33,
+ "later_status": "200",
+ "later_ts": "20240610064651"
+}

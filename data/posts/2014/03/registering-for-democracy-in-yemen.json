@@ -1,0 +1,78 @@
+{
+ "title": "Registering for Democracy in Yemen",
+ "design": "later",
+ "author": "Elisabeth Kvitashvili, Deputy Assistant Administrator, Bureau for Middle East",
+ "author_slug": "sgruber",
+ "date": "2014-03-20",
+ "html": "<p>Yemen is poised to launch a high-tech Biometric Voter Registry (BVR) system representing a significant step forward in the development of a credible voter registry in that country. During my recent visit to <a href=\"http://www.usaid.gov/yemen\">Yemen</a>, I met with the chairman of Yemen’s Supreme Commission of Elections and the Referendums (SCER) Judge Mohammed Hussein Al-Hakimi to learn first-hand about the opportunities and challenges that exist for Yemen’s upcoming electoral processes.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>During her recent visit, USAID Deputy Assistant Administrator Elisabeth Kvitashvili practices registering with Yemen’s new biometric voter registration system.<br><em>Photo credit: USAID</em></figcaption></figure>For a country with previous voter registries acknowledged to contain duplicate and under-age voters, as well as “ghost” voters, the use of the new registry will generate a list of voters that is far more rigorous and less susceptible to fraud. Past voter registries were compiled manually and took upwards of two years to complete.\n<p>Funded by international donors, including USAID, the registry is a public sector IT project with software procured in Yemen and ranks among the most sophisticated in the world.  I was eager to try it out and so I was fingerprinted–both hands–on a screen that “captured” my fingerprints and then photographed with special eye recognition technology.</p>\n<p>The new biometric registration process will generate a far more accurate voters list. It will also provide the government, in particular the Civil Status and Registration Authority, with the basis to complete their civil register and assist in the issuance of a national identity card.  To our knowledge, this is the first biometric voter registration project undertaken in the Middle East and North Africa region and is on par with recent, high-quality projects, such as one developed in Kenya last year.</p>\n<p>The registry is housed with the SCER which is charged with carrying out the registry in advance of national elections scheduled in the next year. The elections will follow a constitutional drafting process and referendum, both of which will receive major technical support from USAID.</p>\n<p>As an essential foundation for a modern civil Yemeni state, the country’s upcoming constitutional referendum is an important process of giving citizens an opportunity to register their opinion on the outcomes of the recently completed National Dialogue Conference.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2014/03/Yemen-EK-Biometric-Voter-Registration-March-2014-240x180.jpg",
+   "alt": "During her recent visit, USAID DAA Elisabeth Kvitashvili practices registering with Yemen's new biometric voter registration system.   Photo credit: USAID",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/Yemen-EK-Biometric-Voter-Registration-March-2014-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/Yemen-EK-Biometric-Voter-Registration-March-2014-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/Yemen-EK-Biometric-Voter-Registration-March-2014-240x180.jpg"
+    ],
+    [
+     320,
+     "https://blog.usaid.gov/wp-content/uploads/2014/03/Yemen-EK-Biometric-Voter-Registration-March-2014.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "democracy-and-governance",
+   "name": "Democracy and Governance"
+  },
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "biometrics",
+   "name": "biometrics"
+  },
+  {
+   "slug": "constitutional-referendum",
+   "name": "Constitutional referendum"
+  },
+  {
+   "slug": "elections",
+   "name": "Elections"
+  },
+  {
+   "slug": "yemen",
+   "name": "Yemen"
+  }
+ ],
+ "words": 365,
+ "key": "/2014/03/registering-for-democracy-in-yemen",
+ "year": "2014",
+ "month": "03",
+ "slug": "registering-for-democracy-in-yemen",
+ "original": "https://blog.usaid.gov/2014/03/registering-for-democracy-in-yemen/",
+ "capture": "20221205053532",
+ "listed": true,
+ "first_good": "20140330065820",
+ "captures": 25,
+ "later_status": "200",
+ "later_ts": "20241204194118"
+}

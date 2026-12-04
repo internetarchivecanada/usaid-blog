@@ -1,0 +1,32 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Blog",
+ "author_slug": "sgruber",
+ "date": "2010-10-20",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/10/Women-preparing-vegetables-at-San-Judas-packing-plant-in-Guatemala.Veggies-sold-to-WalMart-food-stores.ESmith.PrensaLibre.2008.png\"><img-here n=\"0\"></a><figcaption>Women preparing vegetables at San Judas packing plant to sell to grocery stores in Guatemala. The San Judas company is participating in a USAID Global Development Alliance program with partners Wal-Mart, Mercy Corps, and Fundación AGIL.  Photo Credit: Eduardo Smith/ PrensaLibre 2008</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/10/Women-preparing-vegetables-at-San-Judas-packing-plant-in-Guatemala.Veggies-sold-to-WalMart-food-stores.ESmith.PrensaLibre.2008-300x224.png",
+   "alt": "",
+   "srcset": [],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/10/Women-preparing-vegetables-at-San-Judas-packing-plant-in-Guatemala.Veggies-sold-to-WalMart-food-stores.ESmith.PrensaLibre.2008.png"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [],
+ "tags": [],
+ "words": 42,
+ "key": "/2010/10/picture-of-the-week-3",
+ "year": "2010",
+ "month": "10",
+ "slug": "picture-of-the-week-3",
+ "original": "http://blog.usaid.gov/2010/10/picture-of-the-week-3/",
+ "capture": "20130613105851",
+ "listed": false,
+ "first_good": "20101220111514",
+ "captures": 4,
+ "later_status": "",
+ "later_ts": ""
+}

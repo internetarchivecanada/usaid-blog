@@ -1,0 +1,80 @@
+{
+ "title": "Video of the Week: Youth Initiatives in West Bank/Gaza",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-08-13",
+ "html": "<video-here kind=\"youtube\" id=\"70LGeYVjF3o\"></video-here>\n<p>Yesterday was <a href=\"http://www.usaid.gov/youthimpact\">International Youth Day</a> and this year focused on Youth Migration: Moving Development Forward. Created in 2000, the day brings attention to the challenges facing young people as well as their contributions to their communities, nations and the world. USAID is celebrating International Youth Day by reflecting on the linkages between youth migration and development, exploring the positive aspects of youth migration, and accounting for the risks and challenges young people frequently face when they migrate.</p>\n<p>This week’s “Video of the Week” was produced by youth as part of the Ruwwad Youth Empowerment Project about USAID’s youth programming in the <a href=\"http://www.usaid.gov/west-bank-and-gaza\">West Bank and Gaza</a>. Ruwwad is implemented by the Education Development Center, Inc. (EDC) and funded by USAID.</p>\n<p><em>Learn more about <a href=\"http://www.usaid.gov/youthimpact\">youth programming</a> at USAID. Join the conversation on Twitter using #IYD2013. </em></p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "70LGeYVjF3o"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "gaza",
+   "name": "Gaza"
+  },
+  {
+   "slug": "international-youth-day",
+   "name": "International Youth Day"
+  },
+  {
+   "slug": "iyd2013",
+   "name": "IYD2013"
+  },
+  {
+   "slug": "middle-east",
+   "name": "Middle East"
+  },
+  {
+   "slug": "migration",
+   "name": "Migration"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  },
+  {
+   "slug": "west-bank-gaza",
+   "name": "West Bank and Gaza"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  },
+  {
+   "slug": "youth-empowerment",
+   "name": "youth empowerment"
+  }
+ ],
+ "words": 134,
+ "key": "/2013/08/video-of-the-week-youth-in-west-bankgaza",
+ "year": "2013",
+ "month": "08",
+ "slug": "video-of-the-week-youth-in-west-bankgaza",
+ "original": "https://blog.usaid.gov/2013/08/video-of-the-week-youth-in-west-bankgaza/",
+ "capture": "20230329130327",
+ "listed": true,
+ "first_good": "20140916154745",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240617194659"
+}

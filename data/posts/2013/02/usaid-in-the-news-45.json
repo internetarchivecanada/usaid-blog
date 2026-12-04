@@ -1,0 +1,82 @@
+{
+ "title": "USAID In the News",
+ "design": "later",
+ "author": "Sarah Stortz, USAID Intern",
+ "author_slug": "lpa-admin",
+ "date": "2013-02-23",
+ "html": "<p>This week Secretary Kerry defended foreign aid spending amid budget cuts in a <a href=\"http://www.chicagotribune.com/news/politics/sns-rt-us-usa-fiscal-foreignbre91j17l-20130220,0,6435037.story\">Reuters</a> report, saying “Foreign assistance is not a giveaway. It’s not charity. It is an investment in a strong America and in a free world.”</p>\n<p>In Africa, The <a href=\"http://www.nytimes.com/2013/02/22/world/africa/somalia-us-promises-more-food-aid.html\">New York Times</a> reports USAID Administrator Rajiv Shah met with Somali leaders in Mogadishu on Thursday, and <a href=\"http://www.usaid.gov/news-information/speeches/remarks-administrator-shah-press-conference-president-somalia\">announced</a> $20 million in new American food aid for the country. Dr. Shah said that “after two decades of conflict, famine and terrorism, it was necessary not only to address <a href=\"http://www.usaid.gov/somalia\">Somalia</a>‘s ‘critical emergency needs’ but also to promote stability and recovery.”</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Administrator Shah announces partnership in Somalia on February 21, 2013. Photo credit: USAID</figcaption></figure>\n<p>The <a href=\"http://www.washingtonpost.com/world/africa/usaid-chief-visits-mogadishu-is-highest-ranking-us-official-in-years-in-once-war-torn-city/2013/02/21/1e24a532-7c17-11e2-b147-36af0e207220_story.html\">Washington Post</a> notes that Shah is the highest ranking U.S. official to visit Somalia in years. Meanwhile Somali diaspora came together in Hargeisa to launch infrastructure investment strategies for the country, which Suleiman Mohamed from USAID’s Partnership for Economic Growth attended according to The <a href=\"http://somalilandsun.com/index.php/economic/2345-somaliland-transparency-solution-launch-development-investment-platform\">Somaliland Sun</a>.</p>\n<p>And Maura O’Neill gave <a href=\"http://www.nextgov.com/technology-news/tech-insider/2013/02/usaid-seeks-expertise-open-data-venture-capital/61389/\">NextGov</a> a “sneak peak at the jobs available for the next round of Presidential Innovation Fellows at USAID during a <a href=\"http://blog.usaid.gov/2013/02/advancing-development-through-social-media/\">Social Media Week</a> event on Tuesday.” If you are a private sector innovator with experience in big data, venture capital or crowd-sourcing technology, check it out!</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/02/IMG_3812-240x159.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/IMG_3812-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/IMG_3812-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/IMG_3812-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/02/IMG_3812-600x399.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "foreign-assistance",
+   "name": "Foreign Assistance"
+  },
+  {
+   "slug": "nextgov",
+   "name": "NextGov"
+  },
+  {
+   "slug": "secretary-kerry",
+   "name": "Secretary Kerry"
+  },
+  {
+   "slug": "social-media-week",
+   "name": "Social Media Week"
+  },
+  {
+   "slug": "somalia",
+   "name": "Somalia"
+  },
+  {
+   "slug": "washington-post",
+   "name": "Washington Post"
+  }
+ ],
+ "words": 211,
+ "key": "/2013/02/usaid-in-the-news-45",
+ "year": "2013",
+ "month": "02",
+ "slug": "usaid-in-the-news-45",
+ "original": "https://blog.usaid.gov/2013/02/usaid-in-the-news-45/",
+ "capture": "20220618121108",
+ "listed": true,
+ "first_good": "20130508074622",
+ "captures": 20,
+ "later_status": "200",
+ "later_ts": "20240617160455"
+}

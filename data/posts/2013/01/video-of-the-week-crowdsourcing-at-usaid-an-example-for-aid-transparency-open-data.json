@@ -1,0 +1,80 @@
+{
+ "title": "Video of the Week: Crowdsourcing at USAID: An Example for Aid Transparency & Open Data",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-01-14",
+ "html": "<video-here kind=\"youtube\" id=\"9B9RUdDn3xA\"></video-here>\n<p>Shadrock Roberts from USAID’s GeoCenter describes how crowdsourced data was leveraged for the <a href=\"http://www.usaid.gov/what-we-do/economic-growth-and-trade/development-credit-authority-putting-local-wealth-work\">Development Credit Authority</a> at the 4th <a href=\"http://crisismappers.net/\">International Conference of Crisis Mapping</a> (ICCM), offering important lessons learned for government institutions who want to work with crowdsourced information.</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "9B9RUdDn3xA"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "crisis-mappers",
+   "name": "Crisis Mappers"
+  },
+  {
+   "slug": "crowdsourcing",
+   "name": "Crowdsourcing"
+  },
+  {
+   "slug": "development-credit-authority",
+   "name": "Development Credit Authority"
+  },
+  {
+   "slug": "geocenter",
+   "name": "GeoCenter"
+  },
+  {
+   "slug": "geospatial-analysis",
+   "name": "Geospatial Analysis"
+  },
+  {
+   "slug": "iccm",
+   "name": "ICCM"
+  },
+  {
+   "slug": "open-data",
+   "name": "Open Data"
+  },
+  {
+   "slug": "shadrock-roberts",
+   "name": "Shadrock Roberts"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "words": 39,
+ "key": "/2013/01/video-of-the-week-crowdsourcing-at-usaid-an-example-for-aid-transparency-open-data",
+ "year": "2013",
+ "month": "01",
+ "slug": "video-of-the-week-crowdsourcing-at-usaid-an-example-for-aid-transparency-open-data",
+ "original": "https://blog.usaid.gov/2013/01/video-of-the-week-crowdsourcing-at-usaid-an-example-for-aid-transparency-open-data/",
+ "capture": "20230609005959",
+ "listed": true,
+ "first_good": "20130115174036",
+ "captures": 31,
+ "later_status": "",
+ "later_ts": ""
+}

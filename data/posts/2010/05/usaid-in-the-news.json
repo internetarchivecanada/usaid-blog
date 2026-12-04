@@ -1,0 +1,51 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2010-05-07",
+ "html": "<p>It’s been a busy week at USAID…</p>\n<p>First Lady Michelle Obama visited USAID. Read her remarks to the staff <a href=\"http://www.usaid.gov/press/speeches/2010/sp100505.html\">here</a>.</p>\n<p>Administrator Rajiv Shah laid out his approach to high impact development at the US Global Leadership Coalition. <a href=\"http://www.usglc.org/2010/05/03/a-town-hall-with-usaid-administrator-rajiv-shah/\">Watch</a> his remarks and Q&amp;A here, or <a href=\"http://www.usaid.gov/press/speeches/2010/sp100505_1.html\">read the speech</a>.</p>\n<p>Enhanced radio coverage to come to the FATA thanks to a <a href=\"http://news.oneindia.in/2010/05/07/usto-improve-pak-radio-signals-in-tribal-areasborde.html\">new agreement</a>.</p>\n<p><a href=\"http://www.businessghana.com/portal/news/index.php?op=getNews&amp;news_cat_id=1&amp;id=126731\">Mosquito nets and more</a> in Ghana.</p>",
+ "images": [],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "ghana",
+   "name": "Ghana"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "obama",
+   "name": "Obama"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  }
+ ],
+ "words": 69,
+ "key": "/2010/05/usaid-in-the-news",
+ "year": "2010",
+ "month": "05",
+ "slug": "usaid-in-the-news",
+ "original": "https://blog.usaid.gov/2010/05/usaid-in-the-news/",
+ "capture": "20230328145307",
+ "listed": true,
+ "first_good": "20100711001550",
+ "captures": 68,
+ "later_status": "200",
+ "later_ts": "20240527000258"
+}

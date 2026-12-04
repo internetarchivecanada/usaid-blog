@@ -1,0 +1,79 @@
+{
+ "title": "Picture of the Week",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2012-06-19",
+ "html": "<p><a href=\"http://blog.usaid.gov/2012/06/picture-of-the-week-23/kyrz-2/\"><img-here n=\"0\"></a></p>\n<p>Through the USAID-funded Kyrgyz Agro-Input Enterprise Development Project, production of biofertilizer out of organic waste was organized on a dairy farm in northern Kyrgyzstan. Natural biofertilizer, rich in biologically active substances and microelements, is derived in the process of anaerobic fermentation. This initiative helps to implement environmentally-friendly techniques and promotes organic farming in Kyrgyzstan.</p>\n<p>From June 19-June 22, 2012, USAID joins delegations from around the world at the <a href=\"http://www.usaid.gov/rio20\">UN Conference on Sustainable Development</a> (Rio+20) in Rio de Janeiro, to mark the 20th anniversary of the historic Earth Summit.</p>\n<p><em>Photo credit: Jyldyz Niyazalieva, Kyrgyz Agro-Input Enterprise Development Project</em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2012/06/kyrz1-550x366.jpg",
+   "alt": "Closeup photo of a cow's nose.  Photo credit: Jyldyz Niyazalieva, Kyrgyz Agro-Input Enterprise Development Project",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2012/06/kyrz1-300x199.jpg"
+    ],
+    [
+     550,
+     "https://blog.usaid.gov/wp-content/uploads/2012/06/kyrz1-550x366.jpg"
+    ],
+    [
+     2048,
+     "https://blog.usaid.gov/wp-content/uploads/2012/06/kyrz1.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "europe-and-eurasia",
+   "name": "Europe and Eurasia"
+  },
+  {
+   "slug": "picture-of-the-week",
+   "name": "Picture of the Week"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "environment",
+   "name": "Environment"
+  },
+  {
+   "slug": "kyrgyzstan",
+   "name": "Kyrgyzstan"
+  },
+  {
+   "slug": "sustainable-development",
+   "name": "sustainable development"
+  }
+ ],
+ "words": 97,
+ "key": "/2012/06/picture-of-the-week-23",
+ "year": "2012",
+ "month": "06",
+ "slug": "picture-of-the-week-23",
+ "original": "https://blog.usaid.gov/2012/06/picture-of-the-week-23/",
+ "capture": "20230324225137",
+ "listed": true,
+ "first_good": "20120623081656",
+ "captures": 27,
+ "later_status": "200",
+ "later_ts": "20240415033956"
+}

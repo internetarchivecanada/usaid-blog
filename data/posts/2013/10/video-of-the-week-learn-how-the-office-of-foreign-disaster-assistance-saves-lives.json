@@ -1,0 +1,44 @@
+{
+ "title": "Video of the Week: “Learn how the Office of Foreign Disaster Assistance Saves Lives”",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-10-22",
+ "html": "<video-here kind=\"youtube\" id=\"cd41B2yWL2A\"></video-here>\n<p>Our <a href=\"http://www.usaid.gov/what-we-do/working-crises-and-conflict/responding-times-crisis\">Office of U.S. Foreign Disaster Assistance (USAID/OFDA)</a> is helping those suffering in the midst of some of the worst disasters and crises around the world. Watch this video to learn about their incredible work!</p>",
+ "images": [],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "cd41B2yWL2A"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "assistance",
+   "name": "Assistance"
+  },
+  {
+   "slug": "disaster",
+   "name": "Disaster"
+  }
+ ],
+ "words": 35,
+ "key": "/2013/10/video-of-the-week-learn-how-the-office-of-foreign-disaster-assistance-saves-lives",
+ "year": "2013",
+ "month": "10",
+ "slug": "video-of-the-week-learn-how-the-office-of-foreign-disaster-assistance-saves-lives",
+ "original": "https://blog.usaid.gov/2013/10/video-of-the-week-learn-how-the-office-of-foreign-disaster-assistance-saves-lives/",
+ "capture": "20230530112509",
+ "listed": true,
+ "first_good": "20131211025548",
+ "captures": 22,
+ "later_status": "200",
+ "later_ts": "20240416110126"
+}

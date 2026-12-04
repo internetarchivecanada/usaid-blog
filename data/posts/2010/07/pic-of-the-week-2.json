@@ -1,0 +1,115 @@
+{
+ "title": "Pic of the Week",
+ "design": "later",
+ "author": "Rob Noyes",
+ "author_slug": "rnoyes",
+ "date": "2010-07-22",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/07/USAID_funded_irrigation_canal.jpg\"><img-here n=\"0\"></a><figcaption>Haitian workers are building a USAID-funded irrigation canal.  Photo by Herve Jean-Charles.</figcaption></figure>\n<p>As Haiti passes six months since the earthquake, men and women are employed in the USAID-funded reconstruction of an irrigation canal that not only provides a source of water for agriculture and livestock, but also a source of income for Haitians.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/07/USAID_funded_irrigation_canal-300x225.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/USAID_funded_irrigation_canal-300x225.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/07/USAID_funded_irrigation_canal-1024x768.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/07/USAID_funded_irrigation_canal.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "humanitarian-assistance",
+   "name": "Humanitarian Assistance"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "canal",
+   "name": "Canal"
+  },
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "earthquake",
+   "name": "Earthquake"
+  },
+  {
+   "slug": "growth",
+   "name": "Growth"
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti"
+  },
+  {
+   "slug": "haitian",
+   "name": "Haitian"
+  },
+  {
+   "slug": "income",
+   "name": "income"
+  },
+  {
+   "slug": "irrigation",
+   "name": "Irrigation"
+  },
+  {
+   "slug": "men",
+   "name": "Men"
+  },
+  {
+   "slug": "pic-of-the-week",
+   "name": "Pic of the Week"
+  },
+  {
+   "slug": "women",
+   "name": "Women"
+  },
+  {
+   "slug": "worker",
+   "name": "Worker"
+  }
+ ],
+ "words": 53,
+ "key": "/2010/07/pic-of-the-week-2",
+ "year": "2010",
+ "month": "07",
+ "slug": "pic-of-the-week-2",
+ "original": "https://blog.usaid.gov/2010/07/pic-of-the-week-2/",
+ "capture": "20230327201923",
+ "listed": true,
+ "first_good": "20100724221750",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20230929170950"
+}

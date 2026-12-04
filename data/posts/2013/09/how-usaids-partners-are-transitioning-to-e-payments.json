@@ -1,0 +1,110 @@
+{
+ "title": "How USAID’s Partners are Transitioning to E-payments",
+ "design": "later",
+ "author": "Nandini Harihareswara",
+ "author_slug": "lpa-admin",
+ "date": "2013-09-05",
+ "html": "<p><em><strong>This originally appeared on <a href=\"https://www.devex.com/en/news/how-usaid-s-partners-are-transitioning-to-e/81690\">Devex</a>. </strong></em></p>\n<p>This spring I had the opportunity to speak to 170 participants around the world in an interactive <a href=\"http://kdid.org/events/demystifying-electronic-payments-lessons-learned-pathfinder-transitioning-away-cash\">webinar</a> the USAID/IDEA <a href=\"http://www.usaid.gov/what-we-do/science-technolog-and-innovation/mobile-solutions\">Mobile Solutions</a> team organized, called “Demystifying Electronic Payments: Lessons Learned from Pathfinder on Transitioning Away From Cash.” I’m excited about this, because I think it’s a great example of the next step we’re taking towards transforming our Agency.</p>\n<p>Our Mobile Solutions at USAID team is young – we started two years ago with no budget and 1.5 people. What we set out to do is really a change-management program within our agency. We’re working to make mobile technology a core part of how we do our work, including transitioning our programs from cash to e-payments.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>A neighborhood shopkeeper writes down transaction details after processing a mobile money transfer. Photo: Manpreet Romana/AFP, USAID.</figcaption></figure>\n<p>With colleagues at organizations like <a href=\"https://www.devex.com/en/organizations/1711\">CGAP</a>, the <a href=\"https://www.devex.com/en/organizations/44525\">Gates Foundation</a>, and<a href=\"https://www.devex.com/en/organizations/5141\"> Mercy Corps</a>, we’ve done a lot of work to help people understand what mobile money is and why it’s worth working on. It has been such a rich experience because we’ve had both grassroots support as well as that of our leadership. There’s no way we could have gotten where we are without our CFO, General Council, procurement team, and especially our field staff.</p>\n<p>While working with these incredible champions, we’ve received many requests for tools, resources, and trainings. As our team and our experience grow, we’re helping them move from supporting the idea of mobile money to the nitty gritty of implementation. A strong demand for real world examples was the inspiration for the webinar, almost a “Mobile Money 201” course. We wanted to take a deep look at how an organization that’s committed to going from cash to almost all electronic payments gets there.</p>\n<p>We also really wanted to hear from the field, so we were lucky to have Mustafa Kudrati and Peter Mihayo of Pathfinder Tanzania speak to their lessons learned, challenges, and successes in transitioning from cash to electronic payments.</p>\n<p>They answered questions such as: What are recommended standard operating procedures for payment disbursement and reconciliation? What are key considerations for others exploring the transition? Some of the things they shared really got me thinking about how all this works in the field, including:</p>\n<ul>\n<li><strong>Reducing cash payments</strong>: Pathfinder Tanzania went from making 30-50 percent of payments in cash to writing only 3-5 checks per month. This statistic is just stunning to me.</li>\n<li><strong>Increasing transparency and efficiency</strong>: Pathfinder could ensure that all funding for training participants went to registered accounts they could trace, making the program more transparent. This is a recurring theme we hear from our partners.</li>\n<li><strong>Reaching scale</strong>: Mustafa reminds me there was no way the program would have reached so many participants without transitioning to e-payments. Between June and December  Pathfinder trained more than 4,000 people scattered throughout 40 districts. Without mobile money, they estimate it would have taken 18 months to do this. And now, they have a vision for serving even more people with these new payment tools.</li>\n</ul>\n<p>That’s amazing, and that’s what we want to see – successful projects at USAID quickly scale approaches that they’ve seen enhance people’s lives. It’s a powerful story, and it shows that mobile payments change our work in a very fundamental way.</p>\n<p><strong>Explore related content: </strong></p>\n<ul>\n<li><a href=\"https://www.devex.com/en/news/boosting-women-s-entrepreneurship-via-mobile-money/79989\">Boosting women’s entrepreneurship via mobile money</a></li>\n<li><a href=\"https://www.devex.com/en/news/how-better-data-can-galvanize-financial-inclusion/81419https://www.devex.com/en/news/how-better-data-can-galvanize-financial-inclusion/81419\">How better data can galvanize financial inclusion</a></li>\n<li><a href=\"https://www.devex.com/en/news/curbing-india-s-booming-population-one-mobile-phone-at-a-time/81468\">Curbing India’s population boom, one mobile phone at a time</a></li>\n</ul>\n<p><em>Learn more about USAID’s <a href=\"http://www.usaid.gov/what-we-do/science-technolog-and-innovation/mobile-solutions\">mobile solutions</a>. </em></p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/08/epay-240x201.jpg",
+   "alt": "A neighborhood shopkeeper writes down transaction details after processing a mobile money transfer. Photo: Manpreet Romana/AFP, USAID.",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/epay-150x125.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/epay-240x201.jpg"
+    ],
+    [
+     400,
+     "https://blog.usaid.gov/wp-content/uploads/2013/08/epay.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "economic-growth",
+   "name": "Economic Growth"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "mobile-solutions",
+   "name": "Mobile Solutions"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "cgap",
+   "name": "CGAP"
+  },
+  {
+   "slug": "e-payments",
+   "name": "e-payments"
+  },
+  {
+   "slug": "electronic-payments",
+   "name": "electronic payments"
+  },
+  {
+   "slug": "financial-inclusion",
+   "name": "financial inclusion"
+  },
+  {
+   "slug": "gates-foundation",
+   "name": "Gates Foundation"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "mercy-corps",
+   "name": "Mercy Corps"
+  },
+  {
+   "slug": "mobile-money",
+   "name": "mobile money"
+  },
+  {
+   "slug": "mobile-phones",
+   "name": "Mobile phones"
+  },
+  {
+   "slug": "mobile-solutions-2",
+   "name": "Mobile solutions"
+  },
+  {
+   "slug": "mobile-technology",
+   "name": "Mobile Technology"
+  },
+  {
+   "slug": "technology",
+   "name": "Technology"
+  }
+ ],
+ "words": 584,
+ "key": "/2013/09/how-usaids-partners-are-transitioning-to-e-payments",
+ "year": "2013",
+ "month": "09",
+ "slug": "how-usaids-partners-are-transitioning-to-e-payments",
+ "original": "https://blog.usaid.gov/2013/09/how-usaids-partners-are-transitioning-to-e-payments/",
+ "capture": "20230401034623",
+ "listed": true,
+ "first_good": "20130916013827",
+ "captures": 31,
+ "later_status": "200",
+ "later_ts": "20250113030901"
+}

@@ -1,0 +1,122 @@
+{
+ "title": "USAID in the News",
+ "design": "later",
+ "author": "Kelsey Bensch, USAID intern",
+ "author_slug": "lpa-admin",
+ "date": "2013-11-02",
+ "html": "<p><a href=\"https://www.devex.com/en/news/usaid-embraces-crowdsourcing-solutions-for-urban/82201\">Devex</a> featured a piece about <a href=\"http://www.usaid.gov/news-information/press-releases/oct-31-2013-urban-policy-launched-prepare-population-growth-cities\">USAID’s new approach to tackling urban policy</a> through the use of crowdsourcing. A public comment period will be made available on November 7 as a part of the Sustainable Service Delivery in an Increasingly Urbanized World program. By soliciting public opinion, USAID hopes to find new ways to encourage the formation of local solutions that will allow the agency to partner with city governments and community groups to build on expertise and bolster development efforts.</p>\n<p><a href=\"http://timesofindia.indiatimes.com/business/india-business/USAID-announces-three-partnerships-for-low-cost-agricultural-innovations/articleshow/24982827.cms\">The Times of India</a> reported on a USAID grant that was awarded to three Indian companies to help them share successful low-cost agricultural innovations with African countries. The grants come through the USAID India-Africa Agriculture Innovations Bridge Program, which seeks to improve food security, nutrition, and long-term sustainability by sharing Indian innovations with farmers in Africa who will benefit from them.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>Administrator at at The George Washington University’s Feeding the Planet Summit, where he announced the Feed the Future Innovation Labs. Photo credit: Joslin Isaacson, HarvestPlus</figcaption></figure>\n<p><a href=\"http://allafrica.com/stories/201310311612.html?viewall=1\">AllAfrica</a> covered USAID Administrator Rajiv Shah’s <a href=\"http://www.usaid.gov/news-information/press-releases/oct-23-2013-usaid-launches-new-university-partnerships-end-global-hunger\">announcement</a> of 10 new Feed the Future Innovation Labs that will partner with American universities to tackle the world’s most challenging agricultural research problems. A part of the U.S. Government’s global hunger and food security initiative, these labs will work to address the challenges of climate change in agriculture and research ways to produce food in an environmentally sensitive manner to ensure global access to nutritious and safe foods.</p>\n<p><a href=\"http://www.zawya.com/story/Caterpillar_Foundation_and_USAID_Join_Forces_to_Support_Employment_for_Young_Jordanians-ZAWYA20131026094736/\">Zawya</a> reported on a joint effort between USAID and the Caterpillar Foundation, which seeks to provide intensive technical training to youth in Jordan. The program equips trainees with the skills to fill technician-level positions in key industrial sectors of the Jordanian economy. Rana Al Turk, the International Youth Foundation (IYF) Jordan Country Director says that the program aims to fill job positions, “while providing youth with a comprehensive employability approach that includes the technical training and soft skills they need to enhance their employment prospects and lead successful lives.”</p>\n<p><a href=\"http://www.citizennews.co.ke/news/2012/local/item/14580\">Citizen News</a> featured a story on a USAID-funded program that provides students in Kenya with laptops to enhance their educational experience. According to Jaribu Primary School headmaster Mohamed Gedi, the project has triggered a spike in the performance of the 300 hundred students that benefit from the laptops.</p>\n<p><a href=\"http://tribune.com.pk/story/624398/ensuring-immunity-usaid-hands-over-epi-resource-centre/\">The Express Tribune</a> reported on USAID’s hand over of a state-of-the-art Expanded Program on Immunization Coordination and Planning Resource Center to the Ministry of National Health Services, Regulation, and Coordination in Pakistan. The center is equipped with technology and software that will allow the government to track vaccine supplies throughout the country. USAID Health Office Director Jonathan Ross, who inaugurated the center, reaffirmed the U.S. Government’s commitment to improving health indicators in Pakistan through continued health development assistance.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/11/Shah7-240x159.jpg",
+   "alt": "Administrator at at The George Washington University’s Feeding the Planet Summit, where he announced the Feed the Future Innovation Labs. Photo credit: Joslin Isaacson, HarvestPlus",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/Shah7-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/Shah7-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/Shah7-460x305.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/Shah7-600x398.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "agriculture",
+   "name": "Agriculture"
+  },
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "food-security",
+   "name": "Food Security"
+  },
+  {
+   "slug": "global-partnerships",
+   "name": "Global Partnerships"
+  },
+  {
+   "slug": "health",
+   "name": "Health"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "feed-the-future",
+   "name": "Feed the Future"
+  },
+  {
+   "slug": "in-the-news",
+   "name": "In the News"
+  },
+  {
+   "slug": "india",
+   "name": "India"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "jordan",
+   "name": "Jordan"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  },
+  {
+   "slug": "partnerships",
+   "name": "Partnerships"
+  },
+  {
+   "slug": "urban-policy",
+   "name": "urban policy"
+  }
+ ],
+ "words": 456,
+ "key": "/2013/11/usaid-in-the-news-81",
+ "year": "2013",
+ "month": "11",
+ "slug": "usaid-in-the-news-81",
+ "original": "https://blog.usaid.gov/2013/11/usaid-in-the-news-81/",
+ "capture": "20230609022740",
+ "listed": true,
+ "first_good": "20131110034458",
+ "captures": 29,
+ "later_status": "301",
+ "later_ts": "20241221130856"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "Video of the Week: POTUS on Typhoon Haiyan",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-11-14",
+ "html": "<p><em><strong>This originally appeared on <a href=\"http://www.whitehouse.gov/typhoon\">whitehouse.gov/typhoon</a>.</strong></em></p>\n<video-here kind=\"youtube\" id=\"Xgbguv0Olvw\"></video-here>\n<p>On November 8, <a href=\"http://www.usaid.gov/haiyan\">Typhoon Haiyan</a>—known as Yolanda in the <a href=\"http://usaid.gov/philippines\">Philippines</a>—made landfall in the central Philippines, bringing strong winds and heavy rains that have resulted in flooding, landslides, and widespread damage.</p>\n<p><a href=\"http://www.usaid.gov/haiyan\">According to USAID</a>, the storm affected an estimated 9.7 million people, and damaged or destroyed approximately 23,200 houses, as well as public infrastructure and agricultural land. Those numbers are expected to increase in the coming days as more information becomes available.</p>\n<p>Learn more about <a href=\"http://www.usaid.gov/haiyan\">how you can help</a> and the <a href=\"http://www.usaid.gov/news-information/press-releases/nov-11-2013-statement-administrator-rajiv-shah-super-typhoon-haiyan\">Statement from USAID Administrator Dr. Rajiv Shah on Super Typhoon Haiyan</a>.</p>\n<p><em>Resources:</em></p>\n<figure class=\"alignleft\"><a href=\"http://www.usaid.gov/sites/default/files/documents/1866/11.13.13_USAID-DCHATyphoonYolandaHaiyan_FactSheet03.pdf\"><img-here n=\"0\"></a><figcaption>Click on the image view USAID’s latest fact sheet on response and recovery efforts.</figcaption></figure>\n\n<figure><a href=\"http://www.usaid.gov/sites/default/files/documents/1866/11.11.13-USAID-DCHAPhilippinesTyphoonYolanda-HaiyanMap.pdf\"><img-here n=\"1\"></a><figcaption>Click on the map to view areas affected by Typhoon Haiyan.</figcaption></figure>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/11/haiyan_factsheet3.jpg",
+   "alt": "Click on the image view USAID's latest fact sheet on response and recovery efforts.",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/haiyan_factsheet3-150x76.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/haiyan_factsheet3-240x122.jpg"
+    ],
+    [
+     245,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/haiyan_factsheet3.jpg"
+    ]
+   ]
+  },
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/11/haiyan_map.jpg",
+   "alt": "Areas affected by Typhoon Haiyan.",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/haiyan_map-150x76.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/haiyan_map-240x122.jpg"
+    ],
+    [
+     245,
+     "https://blog.usaid.gov/wp-content/uploads/2013/11/haiyan_map.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "Xgbguv0Olvw"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "administrator-dr-rajiv-shah",
+   "name": "Administrator Dr. Rajiv Shah"
+  },
+  {
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "video-of-the-week",
+   "name": "Video of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "disaster-assistance",
+   "name": "Disaster Assistance"
+  },
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  },
+  {
+   "slug": "foreign-assistance",
+   "name": "Foreign Assistance"
+  },
+  {
+   "slug": "haiyan",
+   "name": "Haiyan"
+  },
+  {
+   "slug": "humanitarian-assistance-2",
+   "name": "humanitarian assistance"
+  },
+  {
+   "slug": "philippines",
+   "name": "Philippines"
+  },
+  {
+   "slug": "president-obama",
+   "name": "President Obama"
+  },
+  {
+   "slug": "rajiv-shah",
+   "name": "Rajiv Shah"
+  },
+  {
+   "slug": "typhoon",
+   "name": "typhoon"
+  },
+  {
+   "slug": "typhoon-haiyan",
+   "name": "Typhoon Haiyan"
+  },
+  {
+   "slug": "typhoon-yolanda",
+   "name": "Typhoon Yolanda"
+  },
+  {
+   "slug": "white-house",
+   "name": "White House"
+  }
+ ],
+ "words": 127,
+ "key": "/2013/11/video-of-the-week-potus-on-typhoon-haiyan",
+ "year": "2013",
+ "month": "11",
+ "slug": "video-of-the-week-potus-on-typhoon-haiyan",
+ "original": "https://blog.usaid.gov/2013/11/video-of-the-week-potus-on-typhoon-haiyan/",
+ "capture": "20230325114940",
+ "listed": true,
+ "first_good": "20131120075039",
+ "captures": 30,
+ "later_status": "200",
+ "later_ts": "20240617175518"
+}

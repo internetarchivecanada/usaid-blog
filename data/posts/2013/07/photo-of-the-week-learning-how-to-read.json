@@ -1,0 +1,103 @@
+{
+ "title": "Photo of the Week: Learning How to Read",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-07-16",
+ "html": "<p><img-here n=\"0\"></p>\n\n<p>In the second grade, students learn to read through new learning techniques at USAID-supported Kakila Primary School in the <a href=\"http://www.usaid.gov/democratic-republic-congo\">Democratic Republic of the Congo</a>. Photo is from Alain Mukeba USAID/DRC.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/07/reading-460x306.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/reading-150x99.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/reading-240x159.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/reading-460x306.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/reading-600x399.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "slug": "democratic-republic-of-the-congo",
+   "name": "Democratic Republic of the Congo"
+  },
+  {
+   "slug": "drc",
+   "name": "DRC"
+  },
+  {
+   "slug": "education",
+   "name": "Education"
+  },
+  {
+   "slug": "learning",
+   "name": "Learning"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "reading",
+   "name": "Reading"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "words": 31,
+ "key": "/2013/07/photo-of-the-week-learning-how-to-read",
+ "year": "2013",
+ "month": "07",
+ "slug": "photo-of-the-week-learning-how-to-read",
+ "original": "https://blog.usaid.gov/2013/07/photo-of-the-week-learning-how-to-read/",
+ "capture": "20230605163149",
+ "listed": true,
+ "first_good": "20130821164401",
+ "captures": 33,
+ "later_status": "",
+ "later_ts": ""
+}

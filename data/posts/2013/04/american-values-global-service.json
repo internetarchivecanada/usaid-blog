@@ -1,0 +1,115 @@
+{
+ "title": "“American” Values, Global Service",
+ "design": "later",
+ "author": "Brian Cognato, ASHA",
+ "author_slug": "lpa-admin",
+ "date": "2013-04-29",
+ "html": "<p>Right now USAID helps outfit “The Flying Eye Hospital,” a world-class teaching hospital housed in a passenger airplane that delivers cutting edge training to doctors all over the world.</p>\n<p>A half a world away, USAID support is helping renovate EARTH University in Costa Rica, which offers undergraduate education in the latest advances in sustainable agriculture to students from <a href=\"http://www.usaid.gov/where-we-work/latin-american-and-caribbean\">Latin America, the Caribbean</a> and beyond.</p>\n<figure class=\"alignright\"><img-here n=\"0\"><figcaption>USAID and community members take care of an EARTH biodigester. Photo credit: USAID</figcaption></figure>\n<p>Both of these innovative projects are funded under a USAID office that has supported <strong>more than 100 other cutting-edge initiatives </strong>spread across <strong>20 countries around the globe. </strong>What unites them is a common understanding and appreciation of American ideas and values.</p>\n<p>Until I started working at USAID’s <a href=\"http://www.usaid.gov/work-usaid/business-funding/grant-programs/american-schools-and-hospitals-abroad\">American Schools and Hospitals Abroad (ASHA)</a> program myself just a few weeks ago, I had no idea. I joined the team to help manage our global portfolio, and as I’ve been getting up to speed, the diversity, innovation and ambition of our partners has continually surprised me.</p>\n<p>From St. Aloysius Gonzaga Secondary School in <a href=\"http://www.usaid.gov/kenya\">Kenya</a>, the first school in the world specifically for HIV/AIDS orphans, to the Tilganga Eye Center in <a href=\"http://www.usaid.gov/nepal\">Nepal</a>, offering affordable eye-care to all segments of Nepalese society, we put<strong> the best in American values and innovation </strong>at the<strong> service of local communities </strong>in every corner of the globe.</p>\n<p>This week, we will be bringing many of our partners together for our Annual Conference and Workshop, where together they’ll discuss their common challenges and triumphs. To help them get to know each other, we’ve asked our partners to send in brief video introductions to their work, which we’ll play at times throughout the conference. As a newcomer, these <strong>virtual “site visits” </strong>have opened my eyes to the breadth of what “American ideas and values” are helping to make possible globally. The impact of USAID funding at <a href=\"http://youtu.be/bLn-tKzy2n4\">Zamorano Pan-American Agricultural School in Honduras</a> has improved the quality of life for students, staff, and their families. Because of USAID’s support, Zamorano has been able to modernize their research facilities and construct new dorms that have increased enrollment by 50 percent.</p>\n<p>I look forward to working with all our partners in the future and learning more about how this partnership between the American people and these global leaders comes to life in their communities.</p>\n<p>Watch how USAID funding at Zamorano Pan-American Agricultural School in Honduras has improved lives.</p>\n<video-here kind=\"youtube\" id=\"bLn-tKzy2n4\"></video-here>\n<p>Learn more about the <a href=\"http://www.usaid.gov/work-usaid/business-funding/grant-programs/american-schools-and-hospitals-abroad\">USAID Office of American Schools and Hospitals Abroad</a>.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/04/EARTH-biodigester-in-community_photo-EARTH-staff-460x345.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     150,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/EARTH-biodigester-in-community_photo-EARTH-staff-150x112.jpg"
+    ],
+    [
+     200,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/EARTH-biodigester-in-community_photo-EARTH-staff-200x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/EARTH-biodigester-in-community_photo-EARTH-staff-240x180.jpg"
+    ],
+    [
+     460,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/EARTH-biodigester-in-community_photo-EARTH-staff-460x345.jpg"
+    ],
+    [
+     600,
+     "https://blog.usaid.gov/wp-content/uploads/2013/04/EARTH-biodigester-in-community_photo-EARTH-staff-600x450.jpg"
+    ]
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "kind": "youtube",
+   "id": "bLn-tKzy2n4"
+  }
+ ],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "education-and-universities",
+   "name": "Education and Universities"
+  },
+  {
+   "slug": "innovation",
+   "name": "Innovation"
+  },
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "american-schools-and-hospitals",
+   "name": "American Schools and Hospitals"
+  },
+  {
+   "slug": "american-values",
+   "name": "American values"
+  },
+  {
+   "slug": "asha",
+   "name": "ASHA"
+  },
+  {
+   "slug": "earth-university",
+   "name": "EARTH University"
+  },
+  {
+   "slug": "flying-eye-hospital",
+   "name": "Flying Eye Hospital"
+  },
+  {
+   "slug": "honduras",
+   "name": "Honduras"
+  },
+  {
+   "slug": "kenya",
+   "name": "Kenya"
+  },
+  {
+   "slug": "latin-america",
+   "name": "Latin America"
+  },
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "nepal",
+   "name": "Nepal"
+  },
+  {
+   "slug": "zamorano",
+   "name": "Zamorano"
+  }
+ ],
+ "words": 417,
+ "key": "/2013/04/american-values-global-service",
+ "year": "2013",
+ "month": "04",
+ "slug": "american-values-global-service",
+ "original": "https://blog.usaid.gov/2013/04/american-values-global-service/",
+ "capture": "20220618192141",
+ "listed": true,
+ "first_good": "20130503082939",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240526234238"
+}

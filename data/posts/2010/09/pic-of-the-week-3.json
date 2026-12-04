@@ -1,0 +1,59 @@
+{
+ "title": "Pic of the Week",
+ "design": "later",
+ "author": "Laura Rodriguez",
+ "author_slug": "lrodriguez",
+ "date": "2010-09-02",
+ "html": "<figure class=\"aligncenter\"><a href=\"http://blog.usaid.gov/wp-content/uploads/2010/09/000_Del4066241.jpg\"><img-here n=\"0\"></a><figcaption>A Pakistani boy and villagers affected by the floods waits for their daily ration of food at an army flood relief camp in Sultan Colony in Muzaffargarh district in Punjab  on August 25, 2010.   AFP PHOTO/Pedro UGARTE</figcaption></figure>\n<p>USAID continues to deliver aid to those impacted by the floods. To date, USAID/FFP has provided $51.5 million in direct support of <a href=\"http://www.wfp.org/\">World Food Programme’s</a> monthly food ration distributions and to an NGO to support food voucher distribution.</p>\n<p>People in the United States who wish to contribute to the effort are asked to text the word “FLOOD” to 27722. Each text will donate $10 to the <a href=\"http://www.state.gov/pakistanrelief/\">Pakistan Relief Fund</a> established by the State Department, helping to provide emergency aid to displaced families.</p>\n<p>For more information about USAID disaster assistance in Pakistan please visit our</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2010/09/000_Del4066241-300x202.jpg",
+   "alt": "Pakistani boy waiting in line for rations",
+   "srcset": [
+    [
+     300,
+     "https://blog.usaid.gov/wp-content/uploads/2010/09/000_Del4066241-300x202.jpg"
+    ],
+    [
+     1024,
+     "https://blog.usaid.gov/wp-content/uploads/2010/09/000_Del4066241-1024x690.jpg"
+    ]
+   ],
+   "full": "http://blog.usaid.gov/wp-content/uploads/2010/09/000_Del4066241.jpg"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "disaster-relief",
+   "name": "Disaster Relief"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "floods",
+   "name": "Floods"
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan"
+  },
+  {
+   "slug": "youth",
+   "name": "Youth"
+  }
+ ],
+ "words": 131,
+ "key": "/2010/09/pic-of-the-week-3",
+ "year": "2010",
+ "month": "09",
+ "slug": "pic-of-the-week-3",
+ "original": "https://blog.usaid.gov/2010/09/pic-of-the-week-3/",
+ "capture": "20230321083639",
+ "listed": true,
+ "first_good": "20100913091545",
+ "captures": 21,
+ "later_status": "200",
+ "later_ts": "20240415035439"
+}

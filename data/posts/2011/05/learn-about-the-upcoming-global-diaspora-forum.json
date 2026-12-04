@@ -1,0 +1,37 @@
+{
+ "title": "Learn about the Upcoming Global Diaspora Forum",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2011-05-12",
+ "html": "<frame-here src=\"http://c.brightcove.com/services/viewer/federated_f9?isVid=1\"></frame-here>\n<p>Kris M. Balderston, Special Representative for Global Partnerships at the Global Partnership Initiative within the Office of the Secretary of State, discusses the upcoming <a href=\"http://www.diasporaalliance.org/\">Global Diaspora Forum</a>, whose goal is to recognize and celebrate the contribution of Diaspora communities to America’s relationship with their countries of origin or ancestry; foster Diaspora-centric partnership models; and encourage intra-Diaspora collaboration and learning. The event will occur in Washington, D.C., May 17-19, 2011. [Go to http://www.state.gov/video for more video and text transcript.]</p>",
+ "images": [],
+ "videos": [],
+ "frames": [
+  "http://c.brightcove.com/services/viewer/federated_f9?isVid=1"
+ ],
+ "topics": [
+  {
+   "slug": "usaid",
+   "name": "USAID"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "diaspora",
+   "name": "Diaspora"
+  }
+ ],
+ "words": 79,
+ "key": "/2011/05/learn-about-the-upcoming-global-diaspora-forum",
+ "year": "2011",
+ "month": "05",
+ "slug": "learn-about-the-upcoming-global-diaspora-forum",
+ "original": "https://blog.usaid.gov/2011/05/learn-about-the-upcoming-global-diaspora-forum/",
+ "capture": "20230323112847",
+ "listed": true,
+ "first_good": "20110514191915",
+ "captures": 23,
+ "later_status": "200",
+ "later_ts": "20240527034506"
+}

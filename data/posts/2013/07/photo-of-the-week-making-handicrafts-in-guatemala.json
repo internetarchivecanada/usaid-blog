@@ -1,0 +1,95 @@
+{
+ "title": "Photo of the Week: Making handicrafts in Guatemala",
+ "design": "later",
+ "author": "Impact Blog Team",
+ "author_slug": "lpa-admin",
+ "date": "2013-07-23",
+ "html": "<p><img-here n=\"0\"></p>\n<p>This member of a woman’s cooperative in Totonicapan, <a href=\"http://www.usaid.gov/guatemala\">Guatemala</a>, makes handicrafts. The handicrafts project is part of a larger environmental project that provides support for ecotourism and alternative income generation that helps in overall natural resource and biodiversity conservation in the Western Highlands. Photo is from Dani Newcomb, USAID/Guatemala.</p>\n<p>Learn more about <a href=\"http://www.usaid.gov/guatemala\">Guatemala</a>, our Mission of the Month! Follow <a href=\"https://twitter.com/usaidguate\">@USAIDGuate</a>  on Twitter and follow #MissionofMonth for interesting factoids.</p>",
+ "images": [
+  {
+   "src": "http://blog.usaid.gov/wp-content/uploads/2013/07/guatemala-women-345x460.jpg",
+   "alt": "",
+   "srcset": [
+    [
+     112,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/guatemala-women-112x150.jpg"
+    ],
+    [
+     240,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/guatemala-women-240x320.jpg"
+    ],
+    [
+     345,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/guatemala-women-345x460.jpg"
+    ],
+    [
+     375,
+     "https://blog.usaid.gov/wp-content/uploads/2013/07/guatemala-women.jpg"
+    ]
+   ],
+   "align": "aligncenter"
+  }
+ ],
+ "videos": [],
+ "frames": [],
+ "topics": [
+  {
+   "slug": "latin-america-and-the-caribbean",
+   "name": "Latin America and the Caribbean"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  }
+ ],
+ "tags": [
+  {
+   "slug": "biodiversity",
+   "name": "Biodiversity"
+  },
+  {
+   "slug": "conservation",
+   "name": "conservation"
+  },
+  {
+   "slug": "ecotourism",
+   "name": "ecotourism"
+  },
+  {
+   "slug": "guatemala",
+   "name": "Guatemala"
+  },
+  {
+   "slug": "handicraft",
+   "name": "handicraft"
+  },
+  {
+   "slug": "income-generation",
+   "name": "income generation"
+  },
+  {
+   "slug": "mission-of-the-month",
+   "name": "Mission of the Month"
+  },
+  {
+   "slug": "photo-of-the-week",
+   "name": "Photo of the Week"
+  },
+  {
+   "slug": "totonicapan",
+   "name": "Totonicapan"
+  }
+ ],
+ "words": 70,
+ "key": "/2013/07/photo-of-the-week-making-handicrafts-in-guatemala",
+ "year": "2013",
+ "month": "07",
+ "slug": "photo-of-the-week-making-handicrafts-in-guatemala",
+ "original": "https://blog.usaid.gov/2013/07/photo-of-the-week-making-handicrafts-in-guatemala/",
+ "capture": "20230323030220",
+ "listed": true,
+ "first_good": "20151013040414",
+ "captures": 24,
+ "later_status": "200",
+ "later_ts": "20230929212454"
+}
