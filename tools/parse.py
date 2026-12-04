@@ -74,6 +74,7 @@ class Content(HTMLParser):
         self.videos = []
         self.frames = []
         self.obj = None  # set while inside an <object> (an old Flash player)
+        self.broken = 0  # links dropped because their markup in the saved page is broken
 
     def emit(self, s):
         self.out.append(s)
@@ -180,9 +181,17 @@ class Content(HTMLParser):
             self.emit('<img-here n="%d">' % (len(self.images) - 1))
             return
         if tag == "a":
+            # A few saved pages have a link whose markup is broken (a missing quote or ">"), which makes the browser
+            # swallow words into the address. Such a link is dropped, and the post is marked so its page says so.
+            if any("<" in k or ">" in k or (v and ("<" in v or ">" in v)) for k, v in attrs):
+                self.broken += 1
+                self.link_stack.append("")
+                return
             href = absolute(a.get("href") or "")
             self.link_stack.append(href)
             if href:
+                if "a" in self.open:
+                    self.close_to("a")
                 self.start("a", ' href="%s"' % html.escape(href, quote=True))
             return
         if tag in KEEP:
@@ -301,6 +310,7 @@ def parse(t):
     p.feed(inner_div(t, t.rfind("<div", 0, c)))
     post["html"] = p.result()
     post["images"], post["videos"], post["frames"] = p.images, p.videos, p.frames
+    post["broken_links"] = p.broken
     post["topics"], post["tags"] = [], []
     if old:
         cats = re.search(r'<span class="entry-categories">(.*?)</span>', t, flags=re.S)

@@ -63,6 +63,7 @@ def about(b):
 <li><strong>Videos are not copied.</strong> The posts showed {videos:,} videos from YouTube or Vimeo. Where a post had one, a note gives its address and a link to look for it in the Wayback Machine.</li>
 <li><strong>Links.</strong> A link to another post opens that post here. A link to one of USAID’s photo stories opens it in <a href="https://wayback-labs.sf.archive.org/usaid-stories/">USAID Stories, Rebuilt</a>. Any other link opens the Wayback Machine’s copy of the linked page from about the date of the post.</li>
 <li><strong>Countries.</strong> The blog did not group posts by country. A post is listed under a country when the blog gave it a tag or topic with that country’s name; a post that names a country only in its text is not listed.</li>
+<li><strong>Photo descriptions.</strong> Of the {photos:,} photos shown, {b.STATS["alt_own"]:,} carry the description the blog gave them, {b.STATS["alt_caption"]:,} have a caption in the post, and {b.STATS["alt_none"]:,} have neither (several are infographics, which are pictures of text). We have not written descriptions for those; each is labeled as having none.</li>
 <li><strong>Left out.</strong> The share buttons, the Facebook “like” box and the blog’s own search.</li>
 </ul>
 

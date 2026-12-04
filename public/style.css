@@ -151,3 +151,4 @@ header.site .notice a:focus-visible{outline-color:#0a5a85}
 .cols{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
 .years li{flex-wrap:wrap}
 .posts a,.facet a,.chips a,.results a,.prose th a,.prose td a,.jump a,.kicker a{display:inline-block;min-height:24px;line-height:1.35;padding:1px 0}
+.post figure,.post figcaption{background:#fff}

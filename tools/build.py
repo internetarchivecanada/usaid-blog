@@ -122,8 +122,14 @@ def img_html(img, post, R, in_caption):
     alt = img.get("alt", "").strip()
     if re.fullmatch(r"[\w .()-]*\d[\w .()-]*", alt) and " " not in alt.strip():
         alt = ""  # a camera file name, not a description
-    if not alt:
-        alt = "Photo. Caption follows." if in_caption else "Photo (the original post gives no description)"
+    if alt:
+        STATS["alt_own"] += 1
+    elif in_caption:
+        STATS["alt_caption"] += 1
+        alt = "Photo. Caption follows."
+    else:
+        STATS["alt_none"] += 1
+        alt = "Photo (the original post gives no description)"
     w, h = MEDIA[rel]
     dims = ' width="%d" height="%d"' % (w, h) if w else ""
     cls = ' class="%s"' % img["align"] if img.get("align") and not in_caption else ""
@@ -306,6 +312,9 @@ def post_page(p):
     body.append('<p class="byline" data-pagefind-ignore>%s<time datetime="%s">%s</time></p>' % (by, p["date"].replace("-00", ""), day(p["date"])))
     note = 'Rebuilt from the copy of <span class="addr">%s</span> that the Wayback Machine saved on %s. <a href="%s">See the page as it was saved</a>' % (
         e(urllib.parse.unquote(p["original"]).replace("https://", "").rstrip("/")), capture_day(p["capture"]), e(wayback(p["capture"], p["original"]), quote=True))
+    if p.get("broken_links"):
+        note += '</p><p>The saved copy of this post has %s whose markup is broken, so a few words around %s are missing from the saved page itself, and are missing here.' % (
+            "a link" if p["broken_links"] == 1 else "%d links" % p["broken_links"], "it" if p["broken_links"] == 1 else "them")
     if not p["listed"]:
         note += '</p><p>This post was not in the blog’s own list of posts when the Wayback Machine saved that list on %s.' % SITEMAP_DAY
         if p.get("later_status") == "404":
@@ -487,7 +496,7 @@ ALLOWED = {"p", "h2", "h3", "h4", "h5", "ul", "ol", "li", "blockquote", "pre", "
 
 def load():
     global POSTS, BY_KEY, ORDER, IMAGES, MEDIA, TOPICS, TAGS, AUTHORS, COUNTRIES, STORY_SLUGS, DESC, STATS
-    STATS = {"photos": 0, "photos_missing": 0}
+    STATS = {"photos": 0, "photos_missing": 0, "alt_own": 0, "alt_caption": 0, "alt_none": 0}
     POSTS = []
     for f in sorted(glob.glob(os.path.join(ROOT, "data/posts/*/*/*.json"))):
         p = json.load(open(f, encoding="utf-8"))

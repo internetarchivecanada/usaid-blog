@@ -1,2 +1,2 @@
-# Only tools/media_manifest.py needs this (it reads photo sizes). The other tools use the standard library.
-Pillow==12.2.0
+# Only tools/media_manifest.py and tools/make_cover.py need this (photo sizes and the tile cover). The other tools use the standard library.
+Pillow==13.0.0
