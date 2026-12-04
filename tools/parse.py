@@ -165,7 +165,6 @@ class Content(HTMLParser):
             src = absolute(a.get("src") or a.get("data-src") or "")
             if not src or "/wp-includes/images/smilies" in src or "feeds.feedburner" in src or a.get("width") == "1":
                 return
-            full = ""
             widths = []
             for part in (a.get("srcset") or "").split(","):
                 bits = part.split()
@@ -255,12 +254,11 @@ class Content(HTMLParser):
 def inner_div(t, start):
     """The text inside the <div ...> that opens at or after `start`, up to its matching </div>."""
     i = t.find(">", start) + 1
-    depth, pos = 1, i
+    depth = 1
     for m in re.finditer(r"<(/?)div\b", t[i:], flags=re.I):
         depth += -1 if m.group(1) else 1
         if depth == 0:
             return t[i : i + m.start()]
-        pos = i + m.end()
     return t[i:]
 
 
