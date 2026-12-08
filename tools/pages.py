@@ -44,6 +44,7 @@ def about(b):
 <li><strong>The posts.</strong> Each post is rebuilt from one saved copy of its page: the newest copy in which the post was still a working page. The copy is named and linked at the top of the post, so anyone can compare our page with the page as it was saved. The copies used: {caps}.</li>
 <li><strong>The list of posts.</strong> The blog published its own list of posts (a sitemap). The Wayback Machine saved that list on September 27, 2021, with 2,253 posts, and again on August 3, 2023, with 2,232. All 2,253 are here. We also went through the Wayback Machine’s index of everything it saved from blog.usaid.gov (as listed on November 27, 2026) and found {unlisted} more posts with saved copies; see <a href="../unlisted/">posts missing from the blog’s own list</a>.</li>
 <li><strong>The photos.</strong> The photos are the Wayback Machine’s saved copies of the picture files on blog.usaid.gov. Where it saved a picture in several sizes, we show one of the larger ones.</li>
+<li><strong>Photo descriptions.</strong> Many photos had no description of their own on the original site. For those, the descriptions read aloud by screen readers were written afterwards by Claude, an AI model made by Anthropic, from looking at each photo, at the direction of Mark Graham. They say what is visible, do not name people, and may contain mistakes.</li>
 </ul>
 
 <h2 id="retired">What happened to blog.usaid.gov</h2>

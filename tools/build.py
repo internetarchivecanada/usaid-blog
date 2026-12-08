@@ -127,8 +127,12 @@ def img_html(img, post, R, in_caption):
     elif in_caption:
         STATS["alt_caption"] += 1
         alt = "Photo. Caption follows."
+    elif rel in ALT:
+        STATS["alt_written"] += 1
+        alt = ALT[rel]  # a description written for this photo (data/alt.json)
     else:
         STATS["alt_none"] += 1
+        NEED.add(rel)
         alt = "Photo (the original post gives no description)"
     w, h = MEDIA[rel]
     dims = ' width="%d" height="%d"' % (w, h) if w else ""
@@ -494,9 +498,18 @@ ALLOWED = {"p", "h2", "h3", "h4", "h5", "ul", "ol", "li", "blockquote", "pre", "
            "figure", "figcaption", "a", "em", "strong", "sup", "sub", "br", "hr", "cite", "code", "del", "caption"}
 
 
+ALT = {}  # photo path -> description written for it
+NEED = set()  # photos with no description of any kind (data/alt-needed.tsv)
+
+
 def load():
     global POSTS, BY_KEY, ORDER, IMAGES, MEDIA, TOPICS, TAGS, AUTHORS, COUNTRIES, STORY_SLUGS, DESC, STATS
-    STATS = {"photos": 0, "photos_missing": 0, "alt_own": 0, "alt_caption": 0, "alt_none": 0}
+    STATS = {"photos": 0, "photos_missing": 0, "alt_own": 0, "alt_caption": 0, "alt_written": 0, "alt_none": 0}
+    NEED.clear()
+    ap = os.path.join(ROOT, "data/alt.json")
+    ALT.clear()
+    if os.path.exists(ap):
+        ALT.update(json.load(open(ap, encoding="utf-8")))
     POSTS = []
     for f in sorted(glob.glob(os.path.join(ROOT, "data/posts/*/*/*.json"))):
         p = json.load(open(f, encoding="utf-8"))
@@ -589,6 +602,7 @@ def main():
     pages.build(sys.modules[__name__])
     not_found()
     sitemap()
+    open(os.path.join(ROOT, "data/alt-needed.tsv"), "w", encoding="utf-8").write("".join(r + "\n" for r in sorted(NEED)))
     print("wrote", len(written), "pages;", STATS)
 
 
